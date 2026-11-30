@@ -1,0 +1,1606 @@
+{
+ "updated": "2026-11-30T21:17:54Z",
+ "days": [
+  {
+   "date": "2026-12-01",
+   "items": [
+    {
+     "id": "2026-12-01-g1",
+     "section": "g",
+     "icon": "building-community",
+     "tag": "주요",
+     "ko": "스페인 총선, 우파 과반 확보",
+     "h": {
+      "1": "Spain Votes, and the Right Wins More Seats",
+      "2": "Spain's Right-Wing Parties Win a Majority",
+      "3": "Spain's Right Wins a Majority, Opening the Door for Vox",
+      "4": "Spain's Conservatives and Far Right Secure a Combined Majority",
+      "5": "Spain Swings Right as PP and Vox Clinch a Parliamentary Majority"
+     }
+    },
+    {
+     "id": "2026-12-01-g2",
+     "section": "g",
+     "icon": "ripple",
+     "tag": "화제",
+     "ko": "심해 벌레 몸속 '드래곤볼'",
+     "h": {
+      "1": "A Sea Worm Has Tiny 'Dragon Balls' Inside",
+      "2": "Scientists Find 'Dragon Balls' Inside a Deep-Sea Worm",
+      "3": "Deep-Sea Worm Keeps Bacteria in Tiny 'Dragon Balls'",
+      "4": "Scientists Discover 'Dragon Ball' Compartments in a Deep-Sea Mollusk",
+      "5": "Deep-Sea Glistenworm Harbors Bacteria in Multilayered 'Dragon Balls'"
+     }
+    },
+    {
+     "id": "2026-12-01-k1",
+     "section": "k",
+     "icon": "school",
+     "tag": null,
+     "ko": "세종 중학교 흉기 사건",
+     "h": {
+      "1": "Two School Workers Hurt in Sejong",
+      "2": "Former Education Office Worker Arrested After Attack at Sejong School",
+      "3": "Former Education Official Arrested After Two Staff Hurt at Sejong School",
+      "4": "Former Education Official Arrested in Sejong School Stabbing",
+      "5": "Ex-Education Official Held After Two Staff Stabbed at Sejong Middle School"
+     }
+    }
+   ],
+   "video": {
+    "id": "MQHXObxhGyA",
+    "title": "Crong Meets with a Seal"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "items": [
+    {
+     "id": "2026-11-30-g1",
+     "section": "g",
+     "icon": "peace",
+     "tag": "주요",
+     "ko": "콜롬비아 평화협정 10주년",
+     "h": {
+      "1": "Colombia's peace deal is ten years old",
+      "2": "Ten years after Colombia's peace deal",
+      "3": "Colombia's peace deal turns 10, but the work is not finished",
+      "4": "Colombia marks a decade since landmark FARC peace accord",
+      "5": "A decade on, Colombia's FARC accord faces an uncertain legacy"
+     }
+    },
+    {
+     "id": "2026-11-30-g2",
+     "section": "g",
+     "icon": "feather",
+     "tag": "화제",
+     "ko": "새가 독사를 알아본다?",
+     "h": {
+      "1": "Birds stay away from dangerous snakes",
+      "2": "Blackbirds avoid attacking rattlesnakes",
+      "3": "Blackbirds seem to know which snakes are too dangerous to attack",
+      "4": "Study finds blackbirds hold back from striking rattlesnakes",
+      "5": "Blackbirds give rattlesnakes a wide berth, puzzling researchers"
+     }
+    },
+    {
+     "id": "2026-11-30-k1",
+     "section": "k",
+     "icon": "pig-money",
+     "tag": null,
+     "ko": "정년 60세·연금 65세의 공백",
+     "h": {
+      "1": "Korea wants people to work until 65",
+      "2": "Korea plans to raise the retirement age to 65",
+      "3": "Korea debates raising the retirement age to 65",
+      "4": "Ruling party pushes to lift retirement age to 65 by 2037",
+      "5": "Korea grapples with the five-year gap between retirement and pension"
+     }
+    }
+   ],
+   "video": {
+    "id": "3wNX3egKQXs",
+    "title": "Crong’s First Word"
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "items": [
+    {
+     "id": "2026-11-29-g1",
+     "section": "g",
+     "icon": "ship",
+     "tag": "주요",
+     "ko": "영국, 예멘 후티 반군 제재",
+     "h": {
+      "1": "Britain Punishes a Group in Yemen",
+      "2": "Britain Puts New Sanctions on Yemen's Houthis",
+      "3": "Britain Puts Sanctions on Yemen's Houthi Group",
+      "4": "UK Sanctions Houthis and Four Senior Officials",
+      "5": "London Targets Houthi Leadership With Asset Freezes and Travel Bans"
+     }
+    },
+    {
+     "id": "2026-11-29-g2",
+     "section": "g",
+     "icon": "turtle",
+     "tag": "화제",
+     "ko": "장수거북, 새 산란지로 이동",
+     "h": {
+      "1": "A Big Sea Turtle Finds New Beaches",
+      "2": "The Biggest Sea Turtle Is Moving to New Beaches",
+      "3": "The World's Biggest Sea Turtle Finds New Beaches",
+      "4": "Leatherback Turtles Turn to Ecuador's Beaches as Oceans Warm",
+      "5": "Warming Seas Appear to Push Leatherbacks Toward New Nesting Beaches in Ecuador"
+     }
+    },
+    {
+     "id": "2026-11-29-k1",
+     "section": "k",
+     "icon": "music",
+     "tag": null,
+     "ko": "뉴진스 공백에 어도어 적자",
+     "h": {
+      "1": "NewJeans Is Quiet, and Its Company Loses Money",
+      "2": "NewJeans' Long Break Brings a Loss for Ador",
+      "3": "NewJeans' Long Break Hurts Its Label's Money",
+      "4": "Ador Posts Its Biggest Quarterly Loss as NewJeans Hiatus Drags On",
+      "5": "Mounting Losses Sharpen Ador's Dilemma Over a NewJeans Comeback"
+     }
+    }
+   ],
+   "video": {
+    "id": "TUN_FB5DMrI",
+    "title": "Shark Attack!"
+   }
+  },
+  {
+   "date": "2026-11-28",
+   "items": [
+    {
+     "id": "2026-11-28-g1",
+     "section": "g",
+     "icon": "gavel",
+     "tag": "주요",
+     "ko": "미국 배심원단, 화웨이 유죄 평결",
+     "h": {
+      "1": "A US Jury Says Huawei Is Guilty",
+      "2": "US Jury Finds Huawei Guilty of Stealing Secrets",
+      "3": "Huawei Found Guilty in Landmark US Trial",
+      "4": "Huawei Convicted on 10 of 12 Counts in Brooklyn Trial",
+      "5": "Huawei Convicted of Trade Secret Theft and Fraud in Landmark US Case"
+     }
+    },
+    {
+     "id": "2026-11-28-g2",
+     "section": "g",
+     "icon": "fish",
+     "tag": "화제",
+     "ko": "일각고래 엄니 속 이중 나선 비밀",
+     "h": {
+      "1": "The Secret Inside a Narwhal's Tooth",
+      "2": "Scientists Find a Double Spiral in the Narwhal's Tusk",
+      "3": "Narwhal Tusk Hides Two Opposite Spirals, Study Finds",
+      "4": "Twin Spirals Explain the Strength of the Narwhal's Tusk",
+      "5": "A Tale With a Twist: Opposing Helices Give the Narwhal Tusk Its Strength"
+     }
+    },
+    {
+     "id": "2026-11-28-k1",
+     "section": "k",
+     "icon": "shopping-cart",
+     "tag": null,
+     "ko": "홈플러스, 대형마트 전 점포 임시 휴업",
+     "h": {
+      "1": "Homeplus Closes All Its Big Stores for Now",
+      "2": "Homeplus Shuts All 67 Hypermarkets Because of Money Problems",
+      "3": "Homeplus Temporarily Closes All Its Hypermarkets",
+      "4": "Cash-Strapped Homeplus Suspends Operations at All 67 Hypermarkets",
+      "5": "Homeplus Shutters Every Hypermarket as Liquidity Crisis Deepens"
+     }
+    }
+   ],
+   "video": {
+    "id": "SylEpI7ptvs",
+    "title": "Pororo Shrunk"
+   }
+  },
+  {
+   "date": "2026-11-27",
+   "items": [
+    {
+     "id": "2026-11-27-g1",
+     "section": "g",
+     "icon": "sailboat",
+     "tag": "주요",
+     "ko": "카나리아 제도, 하루 이주민 최다 기록",
+     "h": {
+      "1": "A Record Number of People Come to Islands Near Africa",
+      "2": "Record Number of Migrants Reach Spain's Canary Islands",
+      "3": "Record 1,990 Migrants Reach Spain's Canary Islands in One Day",
+      "4": "Canary Islands Record Nearly 2,000 Migrant Arrivals in a Single Day",
+      "5": "Canary Islands Log Busiest Day on Record for Migrant Arrivals"
+     }
+    },
+    {
+     "id": "2026-11-27-g2",
+     "section": "g",
+     "icon": "satellite",
+     "tag": "화제",
+     "ko": "스페이스X 위성 100만 기 계획 승인",
+     "h": {
+      "1": "SpaceX Can Send One Million Satellites Into Space",
+      "2": "SpaceX Gets a Yes for One Million Satellites",
+      "3": "SpaceX Wins Approval for One Million Data Center Satellites",
+      "4": "US Regulator Clears SpaceX Plan for a Million Data Center Satellites",
+      "5": "SpaceX Cleared to Pursue a Million-Satellite Computing Network"
+     }
+    },
+    {
+     "id": "2026-11-27-k1",
+     "section": "k",
+     "icon": "building-skyscraper",
+     "tag": null,
+     "ko": "한남3구역 재개발 착공",
+     "h": {
+      "1": "Work Starts on Thousands of New Homes Near Itaewon",
+      "2": "Seoul Starts a Huge Housing Project Near Itaewon",
+      "3": "Work Begins on Seoul's Biggest Redevelopment, Next to Itaewon",
+      "4": "Seoul Breaks Ground on Its Largest Redevelopment as Itaewon Faces Change",
+      "5": "Seoul's Biggest-Ever Redevelopment Breaks Ground Beside Itaewon"
+     }
+    }
+   ],
+   "video": {
+    "id": "OlgngxcUb_Y",
+    "title": "Petty, You are So Cool!"
+   }
+  },
+  {
+   "date": "2026-11-26",
+   "items": [
+    {
+     "id": "2026-11-26-g1",
+     "section": "g",
+     "icon": "receipt-tax",
+     "tag": "주요",
+     "ko": "미국, 중국 등 14곳에 새 관세 추진",
+     "h": {
+      "1": "America Plans New Taxes on Goods From China",
+      "2": "US Plans New Tariffs on China, South Korea and Others",
+      "3": "US Plans New Tariffs on China, South Korea and Many Others",
+      "4": "Washington Proposes New Tariffs on China and 13 Other Partners",
+      "5": "Washington Opens a New Front in Its Trade Battles"
+     }
+    },
+    {
+     "id": "2026-11-26-g2",
+     "section": "g",
+     "icon": "building-museum",
+     "tag": "화제",
+     "ko": "세계 최대 도시 박물관, 런던 개관",
+     "h": {
+      "1": "London Opens a Very Big New Museum",
+      "2": "The World's Largest City Museum Opens in London",
+      "3": "London Opens What It Calls the World's Largest City Museum",
+      "4": "London Museum Opens in a Historic Meat Market",
+      "5": "Two Millennia of London History Under One Roof"
+     }
+    },
+    {
+     "id": "2026-11-26-k1",
+     "section": "k",
+     "icon": "microphone-2",
+     "tag": null,
+     "ko": "BTS, 대만서 아시아 투어 시작",
+     "h": {
+      "1": "A City in Taiwan Turns Purple for BTS",
+      "2": "BTS Starts the Asian Part of Its World Tour in Taiwan",
+      "3": "BTS Begins Its Asia-Pacific Tour as Kaohsiung Turns Purple",
+      "4": "BTS Launches Asia-Pacific Leg of Its Arirang World Tour",
+      "5": "Kaohsiung Rolls Out the Purple Carpet as BTS Begins Its Asian Swing"
+     }
+    }
+   ],
+   "video": {
+    "id": "GDez90-otxQ",
+    "title": "The Biggest Snowman"
+   }
+  },
+  {
+   "date": "2026-11-25",
+   "items": [
+    {
+     "id": "2026-11-25-g1",
+     "section": "g",
+     "icon": "ship",
+     "tag": "주요",
+     "ko": "우크라이나, 리비아서 러시아 군함 타격",
+     "h": {
+      "1": "Ukraine Hits a Russian Warship in Libya",
+      "2": "Ukraine Says Its Sea Drones Hit a Russian Warship in Libya",
+      "3": "Ukraine Says Its Sea Drones Struck a Russian Warship in Libya",
+      "4": "Zelenskyy Says Ukrainian Naval Drones Struck Russian Corvette in Benghazi",
+      "5": "Ukraine Takes Its Drone War to a Libyan Harbor"
+     }
+    },
+    {
+     "id": "2026-11-25-g2",
+     "section": "g",
+     "icon": "telescope",
+     "tag": "화제",
+     "ko": "빅뱅 직후 가장 먼 퀘이사 발견",
+     "h": {
+      "1": "Scientists Find a Very Old Light in Space",
+      "2": "Scientists Find the Most Distant Quasar Ever",
+      "3": "Scientists Spot the Most Distant Quasar Ever Seen",
+      "4": "Euclid Telescope Helps Find the Most Distant Quasar on Record",
+      "5": "Euclid Pushes the Cosmic Frontier Back With a Record-Breaking Quasar"
+     }
+    },
+    {
+     "id": "2026-11-25-k1",
+     "section": "k",
+     "icon": "spy",
+     "tag": null,
+     "ko": "첫 여성 국정원장 후보 지명",
+     "h": {
+      "1": "Korea May Get Its First Woman Spy Chief",
+      "2": "President Lee Picks a Woman to Lead Korea's Spy Agency",
+      "3": "Lee Changes His Security Team and Names a Woman as Spy Chief",
+      "4": "Lee Reshuffles Security Team, Taps Kang Kum-sil as First Female NIS Chief",
+      "5": "Lee Overhauls His Security Lineup, Tapping Kang Kum-sil to Break the NIS Glass Ceiling"
+     }
+    }
+   ],
+   "video": {
+    "id": "zmKkE3ZOZhQ",
+    "title": "I Envy You"
+   }
+  },
+  {
+   "date": "2026-11-24",
+   "items": [
+    {
+     "id": "2026-11-24-g1",
+     "section": "g",
+     "icon": "cpu",
+     "tag": "주요",
+     "ko": "엔비디아, 젠슨 황 CEO 복귀",
+     "h": {
+      "1": "Nvidia Brings Back Its Old Boss",
+      "2": "Nvidia Brings Back Jensen Huang as CEO",
+      "3": "Nvidia Brings Back Jensen Huang as CEO",
+      "4": "Nvidia Reinstates Jensen Huang as Chief Executive",
+      "5": "Nvidia Reinstates Huang as CEO as Intelligence Probe Continues"
+     }
+    },
+    {
+     "id": "2026-11-24-g2",
+     "section": "g",
+     "icon": "ball-football",
+     "tag": "화제",
+     "ko": "2031 여자 월드컵, 4개국 공동 개최",
+     "h": {
+      "1": "Four Countries Will Host the 2031 Women's World Cup",
+      "2": "Four Countries Will Share the 2031 Women's World Cup",
+      "3": "Four Countries Will Share the 2031 Women's World Cup",
+      "4": "US, Mexico, Costa Rica and Jamaica to Co-Host 2031 Women's World Cup",
+      "5": "FIFA Hands 2031 Women's World Cup to Four-Nation Bid"
+     }
+    },
+    {
+     "id": "2026-11-24-k1",
+     "section": "k",
+     "icon": "school",
+     "tag": null,
+     "ko": "교육부 장관, 수능 혼란에 사퇴",
+     "h": {
+      "1": "Korea's Education Minister Quits After Exam Trouble",
+      "2": "Korea's Education Minister Steps Down Over Exam Confusion",
+      "3": "Korea's Education Minister Steps Down Over Suneung Confusion",
+      "4": "Education Minister Resigns Amid Suneung Controversy",
+      "5": "Korea's Education Chief Falls on His Sword Over Suneung Chaos"
+     }
+    }
+   ],
+   "video": {
+    "id": "l3bxK_7G0BA",
+    "title": "Eddy on the Moon"
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "items": [
+    {
+     "id": "2026-11-23-g1",
+     "section": "g",
+     "icon": "world",
+     "tag": "주요",
+     "ko": "COP31 기후 회의, 합의 없이 끝나",
+     "h": {
+      "1": "Big Climate Meeting Ends With No Deal",
+      "2": "UN Climate Talks in Turkey End Without a Deal",
+      "3": "UN Climate Talks End Without a Main Deal Over Fossil Fuels",
+      "4": "COP31 Collapses Without a Deal After Fossil Fuel Dispute",
+      "5": "COP31 Ends in Deadlock as Fossil Fuel Language Splits Nations"
+     }
+    },
+    {
+     "id": "2026-11-23-g2",
+     "section": "g",
+     "icon": "building-arch",
+     "tag": "화제",
+     "ko": "로마 고대 도서관 일반 공개",
+     "h": {
+      "1": "A Very Old Library in Rome Opens Again",
+      "2": "Ancient Library in Rome Opens to Visitors",
+      "3": "Rome's Long-Buried Ulpia Library Opens to the Public",
+      "4": "Ancient Ulpia Library Reopens in Rome After Nearly a Century",
+      "5": "Rome Unveils the Restored Ulpia Library, Lost to View for a Century"
+     }
+    },
+    {
+     "id": "2026-11-23-k1",
+     "section": "k",
+     "icon": "scale",
+     "tag": null,
+     "ko": "북한 엘리트와 주민의 격차",
+     "h": {
+      "1": "Rich and Poor in North Korea",
+      "2": "Luxury for a Few, Hard Times for Many in North Korea",
+      "3": "North Korea's Elite Show Off Luxury as Ordinary People Face Rising Prices",
+      "4": "Report Highlights a Widening Divide Between North Korea's Elite and Its People",
+      "5": "Opulence at the Top, Austerity Below: North Korea's Deepening Economic Divide"
+     }
+    }
+   ],
+   "video": {
+    "id": "ffjnVzcqD8c",
+    "title": "I Can Fly"
+   }
+  },
+  {
+   "date": "2026-11-22",
+   "items": [
+    {
+     "id": "2026-11-22-g1",
+     "section": "g",
+     "icon": "shield",
+     "tag": "주요",
+     "ko": "덴마크, 그린란드 안보 협정 승인",
+     "h": {
+      "1": "Denmark Says Yes to a Greenland Deal",
+      "2": "Denmark Approves a Security Deal on Greenland",
+      "3": "Denmark Approves Security Deal With Greenland and the US",
+      "4": "Denmark Ratifies Greenland Security Pact With the US",
+      "5": "Denmark Ratifies Greenland Pact, Seeking to End a Transatlantic Rift"
+     }
+    },
+    {
+     "id": "2026-11-22-g2",
+     "section": "g",
+     "icon": "moon",
+     "tag": "화제",
+     "ko": "달 흙으로 레고 같은 벽돌을",
+     "h": {
+      "1": "Toy-Like Blocks Made From Moon Dust",
+      "2": "Scientists Turn Copied Moon Dust Into LEGO-Like Blocks",
+      "3": "Scientists Make LEGO-Like Blocks From Fake Moon Dust",
+      "4": "Engineers 3D-Print Interlocking Blocks From Simulated Moon Soil",
+      "5": "Binder-Free Moon Bricks Hint at Lunar Homes Built Like a Toy Set"
+     }
+    },
+    {
+     "id": "2026-11-22-k1",
+     "section": "k",
+     "icon": "music",
+     "tag": null,
+     "ko": "공연장 춤 금지, 풀릴까",
+     "h": {
+      "1": "Korea May Let Fans Dance at Small Music Clubs",
+      "2": "Korea Plans to Let Fans Dance Freely at Live Music Clubs",
+      "3": "Culture Minister Wants to Make Dancing Legal at Live Music Clubs",
+      "4": "Korea Moves to Lift the Dance Ban at Small Live Venues",
+      "5": "Korea Moves to End a Regulatory Quirk That Outlaws Dancing at Gigs"
+     }
+    }
+   ],
+   "video": {
+    "id": "OfMs5avjeOc",
+    "title": "A Pretty Hair Pin"
+   }
+  },
+  {
+   "date": "2026-11-21",
+   "items": [
+    {
+     "id": "2026-11-21-g1",
+     "section": "g",
+     "icon": "shield",
+     "tag": "주요",
+     "ko": "일본·인도, 군사 협력 강화 합의",
+     "h": {
+      "1": "Japan and India Will Train Together",
+      "2": "Japan and India Agree to Train Together With Real Missiles",
+      "3": "Japan and India Agree on Live-Fire Missile Training and Faster Tech Sharing",
+      "4": "Japan, India Deepen Defense Ties With Live-Fire Drills and Antenna Talks",
+      "5": "Tokyo and New Delhi Step Up Military Ties With Live-Fire Drills and Tech Transfer Talks"
+     }
+    },
+    {
+     "id": "2026-11-21-g2",
+     "section": "g",
+     "icon": "rocket",
+     "tag": "화제",
+     "ko": "보이저 1호, 지구서 1광일 도달",
+     "h": {
+      "1": "Voyager 1 Is One Light-Day Away",
+      "2": "Voyager 1 Reaches One Light-Day From Earth",
+      "3": "Voyager 1 Becomes the First Human-Made Object One Light-Day From Earth",
+      "4": "Voyager 1 Crosses the One Light-Day Mark in Interstellar Space",
+      "5": "Voyager 1 Drifts Past the One Light-Day Threshold, a First for Humanity"
+     }
+    },
+    {
+     "id": "2026-11-21-k1",
+     "section": "k",
+     "icon": "users",
+     "tag": null,
+     "ko": "한국의 '다문화 가정'이란",
+     "h": {
+      "1": "What Is a Multicultural Family in Korea?",
+      "2": "What Korea Means by a Multicultural Family",
+      "3": "Who Counts as 'Multicultural' in Korea? More People Than You Might Think",
+      "4": "Korea's Broad Definition of 'Multicultural' Shapes Who Gets Support",
+      "5": "Beyond Borders and Passports: How Korea Defines a 'Multicultural' Family"
+     }
+    }
+   ],
+   "video": {
+    "id": "YtdZtWrzVYw",
+    "title": "Crong the Great Painter"
+   }
+  },
+  {
+   "date": "2026-11-20",
+   "items": [
+    {
+     "id": "2026-11-20-g1",
+     "section": "g",
+     "icon": "chart-line",
+     "tag": "주요",
+     "ko": "앤트로픽, 사상 최대 규모 상장",
+     "h": {
+      "1": "An AI Company Sets a Big Record",
+      "2": "AI Company Anthropic Sets a Stock Market Record",
+      "3": "Anthropic's Stock Market Debut Breaks a Record",
+      "4": "Anthropic Raises About $80 Billion in Record IPO",
+      "5": "Anthropic Shatters IPO Fundraising Record as Shares Soar"
+     }
+    },
+    {
+     "id": "2026-11-20-g2",
+     "section": "g",
+     "icon": "palette",
+     "tag": "화제",
+     "ko": "고흐 그림, 경매 최고가 기록",
+     "h": {
+      "1": "A Van Gogh Painting Sells for a Record Price",
+      "2": "Van Gogh Painting Sells for a Record $190 Million",
+      "3": "Van Gogh's Blossoming Trees Sell for a Record $190.4 Million",
+      "4": "Van Gogh Painting Fetches Record $190.4 Million at Sotheby's",
+      "5": "Late Van Gogh Landscape Smashes Auction Record at $190.4 Million"
+     }
+    },
+    {
+     "id": "2026-11-20-k1",
+     "section": "k",
+     "icon": "device-mobile",
+     "tag": null,
+     "ko": "수능날 전국 휴대폰 경보 울려",
+     "h": {
+      "1": "Phones in Korea Ring Loudly on Test Day",
+      "2": "Loud Phone Alerts Sound Across Korea on Exam Day",
+      "3": "Korea Uses Emergency Phone Alerts to Fight Exam Cheating",
+      "4": "South Korea Sounds Nationwide Alerts to Catch Exam Cheats",
+      "5": "Sirens on Silent: Korea Turns Disaster Alerts Against Exam Cheats"
+     }
+    }
+   ],
+   "video": {
+    "id": "SAz3MgItmWM",
+    "title": "I Love Singing"
+   }
+  },
+  {
+   "date": "2026-11-19",
+   "items": [
+    {
+     "id": "2026-11-19-g1",
+     "section": "g",
+     "icon": "messages",
+     "tag": "주요",
+     "ko": "파키스탄, 미·이란 중재 계속",
+     "h": {
+      "1": "Pakistan Wants Peace for the United States and Iran",
+      "2": "Pakistan Promises to Keep Helping US-Iran Peace Talks",
+      "3": "Pakistan Vows to Keep Pushing for US-Iran Peace",
+      "4": "Pakistan Pledges to Pursue US-Iran Diplomacy at Regional Bloc Meeting",
+      "5": "Pakistan Doubles Down on US-Iran Mediation as Hormuz Stays Shut"
+     }
+    },
+    {
+     "id": "2026-11-19-g2",
+     "section": "g",
+     "icon": "paw",
+     "tag": "화제",
+     "ko": "세계 최대 동물 다리, 첫 손님은 코요테",
+     "h": {
+      "1": "A Big Bridge for Animals Near Los Angeles",
+      "2": "The World's Biggest Animal Bridge Gets Its First Visitor",
+      "3": "A Coyote Tries Out the World's Largest Wildlife Crossing",
+      "4": "Coyote Beats the Ribbon-Cutting at World's Largest Wildlife Crossing",
+      "5": "Wildlife Bridge Over LA Freeway Welcomes First Coyote Ahead of Debut"
+     }
+    },
+    {
+     "id": "2026-11-19-k1",
+     "section": "k",
+     "icon": "home-heart",
+     "tag": null,
+     "ko": "다문화 가정의 성인 입양",
+     "h": {
+      "1": "Adult Adoption in Multicultural Families",
+      "2": "More Multicultural Families Turn to Adult Adoption",
+      "3": "Adult Adoption: A New Side of Korea's Multicultural Families",
+      "4": "Adult Adoptions Emerge as a New Trend in Korea's Multicultural Families",
+      "5": "Adult Adoption Quietly Reshapes Korea's Multicultural Households"
+     }
+    }
+   ],
+   "video": {
+    "id": "SI9SdH2FLXM",
+    "title": "My Name is Harry"
+   }
+  },
+  {
+   "date": "2026-11-18",
+   "items": [
+    {
+     "id": "2026-11-18-g1",
+     "section": "g",
+     "icon": "ship",
+     "tag": "주요",
+     "ko": "사우디, 예멘 전쟁 사령관 교체",
+     "h": {
+      "1": "Saudi Arabia Changes Its War Commander",
+      "2": "Saudi King Replaces Commander as Rebels Gain Ground in Yemen",
+      "3": "Saudi Arabia Replaces Its Yemen War Commander as Houthis Advance",
+      "4": "Saudi King Replaces Yemen Coalition Commander After Battlefield Setbacks",
+      "5": "Riyadh Shakes Up Yemen Command as Houthis Press Toward Aden"
+     }
+    },
+    {
+     "id": "2026-11-18-g2",
+     "section": "g",
+     "icon": "fish",
+     "tag": "화제",
+     "ko": "심해 돌덩이 속 작은 생물 세상",
+     "h": {
+      "1": "Tiny Animals Live Inside Deep-Sea Rocks",
+      "2": "Scientists Find Hidden Animal Homes Inside Deep-Sea Rocks",
+      "3": "A Deep-Sea Rock Turns Out to Be Home to 245 Tiny Animals",
+      "4": "Deep-Sea Nodules Found to Shelter Unique Communities of Tiny Animals",
+      "5": "Deep-Sea Nodules Harbor Hidden Worlds, Complicating the Case for Mining"
+     }
+    },
+    {
+     "id": "2026-11-18-k1",
+     "section": "k",
+     "icon": "crown",
+     "tag": null,
+     "ko": "K드라마, 서양풍 왕실 판타지 유행",
+     "h": {
+      "1": "Korean Actors Play Kings and Queens in Europe-Style Dramas",
+      "2": "K-Dramas Move to Make-Believe European Kingdoms",
+      "3": "Why K-Dramas Are Heading to Imaginary European Courts",
+      "4": "K-Drama Embraces European-Style Royal Fantasy",
+      "5": "From Joseon to Make-Believe Empires: K-Drama's Royal Romantasy Moment"
+     }
+    }
+   ],
+   "video": {
+    "id": "Qed9A7E_fkY",
+    "title": "Sailing in the Forest"
+   }
+  },
+  {
+   "date": "2026-11-17",
+   "items": [
+    {
+     "id": "2026-11-17-g1",
+     "section": "g",
+     "icon": "robot-off",
+     "tag": "주요",
+     "ko": "'킬러 로봇' 규제, 제네바 회의",
+     "h": {
+      "1": "Countries Talk About Rules for Killer Robots",
+      "2": "Countries Meet to Discuss Rules for Killer Robots",
+      "3": "Geneva Talks Weigh Rules for Weapons That Choose Their Own Targets",
+      "4": "Geneva Conference Weighs Talks on Lethal Autonomous Weapons",
+      "5": "Geneva Weighs First Global Talks on 'Killer Robots' as Major Powers Hesitate"
+     }
+    },
+    {
+     "id": "2026-11-17-g2",
+     "section": "g",
+     "icon": "movie",
+     "tag": "화제",
+     "ko": "새 제임스 본드, 로버트 패틴슨",
+     "h": {
+      "1": "Robert Pattinson Is the New James Bond",
+      "2": "Fans Finally Know the Next James Bond: Robert Pattinson",
+      "3": "Robert Pattinson Named the Next James Bond",
+      "4": "Robert Pattinson Cast as the Seventh James Bond",
+      "5": "Pattinson Lands the Licence: Amazon Era of 007 Begins"
+     }
+    },
+    {
+     "id": "2026-11-17-k1",
+     "section": "k",
+     "icon": "building-community",
+     "tag": null,
+     "ko": "유학생 늘자 서울 주거에 해외 투자 관심",
+     "h": {
+      "1": "More Foreign Students in Seoul Need Homes",
+      "2": "Foreign Student Boom Draws Global Investors to Seoul Housing",
+      "3": "Seoul's Foreign Student Boom Catches Global Investors' Eye",
+      "4": "Foreign Student Surge Puts Seoul Housing on Global Investors' Radar",
+      "5": "Seoul's International Student Boom Lures Global Capital into Campus Housing"
+     }
+    }
+   ],
+   "video": {
+    "id": "HVJXovyFOnA",
+    "title": "Snow White, Loopy"
+   }
+  },
+  {
+   "date": "2026-11-16",
+   "items": [
+    {
+     "id": "2026-11-16-g1",
+     "section": "g",
+     "icon": "drone",
+     "tag": "주요",
+     "ko": "바레인, 이란 드론 공격 막았다",
+     "h": {
+      "1": "Bahrain Says It Stopped Attacks From Iran",
+      "2": "Bahrain Says It Stopped Iranian Drone Attacks",
+      "3": "Bahrain Says It Shot Down Iranian Drone Attacks",
+      "4": "Bahrain Intercepts Iranian Drones as Tehran Claims Strike on U.S. Base",
+      "5": "Bahrain Repels Iranian Drone Barrage as Tehran Claims Hit on U.S. Radar"
+     }
+    },
+    {
+     "id": "2026-11-16-g2",
+     "section": "g",
+     "icon": "rocket",
+     "tag": "화제",
+     "ko": "스타십, 발사탑 팔에 공중 포획",
+     "h": {
+      "1": "Giant Arms Catch a Spaceship",
+      "2": "SpaceX Catches Starship in the Air for the First Time",
+      "3": "SpaceX Catches a Returning Starship in Midair for the First Time",
+      "4": "SpaceX Catches Starship in Midair After Orbital Flight",
+      "5": "Starship Plucked From the Sky in a Spaceflight First"
+     }
+    },
+    {
+     "id": "2026-11-16-k1",
+     "section": "k",
+     "icon": "certificate",
+     "tag": null,
+     "ko": "세무사 시험 수석, AI 부정행위 자백",
+     "h": {
+      "1": "Top Test Taker Says He Cheated With AI",
+      "2": "Tax Exam's Top Scorer Admits Cheating With AI",
+      "3": "Tax Exam's Top Scorer Admits to AI-Assisted Cheating",
+      "4": "Top Scorer on Korea's Tax Accountant Exam Admits AI Cheating",
+      "5": "Tax Exam Topper's AI Cheating Confession Rattles Korea Ahead of Suneung"
+     }
+    }
+   ],
+   "video": {
+    "id": "y8DT4tI8B48",
+    "title": "It’s a Dinosaur!"
+   }
+  },
+  {
+   "date": "2026-11-15",
+   "items": [
+    {
+     "id": "2026-11-15-g1",
+     "section": "g",
+     "icon": "users-group",
+     "tag": "주요",
+     "ko": "트럼프·시진핑·푸틴 첫 3자 회담",
+     "h": {
+      "1": "Three Big Leaders Will Meet in China",
+      "2": "Leaders of the US, China and Russia to Meet Together",
+      "3": "Trump, Xi and Putin Plan First Three-Way Meeting",
+      "4": "White House Confirms First Trump-Xi-Putin Meeting",
+      "5": "Trump, Xi and Putin to Hold Unprecedented Summit in Shenzhen"
+     }
+    },
+    {
+     "id": "2026-11-15-g2",
+     "section": "g",
+     "icon": "coffee",
+     "tag": "화제",
+     "ko": "커피 찌꺼기로 바이오 연료를",
+     "h": {
+      "1": "Old Coffee Can Become Fuel",
+      "2": "Scientists Turn Used Coffee into Fuel",
+      "3": "A Simple Way to Turn Coffee Waste into Fuel",
+      "4": "Researchers Find Simple Method to Turn Coffee Waste into Fuel",
+      "5": "From Cup to Tank: Coffee Grounds Offer a Simple Route to Biodiesel"
+     }
+    },
+    {
+     "id": "2026-11-15-k1",
+     "section": "k",
+     "icon": "snowflake",
+     "tag": null,
+     "ko": "수능 아침, 6년 만에 영하 예보",
+     "h": {
+      "1": "A Cold Morning for the Big Test",
+      "2": "Suneung Morning May Be Below Zero",
+      "3": "Seoul May See First Subzero Suneung Morning in Six Years",
+      "4": "Seoul Braces for First Subzero Suneung Morning Since 2020",
+      "5": "Exam Day Chill: Seoul Faces First Subzero Suneung Morning in Six Years"
+     }
+    }
+   ],
+   "video": {
+    "id": "_oCF-A9P5GE",
+    "title": "Poby the Photographer"
+   }
+  },
+  {
+   "date": "2026-11-14",
+   "items": [
+    {
+     "id": "2026-11-14-g1",
+     "section": "g",
+     "icon": "cloud-off",
+     "tag": "주요",
+     "ko": "MS 365 전 세계 장애, 이틀째",
+     "h": {
+      "1": "Microsoft Email Stops for Many People",
+      "2": "Big Microsoft Outage Stops Email and Teams",
+      "3": "Microsoft Outage Hits Email and Teams Around the World",
+      "4": "Microsoft 365 Outage Disrupts Email and Teams Worldwide",
+      "5": "Sweeping Microsoft 365 Outage Leaves Users Worldwide Cut Off"
+     }
+    },
+    {
+     "id": "2026-11-14-g2",
+     "section": "g",
+     "icon": "ball-football",
+     "tag": "화제",
+     "ko": "포체티노, 맨유 새 감독 됐다",
+     "h": {
+      "1": "American Team Coach Goes to Manchester United",
+      "2": "Pochettino Leaves American Team for Manchester United",
+      "3": "U.S. Soccer Coach Pochettino Leaves to Lead Manchester United",
+      "4": "Pochettino Quits U.S. Job to Take Charge at Manchester United",
+      "5": "Pochettino Trades U.S. Post for the Old Trafford Hot Seat"
+     }
+    },
+    {
+     "id": "2026-11-14-k1",
+     "section": "k",
+     "icon": "soup",
+     "tag": null,
+     "ko": "멕시코 셰프, 구미 라면대회 우승",
+     "h": {
+      "1": "Mexican Cook Wins Ramyeon Contest",
+      "2": "Mexican Chef Wins Gumi Ramyeon Contest with Beer",
+      "3": "Mexican Chef's Beer Ramyeon Wins Contest in Gumi",
+      "4": "Beer-Infused Shin Ramyun Wins Gumi's Global Ramyun Challenge",
+      "5": "Chipotle, Butter and Beer: A Mexican Twist Takes Gumi's Ramyun Crown"
+     }
+    }
+   ],
+   "video": {
+    "id": "U0ciugN4mDs",
+    "title": "Learning How to Swim"
+   }
+  },
+  {
+   "date": "2026-11-13",
+   "items": [
+    {
+     "id": "2026-11-13-g1",
+     "section": "g",
+     "icon": "users-group",
+     "tag": "주요",
+     "ko": "러·우, 대규모 포로 교환 합의",
+     "h": {
+      "1": "Russia and Ukraine Will Trade Prisoners",
+      "2": "Russia and Ukraine Agree to Trade Prisoners",
+      "3": "Russia and Ukraine Agree to a Large Prisoner Exchange",
+      "4": "Russia and Ukraine Agree to Major Prisoner Swap in Abu Dhabi",
+      "5": "Abu Dhabi Talks Yield Major POW Swap but No Ceasefire"
+     }
+    },
+    {
+     "id": "2026-11-13-g2",
+     "section": "g",
+     "icon": "ship",
+     "tag": "화제",
+     "ko": "전설의 여객선, 세계 최대 인공 암초로",
+     "h": {
+      "1": "A Big Old Ship Is Now a Home for Fish",
+      "2": "Famous Ocean Liner Becomes a Giant Home for Fish",
+      "3": "A Famous Old Ship Becomes the World's Largest Artificial Reef",
+      "4": "SS United States Sunk to Become World's Largest Artificial Reef",
+      "5": "Record-Breaking Liner Scuttled to Create World's Largest Artificial Reef"
+     }
+    },
+    {
+     "id": "2026-11-13-k1",
+     "section": "k",
+     "icon": "id",
+     "tag": null,
+     "ko": "F-4 동포 비자, 할 수 있는 일은?",
+     "h": {
+      "1": "Korean Roots, New Jobs in Korea",
+      "2": "F-4 Visa Holders Can Now Do More Jobs in Korea",
+      "3": "Working in Korea on an F-4 Visa: What Is Allowed?",
+      "4": "What F-4 Visa Holders Can and Cannot Do at Work in Korea",
+      "5": "F-4 Visa Reforms Widen Job Options for Overseas Koreans, With Caveats"
+     }
+    }
+   ],
+   "video": {
+    "id": "A-nB2Z4UeU4",
+    "title": "Petty’s House"
+   }
+  },
+  {
+   "date": "2026-11-12",
+   "items": [
+    {
+     "id": "2026-11-12-g1",
+     "section": "g",
+     "icon": "home-dollar",
+     "tag": "주요",
+     "ko": "스페인 14년 만의 총파업, 집값 항의",
+     "h": {
+      "1": "Workers in Spain Stop Work Over Home Prices",
+      "2": "Millions in Spain Strike Over High Rents",
+      "3": "Spain Holds Its First General Strike in 14 Years Over Housing",
+      "4": "Spain's First General Strike in 14 Years Targets Soaring Housing Costs",
+      "5": "Housing Anger Brings Spain to a Standstill in First General Strike Since 2012"
+     }
+    },
+    {
+     "id": "2026-11-12-g2",
+     "section": "g",
+     "icon": "coin",
+     "tag": "화제",
+     "ko": "찌그러진 192년 된 은화의 비밀",
+     "h": {
+      "1": "An Old Bent Coin Has a Secret",
+      "2": "Scientists Solve the Mystery of a Bent 1834 Coin",
+      "3": "A Bent 1834 Coin Reveals a 192-Year-Old Secret",
+      "4": "Lab Tests Suggest a Mangled 1834 Sixpence Was Damaged at the Mint",
+      "5": "Forensic Study Traces a Mangled 1834 Sixpence's Scars Back to the Mint"
+     }
+    },
+    {
+     "id": "2026-11-12-k1",
+     "section": "k",
+     "icon": "flag",
+     "tag": null,
+     "ko": "귀화 면접 준비하는 결혼이민자들",
+     "h": {
+      "1": "Wives From Abroad Study to Become Korean",
+      "2": "Marriage Immigrants Prepare for Korean Citizenship Interviews",
+      "3": "Marriage Immigrants in Seoul Prepare for Their Citizenship Interview",
+      "4": "Inside a Seoul Classroom Where Marriage Immigrants Rehearse for Naturalization",
+      "5": "Anthem, Flag and History: Marriage Immigrants Cram for Korea's Naturalization Interview"
+     }
+    }
+   ],
+   "video": {
+    "id": "K03YBri80zM",
+    "title": "Hello, Friends"
+   }
+  },
+  {
+   "date": "2026-11-11",
+   "items": [
+    {
+     "id": "2026-11-11-g1",
+     "section": "g",
+     "icon": "messages",
+     "tag": "주요",
+     "ko": "러시아·우크라이나, 아부다비 평화 회담",
+     "h": {
+      "1": "Russia and Ukraine Talk Again",
+      "2": "Russia and Ukraine Hold New Peace Talks",
+      "3": "Russia, Ukraine and the US Hold Talks in Abu Dhabi",
+      "4": "US-Mediated Russia-Ukraine Talks Resume in Abu Dhabi",
+      "5": "Russia and Ukraine Return to the Table in Abu Dhabi, Still Far Apart"
+     }
+    },
+    {
+     "id": "2026-11-11-g2",
+     "section": "g",
+     "icon": "atom",
+     "tag": "화제",
+     "ko": "CERN, 100억 분의 1 입자 붕괴 포착",
+     "h": {
+      "1": "Scientists Find a Very Rare Change",
+      "2": "CERN Finds Signs of a One-in-Ten-Billion Event",
+      "3": "After 40 Years, CERN Finds Evidence of an Ultra-Rare Decay",
+      "4": "CERN Experiment Reports Evidence of One-in-Ten-Billion Particle Decay",
+      "5": "CERN Physicists Glimpse a Decay Four Decades in the Making"
+     }
+    },
+    {
+     "id": "2026-11-11-k1",
+     "section": "k",
+     "icon": "cpu",
+     "tag": null,
+     "ko": "엔비디아 논란, 韓 반도체 수출 부담",
+     "h": {
+      "1": "A Problem at Nvidia Worries Korean Chip Makers",
+      "2": "Nvidia Controversy Worries Korean Chipmakers",
+      "3": "Nvidia Controversy Raises Export Worries for Korean Chipmakers",
+      "4": "Nvidia Probe Puts Korean Chipmakers on Alert Over Export Rules",
+      "5": "Nvidia Espionage Questions Cast a Shadow Over Korea's Chip Exporters"
+     }
+    }
+   ],
+   "video": {
+    "id": "TspCk-4_tUM",
+    "title": "Who Did This"
+   }
+  },
+  {
+   "date": "2026-11-10",
+   "items": [
+    {
+     "id": "2026-11-10-g1",
+     "section": "g",
+     "icon": "gavel",
+     "tag": "주요",
+     "ko": "대만 공산당 대표, 中 지원 혐의 구금",
+     "h": {
+      "1": "Taiwan Party Leader Must Stay in Custody",
+      "2": "Taiwan Court Detains Small Party Leader",
+      "3": "Taiwan Detains Party Leader Over Alleged Chinese Support",
+      "4": "Taiwan Detains Communist Party Chief in China Funding Probe",
+      "5": "Taiwan Detains Fringe Communist Leader Amid Beijing Meddling Claims"
+     }
+    },
+    {
+     "id": "2026-11-10-g2",
+     "section": "g",
+     "icon": "planet",
+     "tag": "화제",
+     "ko": "화성, 아직 화산 활동 중일 수도",
+     "h": {
+      "1": "Is Mars Still Hot Inside?",
+      "2": "Strange Gas Suggests Mars Is Not Asleep",
+      "3": "Mysterious Gas Hints Mars May Still Be Volcanically Active",
+      "4": "Puzzling Gas Over Mars Volcano Hints at Hidden Magma",
+      "5": "Seasonal Gas Burst Revives Debate Over Martian Volcanism"
+     }
+    },
+    {
+     "id": "2026-11-10-k1",
+     "section": "k",
+     "icon": "world",
+     "tag": null,
+     "ko": "한미 합의, 미 의회가 새 변수",
+     "h": {
+      "1": "Korea's Deal With America May Be Slow",
+      "2": "US Election Could Slow Korea's Deal With Trump",
+      "3": "Korea-US Deal Now Depends on Two Powers in Washington",
+      "4": "Seoul's Deal With Trump Faces a Divided Washington",
+      "5": "Divided Washington Clouds Seoul's Grand Bargain With Trump"
+     }
+    }
+   ],
+   "video": {
+    "id": "7uXLxPr0miY",
+    "title": "I’m Super Crong"
+   }
+  },
+  {
+   "date": "2026-11-09",
+   "items": [
+    {
+     "id": "2026-11-09-g1",
+     "section": "g",
+     "icon": "alert-triangle",
+     "tag": "주요",
+     "ko": "폴란드 크라쿠프 광장 총격, 6명 사망",
+     "h": {
+      "1": "A Sad Day in a Famous Square",
+      "2": "Gunman Attacks Famous Square in Poland",
+      "3": "Gunman Kills Six in Krakow's Main Square",
+      "4": "Gunman Kills Six in Krakow's Historic Main Square",
+      "5": "Lone Gunman Kills Six in Krakow, Shaking a Nation Unused to Mass Shootings"
+     }
+    },
+    {
+     "id": "2026-11-09-g2",
+     "section": "g",
+     "icon": "car",
+     "tag": "화제",
+     "ko": "테슬라, 사이버트럭 생산 중단 예고",
+     "h": {
+      "1": "Tesla Will Stop Making a Strange Truck",
+      "2": "Tesla to End Cybertruck Production",
+      "3": "Tesla Will Stop Making the Cybertruck",
+      "4": "Tesla to Wind Down Cybertruck Production by Mid-2027",
+      "5": "Tesla Pulls the Plug on the Cybertruck to Bet Big on Robotaxis"
+     }
+    },
+    {
+     "id": "2026-11-09-k1",
+     "section": "k",
+     "icon": "snowflake",
+     "tag": null,
+     "ko": "서울 첫눈, 작년보다 26일 빨라",
+     "h": {
+      "1": "First Snow in Seoul Comes Early",
+      "2": "Seoul's First Snow Arrives Early",
+      "3": "Seoul Sees Its First Snow Almost a Month Early",
+      "4": "Seoul Records First Snowfall 26 Days Earlier Than Last Year",
+      "5": "Seoul's First Snow Lands Nearly a Month Early as Cold Snap Bites"
+     }
+    }
+   ],
+   "video": {
+    "id": "GIQhMS3-7VY",
+    "title": "The Genius Cook"
+   }
+  },
+  {
+   "date": "2026-11-08",
+   "items": [
+    {
+     "id": "2026-11-08-g1",
+     "section": "g",
+     "icon": "alert-triangle",
+     "tag": "주요",
+     "ko": "예멘 수도 인근 공습, 최소 22명 사망",
+     "h": {
+      "1": "Bombs hit a village in Yemen",
+      "2": "Airstrikes near Yemen's capital kill at least 22",
+      "3": "Airstrikes near Yemen's capital kill at least 22 people",
+      "4": "Airstrikes near Sanaa kill at least 22; Houthis blame Saudi Arabia",
+      "5": "Deadly strikes near Sanaa deepen fears for Yemen's fragile truce"
+     }
+    },
+    {
+     "id": "2026-11-08-g2",
+     "section": "g",
+     "icon": "ball-football",
+     "tag": "화제",
+     "ko": "호날두, 포르투갈 대표팀 은퇴 발표",
+     "h": {
+      "1": "Ronaldo stops playing for Portugal",
+      "2": "Ronaldo says goodbye to Portugal's national team",
+      "3": "Ronaldo retires from Portugal's national team",
+      "4": "Cristiano Ronaldo ends his record-breaking career with Portugal",
+      "5": "Ronaldo bows out of international football, ending a record-shattering era"
+     }
+    },
+    {
+     "id": "2026-11-08-k1",
+     "section": "k",
+     "icon": "bike",
+     "tag": null,
+     "ko": "여행 유튜버, 볼리비아서 사고로 숨져",
+     "h": {
+      "1": "A Korean cycling YouTuber dies in Bolivia",
+      "2": "Korean travel YouTuber killed in Bolivia road accident",
+      "3": "Korean cycling YouTuber 'Jin's Travel' dies in Bolivia hit-and-run",
+      "4": "Korean travel YouTuber killed in hit-and-run during Bolivia cycling trip",
+      "5": "Cycling YouTuber 'Jin's Travel' killed in Bolivian hit-and-run"
+     }
+    }
+   ],
+   "video": {
+    "id": "TuUX11pTBV4",
+    "title": "Thanks, Harry!"
+   }
+  },
+  {
+   "date": "2026-11-07",
+   "items": [
+    {
+     "id": "2026-11-07-g1",
+     "section": "g",
+     "icon": "tent",
+     "tag": null,
+     "ko": "수단 난민 1,540만 명 쉼터 위기",
+     "h": {
+      "1": "Millions in Sudan need a safe place to live",
+      "2": "UN: Millions in Sudan need shelter, but money is short",
+      "3": "UN warns millions of Sudanese may lose shelter",
+      "4": "UN agencies warn millions in Sudan risk losing shelter",
+      "5": "UN sounds alarm as Sudan's shelter crisis deepens"
+     }
+    },
+    {
+     "id": "2026-11-07-g2",
+     "section": "g",
+     "icon": "plane-departure",
+     "tag": null,
+     "ko": "유럽 방송사·항공편 폭탄 위협",
+     "h": {
+      "1": "Fake bomb warnings worry Europe",
+      "2": "Bomb threat emails reach TV stations in Europe",
+      "3": "Bomb threats hit European newsrooms after flight scares",
+      "4": "Hoax bomb threats spread from airlines to European newsrooms",
+      "5": "Hoax bomb threat campaign widens to European broadcasters"
+     }
+    },
+    {
+     "id": "2026-11-07-k1",
+     "section": "k",
+     "icon": "trending-down",
+     "tag": null,
+     "ko": "AI 우려에 코스피 6% 급락",
+     "h": {
+      "1": "Korean stock prices fall a lot",
+      "2": "The Kospi drops 6 percent on AI worries",
+      "3": "Kospi falls 6 percent as AI fears hit chip stocks",
+      "4": "Kospi plunges 6 percent as AI sell-off deepens",
+      "5": "Kospi tumbles 6 percent in brutal AI-driven rout"
+     }
+    }
+   ],
+   "video": {
+    "id": "WA-kkTsCBIk",
+    "title": "I Am Not a Bed Wetter"
+   }
+  },
+  {
+   "date": "2026-11-06",
+   "items": [
+    {
+     "id": "2026-11-06-g1",
+     "section": "g",
+     "icon": "gavel",
+     "tag": null,
+     "ko": "나이지리아 법원, 야당 대선 후보 무효",
+     "h": {
+      "1": "A court in Nigeria stops a top candidate",
+      "2": "Nigerian court cancels a top candidate's run for president",
+      "3": "Nigerian court voids leading opposition candidate's bid",
+      "4": "Nigerian court voids Atiku Abubakar's presidential candidacy",
+      "5": "Nigerian court strikes down Atiku's candidacy weeks before the vote"
+     }
+    },
+    {
+     "id": "2026-11-06-g2",
+     "section": "g",
+     "icon": "scale",
+     "tag": null,
+     "ko": "조슈아 웡, 징역 10년 추가 선고",
+     "h": {
+      "1": "Hong Kong activist gets ten more years in prison",
+      "2": "Joshua Wong gets ten more years in prison",
+      "3": "Hong Kong activist Joshua Wong sentenced to ten more years",
+      "4": "Joshua Wong handed ten more years for foreign collusion",
+      "5": "Joshua Wong jailed for another decade as Hong Kong crackdown grinds on"
+     }
+    },
+    {
+     "id": "2026-11-06-k1",
+     "section": "k",
+     "icon": "package",
+     "tag": null,
+     "ko": "주한미군 2명, 합성 대마 밀반입 혐의",
+     "h": {
+      "1": "Two American soldiers in Korea are accused of bringing in drugs",
+      "2": "Two US service members accused of mailing fake cannabis to Korea",
+      "3": "Two US service members accused of smuggling synthetic cannabis by military mail",
+      "4": "Customs refers two US service members to prosecutors over cannabinoid smuggling",
+      "5": "Military mail exposed as smuggling route as two US troops face cannabinoid charges"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-11-05",
+   "items": [
+    {
+     "id": "2026-11-05-g1",
+     "section": "g",
+     "icon": "building-bank",
+     "tag": null,
+     "ko": "트럼프, 이스라엘 연 40억 달러 원조 중단 예고",
+     "h": {
+      "1": "The United States will stop giving money to Israel",
+      "2": "Trump says US aid to Israel will end next year",
+      "3": "Trump says the US will end yearly aid to Israel in 2027",
+      "4": "Trump says annual US military aid to Israel will end in 2027",
+      "5": "Trump moves to wind down Israel's $4 billion in annual US aid"
+     }
+    },
+    {
+     "id": "2026-11-05-g2",
+     "section": "g",
+     "icon": "shield",
+     "tag": null,
+     "ko": "그린란드 의회, 미·덴마크 안보협정 승인",
+     "h": {
+      "1": "Greenland says yes to a safety deal",
+      "2": "Greenland approves a security deal with Denmark and the US",
+      "3": "Greenland lawmakers approve a security deal with Denmark and the US",
+      "4": "Greenland ratifies trilateral security pact with Denmark and US",
+      "5": "Greenland signs off on Arctic security pact after months of US pressure"
+     }
+    },
+    {
+     "id": "2026-11-05-k1",
+     "section": "k",
+     "icon": "school",
+     "tag": null,
+     "ko": "QS 아시아 대학 순위, 국내 대학 절반 하락",
+     "h": {
+      "1": "Many Korean universities go down in an Asia ranking",
+      "2": "Half of Korean universities drop in Asia ranking",
+      "3": "More than half of Korean universities fall in QS Asia ranking",
+      "4": "Korean universities slide in QS Asia ranking as regional schools struggle",
+      "5": "QS Asia rankings: Korea's elite hold firm as regional universities lose ground"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-11-04",
+   "items": [
+    {
+     "id": "2026-11-04-g1",
+     "section": "g",
+     "icon": "ship",
+     "tag": null,
+     "ko": "이란, 호르무즈 이틀 내 재개방 제안",
+     "h": {
+      "1": "Iran says it can open a sea road in two days",
+      "2": "Iran says it can reopen a key sea route in two days",
+      "3": "Iran offers to reopen the Strait of Hormuz in two days",
+      "4": "Iran offers two-day plan to reopen Hormuz if US meets demands",
+      "5": "Tehran dangles two-day Hormuz reopening, with strings attached"
+     }
+    },
+    {
+     "id": "2026-11-04-g2",
+     "section": "g",
+     "icon": "steering-wheel",
+     "tag": null,
+     "ko": "안토넬리, 역대 최연소 F1 챔피언",
+     "h": {
+      "1": "A 20-year-old wins the top car racing prize",
+      "2": "Kimi Antonelli becomes the youngest Formula One champion",
+      "3": "Antonelli, 20, becomes Formula One's youngest-ever champion",
+      "4": "Antonelli clinches F1 title to become youngest-ever champion",
+      "5": "Antonelli, 20, rewrites F1 history as its youngest-ever champion"
+     }
+    },
+    {
+     "id": "2026-11-04-k1",
+     "section": "k",
+     "icon": "run",
+     "tag": null,
+     "ko": "샤이니 민호, 마라톤 논란 사과",
+     "h": {
+      "1": "Minho says sorry after his marathon",
+      "2": "SHINee's Minho apologizes after marathon video",
+      "3": "Shinee's Minho apologizes over marathon controversy",
+      "4": "SHINee's Minho apologizes, rejects marathon result over pacing row",
+      "5": "SHINee's Minho renounces marathon time amid pacing controversy"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-11-03",
+   "items": [
+    {
+     "id": "2026-11-03-g1",
+     "section": "g",
+     "icon": "checkbox",
+     "tag": null,
+     "ko": "불가리아 첫 여성 대통령 당선",
+     "h": {
+      "1": "Bulgaria has its first woman president",
+      "2": "Bulgaria elects its first woman president",
+      "3": "Bulgaria elects its first woman president in a runoff",
+      "4": "Iotova becomes Bulgaria's first elected female president",
+      "5": "Bulgaria hands presidency to a woman for the first time"
+     }
+    },
+    {
+     "id": "2026-11-03-g2",
+     "section": "g",
+     "icon": "fridge",
+     "tag": null,
+     "ko": "유럽 마트 냉장고 해킹 피해",
+     "h": {
+      "1": "Hackers attack supermarket fridges in Europe",
+      "2": "Cyberattacks hit supermarket fridges in five countries",
+      "3": "Hackers target supermarket freezers in Europe",
+      "4": "Apparent cyberattacks disrupt supermarket refrigeration across Europe",
+      "5": "Suspected hackers send supermarket freezers into meltdown across Europe"
+     }
+    },
+    {
+     "id": "2026-11-03-k1",
+     "section": "k",
+     "icon": "coffee",
+     "tag": null,
+     "ko": "BTS 지민 부친 카페 1년 뒤 폐업",
+     "h": {
+      "1": "Jimin's father's cafe will close",
+      "2": "Cafe run by Jimin's father to close next year",
+      "3": "Busan cafe run by BTS Jimin's father to close in a year",
+      "4": "Fan favorite cafe run by Jimin's father to close after one more year",
+      "5": "Jimin's father to shutter beloved Busan fan cafe after one final year"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-11-01",
+   "items": [
+    {
+     "id": "2026-11-01-g1",
+     "section": "g",
+     "icon": "gavel",
+     "tag": null,
+     "ko": "폴란드 헌법재판소장 직무정지 갈등",
+     "h": {
+      "1": "A big fight over Poland's top court",
+      "2": "Poland's leaders fight over the top court",
+      "3": "Poland's top court in crisis as its head is suspended",
+      "4": "Poland's constitutional court chief suspended, sparking political clash",
+      "5": "Poland's court crisis boils over as tribunal chief is suspended"
+     }
+    },
+    {
+     "id": "2026-11-01-g2",
+     "section": "g",
+     "icon": "bus",
+     "tag": null,
+     "ko": "점령지 올레시키 주민 대피",
+     "h": {
+      "1": "People leave a town held by Russia",
+      "2": "A short ceasefire helps people leave Oleshky",
+      "3": "Rare local ceasefire lets Oleshky residents reach Ukraine",
+      "4": "Oleshky residents reach Ukraine under rare local truce",
+      "5": "Localized truce opens rare escape route from occupied Oleshky"
+     }
+    },
+    {
+     "id": "2026-11-01-k1",
+     "section": "k",
+     "icon": "device-gamepad-2",
+     "tag": null,
+     "ko": "콜오브듀티, 이태원 영상 사과",
+     "h": {
+      "1": "Game company says sorry for Itaewon video",
+      "2": "Call of Duty maker apologizes for Itaewon video",
+      "3": "Call of Duty publisher apologizes for using Itaewon footage",
+      "4": "Activision apologizes, will cut Itaewon footage from Call of Duty",
+      "5": "Activision says sorry over Itaewon footage in new Call of Duty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-10-31",
+   "items": [
+    {
+     "id": "2026-10-31-g1",
+     "section": "g",
+     "icon": "building-bank",
+     "tag": null,
+     "ko": "라가르드 ECB 총재, 조기 사임 발표",
+     "h": {
+      "1": "The head of a big European bank will leave early",
+      "2": "European Central Bank head to step down early",
+      "3": "ECB President Lagarde to step down nine months early",
+      "4": "ECB's Lagarde to leave nine months before end of term",
+      "5": "Lagarde to bow out of ECB early, setting up succession race"
+     }
+    },
+    {
+     "id": "2026-10-31-g2",
+     "section": "g",
+     "icon": "checkbox",
+     "tag": null,
+     "ko": "이스라엘 선관위, 부정선거 주장 일축",
+     "h": {
+      "1": "Israel's election office says there is no proof of cheating",
+      "2": "Israel's election committee rejects claims of a stolen vote",
+      "3": "Israel's election committee: 'No basis' for fraud claims",
+      "4": "Israel's election officials reject Likud's claim of a stolen vote",
+      "5": "Israel's election watchdog dismisses Likud's 'stolen election' charge"
+     }
+    },
+    {
+     "id": "2026-10-31-k1",
+     "section": "k",
+     "icon": "shield",
+     "tag": null,
+     "ko": "무단 외출 64회 장교, 정직 2개월 유지",
+     "h": {
+      "1": "Army officer left his base 64 times",
+      "2": "Court supports punishment for army officer who often left his base",
+      "3": "Court upholds suspension of officer who left base 64 times",
+      "4": "Court backs suspension of officer who left base 64 times",
+      "5": "'I need to feed my lizard': court upholds officer's suspension"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "items": [
+    {
+     "id": "2026-10-29-k1",
+     "section": "k",
+     "icon": "cpu",
+     "tag": null,
+     "ko": "SK하이닉스, AI 메모리 수요로 사상 최대 실적",
+     "h": {
+      "1": "SK hynix makes record money from AI chips",
+      "2": "SK hynix earns record profit as AI chip sales grow",
+      "3": "SK hynix posts record profit on AI memory demand",
+      "4": "SK hynix posts record quarterly profit on AI memory demand",
+      "5": "SK hynix smashes profit record on AI-fueled memory boom"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-10-26",
+   "items": [
+    {
+     "id": "2026-10-26-g1",
+     "section": "g",
+     "icon": "plane",
+     "tag": null,
+     "ko": "미국의 대규모 이란 공습 계획",
+     "h": {
+      "3": "US has plans for major Iran strikes if Trump chooses"
+     }
+    },
+    {
+     "id": "2026-10-26-k1",
+     "section": "k",
+     "icon": "mail",
+     "tag": null,
+     "ko": "북한, DMZ 지뢰 폭발 관련 안보리에 서한",
+     "h": {
+      "3": "N. Korea calls DMZ mine blast a S. Korean fabrication"
+     }
+    }
+   ]
+  }
+ ]
+}
