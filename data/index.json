@@ -1,6 +1,57 @@
 {
- "updated": "2026-11-30T21:17:54Z",
+ "updated": "2026-12-01T21:26:04Z",
  "days": [
+  {
+   "date": "2026-12-02",
+   "items": [
+    {
+     "id": "2026-12-02-g1",
+     "section": "g",
+     "icon": "car",
+     "tag": "주요",
+     "ko": "포드, 독일 자동차 생산 중단",
+     "h": {
+      "1": "Ford Will Stop Making Cars in Germany",
+      "2": "Ford to End Car Production in Germany",
+      "3": "Ford to End Nearly a Century of Car Production in Germany",
+      "4": "Ford to Halt Vehicle Production in Germany by 2028",
+      "5": "Ford to Pull the Plug on a Century of German Car-Making"
+     }
+    },
+    {
+     "id": "2026-12-02-g2",
+     "section": "g",
+     "icon": "skull",
+     "tag": "화제",
+     "ko": "고대 두개골이 밝힌 진화의 비밀",
+     "h": {
+      "1": "Old Skulls Tell a New Story",
+      "2": "87 Old Skulls Change the Story of Our Brains",
+      "3": "Ancient Skulls Suggest Luck Shaped Our Big Brains",
+      "4": "Skull Study Says Chance Played a Bigger Role in Human Evolution",
+      "5": "Was Our Big Brain a Lucky Accident? Fossil Skulls Hint at Chance"
+     }
+    },
+    {
+     "id": "2026-12-02-k1",
+     "section": "k",
+     "icon": "shopping-cart",
+     "tag": null,
+     "ko": "'한국인 출입 금지' 마트 화제",
+     "h": {
+      "1": "A Shop Sign Says No Koreans",
+      "2": "Supermarket Sign Saying 'No Koreans' Goes Viral",
+      "3": "'No Koreans Allowed' Supermarket Sign Puzzles People Online",
+      "4": "Supermarket Sign Barring Koreans Sparks Online Debate",
+      "5": "A 'Koreans Not Allowed' Sign Leaves the Internet Baffled"
+     }
+    }
+   ],
+   "video": {
+    "id": "J7uwqUWHc1Y",
+    "title": "Shhh! It’s a Secret!"
+   }
+  },
   {
    "date": "2026-12-01",
    "items": [

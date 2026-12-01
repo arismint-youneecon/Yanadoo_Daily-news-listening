@@ -93,7 +93,7 @@
        "정부"
       ]
      ],
-     "audio": "audio/2026-11-01-g1-L1.mp3",
+     "audio": null,
      "duration": 57.3,
      "speed": 0.75,
      "voice": "af_heart",
@@ -207,7 +207,7 @@
        "~을 책임지는"
       ]
      ],
-     "audio": "audio/2026-11-01-g1-L2.mp3",
+     "audio": null,
      "duration": 86.1,
      "speed": 0.8,
      "voice": "af_heart",
@@ -344,7 +344,7 @@
        "갈등"
       ]
      ],
-     "audio": "audio/2026-11-01-g1-L3.mp3",
+     "audio": null,
      "duration": 110.3,
      "speed": 0.9,
      "voice": "af_heart",
@@ -484,7 +484,7 @@
        "대치"
       ]
      ],
-     "audio": "audio/2026-11-01-g1-L4.mp3",
+     "audio": null,
      "duration": 119.2,
      "speed": 1.1,
      "voice": "am_michael",
@@ -645,7 +645,7 @@
        "표류하는"
       ]
      ],
-     "audio": "audio/2026-11-01-g1-L5.mp3",
+     "audio": null,
      "duration": 138.7,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -757,7 +757,7 @@
        "드문"
       ]
      ],
-     "audio": "audio/2026-11-01-g2-L1.mp3",
+     "audio": null,
      "duration": 63.8,
      "speed": 0.75,
      "voice": "af_heart",
@@ -871,7 +871,7 @@
        "굶주린"
       ]
      ],
-     "audio": "audio/2026-11-01-g2-L2.mp3",
+     "audio": null,
      "duration": 82.6,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1009,7 +1009,7 @@
        "국지적인"
       ]
      ],
-     "audio": "audio/2026-11-01-g2-L3.mp3",
+     "audio": null,
      "duration": 103.5,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1159,7 +1159,7 @@
        "민간인"
       ]
      ],
-     "audio": "audio/2026-11-01-g2-L4.mp3",
+     "audio": null,
      "duration": 131.2,
      "speed": 1.1,
      "voice": "am_michael",
@@ -1324,7 +1324,7 @@
        "돌파구"
       ]
      ],
-     "audio": "audio/2026-11-01-g2-L5.mp3",
+     "audio": null,
      "duration": 136.8,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -1432,7 +1432,7 @@
        "삭제하다"
       ]
      ],
-     "audio": "audio/2026-11-01-k1-L1.mp3",
+     "audio": null,
      "duration": 63.4,
      "speed": 0.75,
      "voice": "af_heart",
@@ -1550,7 +1550,7 @@
        "기념일, ~주기"
       ]
      ],
-     "audio": "audio/2026-11-01-k1-L2.mp3",
+     "audio": null,
      "duration": 86.7,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1683,7 +1683,7 @@
        "비극"
       ]
      ],
-     "audio": "audio/2026-11-01-k1-L3.mp3",
+     "audio": null,
      "duration": 111.7,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1826,7 +1826,7 @@
        "~의 직후에"
       ]
      ],
-     "audio": "audio/2026-11-01-k1-L4.mp3",
+     "audio": null,
      "duration": 128.2,
      "speed": 1.1,
      "voice": "am_michael",
@@ -1989,7 +1989,7 @@
        "거센 항의"
       ]
      ],
-     "audio": "audio/2026-11-01-k1-L5.mp3",
+     "audio": null,
      "duration": 134.1,
      "speed": 1.05,
      "voice": "bf_emma",
