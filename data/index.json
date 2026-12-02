@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-01T21:26:04Z",
+ "updated": "2026-12-02T21:24:21Z",
  "days": [
+  {
+   "date": "2026-12-03",
+   "items": [
+    {
+     "id": "2026-12-03-g1",
+     "section": "g",
+     "icon": "scale",
+     "tag": "주요",
+     "ko": "레바논, 前 시리아 장군 프랑스에 인도",
+     "h": {
+      "1": "Lebanon Sends a Syrian General to France",
+      "2": "Lebanon Hands a Former Syrian General to France",
+      "3": "Lebanon Hands Former Syrian General to France",
+      "4": "Lebanon Extradites Ex-Assad Adviser to France Over 2013 Chemical Attacks",
+      "5": "Lebanon Extradites Former Assad Aide Wanted for 2013 Sarin Attacks"
+     }
+    },
+    {
+     "id": "2026-12-03-g2",
+     "section": "g",
+     "icon": "plant",
+     "tag": "화제",
+     "ko": "달 흙 모형에서 감자 키우기 성공",
+     "h": {
+      "1": "Potatoes Grow in Moon-Like Soil",
+      "2": "Scientists Grow Healthy Potatoes in Fake Moon Soil",
+      "3": "Moon Potatoes? Scientists Grow Them in Fake Lunar Soil",
+      "4": "Potatoes Thrive in Simulated Moon Soil With Help From Worm Compost",
+      "5": "Worm Compost Turns Barren Lunar Simulant Into Fertile Ground for Potatoes"
+     }
+    },
+    {
+     "id": "2026-12-03-k1",
+     "section": "k",
+     "icon": "baby-carriage",
+     "tag": null,
+     "ko": "출생신고서 '혼외자' 표기 없앤다",
+     "h": {
+      "1": "Korea Changes Its Birth Form",
+      "2": "Korea Removes 'Born Outside Marriage' From Birth Forms",
+      "3": "Korea Drops 'Born Outside Marriage' Label From Birth Forms",
+      "4": "Korea Scraps 67-Year-Old 'Born Outside Marriage' Label on Birth Forms",
+      "5": "Korea Retires 'Born Outside Marriage' Label, but Legal Divide Lingers"
+     }
+    }
+   ],
+   "video": {
+    "id": "BOv4EV6H9YE",
+    "title": "Pororo in Wonderland 1"
+   }
+  },
   {
    "date": "2026-12-02",
    "items": [
