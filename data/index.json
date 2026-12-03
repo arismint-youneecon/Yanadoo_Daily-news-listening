@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-02T21:24:21Z",
+ "updated": "2026-12-03T21:10:11Z",
  "days": [
+  {
+   "date": "2026-12-04",
+   "items": [
+    {
+     "id": "2026-12-04-g1",
+     "section": "g",
+     "icon": "world",
+     "tag": "주요",
+     "ko": "키이우 공습 뒤 OSCE 회의 설전",
+     "h": {
+      "1": "Drones Hit Kyiv, and Europe and Russia Argue",
+      "2": "Russian Drones Hit Kyiv Before a Big Security Meeting",
+      "3": "Europe and Russia Clash at Security Meeting After Kyiv Attacks",
+      "4": "Kyiv Strikes Overshadow Tense OSCE Meeting in Switzerland",
+      "5": "Diplomacy Under Fire: Kyiv Strikes Cast a Shadow Over OSCE Talks"
+     }
+    },
+    {
+     "id": "2026-12-04-g2",
+     "section": "g",
+     "icon": "telescope",
+     "tag": "화제",
+     "ko": "가이아, 천체 28억 개 지도 공개",
+     "h": {
+      "1": "A Space Telescope Maps Billions of Stars",
+      "2": "Gaia Shares Its Biggest Map of the Sky",
+      "3": "Gaia Releases a Giant New Map of the Milky Way",
+      "4": "ESA's Gaia Unveils Its Biggest Map of the Galaxy Yet",
+      "5": "Gaia's Landmark Data Dump Charts 2.8 Billion Cosmic Objects"
+     }
+    },
+    {
+     "id": "2026-12-04-k1",
+     "section": "k",
+     "icon": "building-bank",
+     "tag": null,
+     "ko": "국회, 825조 원 내년 예산 통과",
+     "h": {
+      "1": "Korea Passes Its Biggest Budget Ever",
+      "2": "Korea Passes a Record Budget for Next Year",
+      "3": "Korea Approves a Record 825 Trillion Won Budget",
+      "4": "National Assembly Passes Record 825 Trillion Won Budget for 2027",
+      "5": "Chip Windfall Bankrolls Korea's Record 825 Trillion Won Budget"
+     }
+    }
+   ],
+   "video": {
+    "id": "emElByKjBhc",
+    "title": "Pororo in Wonderland 2"
+   }
+  },
   {
    "date": "2026-12-03",
    "items": [

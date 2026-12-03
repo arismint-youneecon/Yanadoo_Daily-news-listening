@@ -94,7 +94,7 @@
        "권력"
       ]
      ],
-     "audio": "audio/2026-11-03-g1-L1.mp3",
+     "audio": null,
      "duration": 64.7,
      "speed": 0.75,
      "voice": "af_heart",
@@ -203,7 +203,7 @@
        "제재"
       ]
      ],
-     "audio": "audio/2026-11-03-g1-L2.mp3",
+     "audio": null,
      "duration": 90.6,
      "speed": 0.8,
      "voice": "af_heart",
@@ -340,7 +340,7 @@
        "외교적인"
       ]
      ],
-     "audio": "audio/2026-11-03-g1-L3.mp3",
+     "audio": null,
      "duration": 114.8,
      "speed": 0.9,
      "voice": "af_heart",
@@ -482,7 +482,7 @@
        "제재"
       ]
      ],
-     "audio": "audio/2026-11-03-g1-L4.mp3",
+     "audio": null,
      "duration": 127.4,
      "speed": 1.1,
      "voice": "am_michael",
@@ -613,7 +613,7 @@
        "면밀한 감시"
       ]
      ],
-     "audio": "audio/2026-11-03-g1-L5.mp3",
+     "audio": null,
      "duration": 132.5,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -721,7 +721,7 @@
        "버리다"
       ]
      ],
-     "audio": "audio/2026-11-03-g2-L1.mp3",
+     "audio": null,
      "duration": 56.7,
      "speed": 0.75,
      "voice": "af_heart",
@@ -837,7 +837,7 @@
        "비슷한"
       ]
      ],
-     "audio": "audio/2026-11-03-g2-L2.mp3",
+     "audio": null,
      "duration": 85.9,
      "speed": 0.8,
      "voice": "af_heart",
@@ -972,7 +972,7 @@
        "방해하다, 고장 내다"
       ]
      ],
-     "audio": "audio/2026-11-03-g2-L3.mp3",
+     "audio": null,
      "duration": 111.7,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1114,7 +1114,7 @@
        "소매업체"
       ]
      ],
-     "audio": "audio/2026-11-03-g2-L4.mp3",
+     "audio": null,
      "duration": 132.6,
      "speed": 1.1,
      "voice": "am_michael",
@@ -1260,7 +1260,7 @@
        "실질적인"
       ]
      ],
-     "audio": "audio/2026-11-03-g2-L5.mp3",
+     "audio": null,
      "duration": 134.9,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -1365,7 +1365,7 @@
        "추억"
       ]
      ],
-     "audio": "audio/2026-11-03-k1-L1.mp3",
+     "audio": null,
      "duration": 59.6,
      "speed": 0.75,
      "voice": "af_heart",
@@ -1474,7 +1474,7 @@
        "추억"
       ]
      ],
-     "audio": "audio/2026-11-03-k1-L2.mp3",
+     "audio": null,
      "duration": 78.1,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1602,7 +1602,7 @@
        "소중한"
       ]
      ],
-     "audio": "audio/2026-11-03-k1-L3.mp3",
+     "audio": null,
      "duration": 96.8,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1740,7 +1740,7 @@
        "끌어들이다"
       ]
      ],
-     "audio": "audio/2026-11-03-k1-L4.mp3",
+     "audio": null,
      "duration": 114.7,
      "speed": 1.1,
      "voice": "am_michael",
@@ -1903,7 +1903,7 @@
        "임박한"
       ]
      ],
-     "audio": "audio/2026-11-03-k1-L5.mp3",
+     "audio": null,
      "duration": 117.0,
      "speed": 1.05,
      "voice": "bf_emma",
