@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-03T21:10:11Z",
+ "updated": "2026-12-04T21:12:05Z",
  "days": [
+  {
+   "date": "2026-12-05",
+   "items": [
+    {
+     "id": "2026-12-05-g1",
+     "section": "g",
+     "icon": "barrier-block",
+     "tag": "주요",
+     "ko": "헤즈볼라 지지자, 베이루트 도로 봉쇄",
+     "h": {
+      "1": "Angry Crowds Close Roads in Beirut",
+      "2": "Hezbollah Supporters Block Beirut Roads for Four Days",
+      "3": "Hezbollah Supporters Block Beirut Roads Over Court Case",
+      "4": "Beirut Sees Fourth Day of Hezbollah Road Closures",
+      "5": "Beirut Gripped by Fourth Day of Unrest Over Hezbollah Case"
+     }
+    },
+    {
+     "id": "2026-12-05-g2",
+     "section": "g",
+     "icon": "paw",
+     "tag": "화제",
+     "ko": "세계 최대 야생동물 다리 LA에 개통",
+     "h": {
+      "1": "A Big New Bridge for Animals",
+      "2": "World's Biggest Animal Bridge Opens in Los Angeles",
+      "3": "World's Largest Wildlife Bridge Opens Over LA Freeway",
+      "4": "World's Largest Wildlife Crossing Opens Over LA's 101 Freeway",
+      "5": "LA Unveils the World's Largest Wildlife Crossing"
+     }
+    },
+    {
+     "id": "2026-12-05-k1",
+     "section": "k",
+     "icon": "robot",
+     "tag": null,
+     "ko": "AI 비서 '피클' 열풍, 쿠팡 등 차단",
+     "h": {
+      "1": "A New AI App Is Popular in Korea",
+      "2": "AI Agent Pickle Grows Fast, but Big Companies Push Back",
+      "3": "AI Agent Pickle Booms in Korea as Platforms Push Back",
+      "4": "Korea's AI Agent Boom Meets Platform Resistance",
+      "5": "Pickle's Meteoric Rise Sparks Turf War With Korean Platforms"
+     }
+    }
+   ],
+   "video": {
+    "id": "XM6bYSDBOJY",
+    "title": "Pirates are Here!"
+   }
+  },
   {
    "date": "2026-12-04",
    "items": [

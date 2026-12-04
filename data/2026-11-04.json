@@ -97,7 +97,7 @@
        "가격"
       ]
      ],
-     "audio": "audio/2026-11-04-g1-L1.mp3",
+     "audio": null,
      "duration": 62.1,
      "speed": 0.75,
      "voice": "af_heart",
@@ -215,7 +215,7 @@
        "핵의"
       ]
      ],
-     "audio": "audio/2026-11-04-g1-L2.mp3",
+     "audio": null,
      "duration": 89.5,
      "speed": 0.8,
      "voice": "af_heart",
@@ -358,7 +358,7 @@
        "선의"
       ]
      ],
-     "audio": "audio/2026-11-04-g1-L3.mp3",
+     "audio": null,
      "duration": 106.1,
      "speed": 0.9,
      "voice": "af_heart",
@@ -503,7 +503,7 @@
        "차질, 혼란"
       ]
      ],
-     "audio": "audio/2026-11-04-g1-L4.mp3",
+     "audio": null,
      "duration": 122.6,
      "speed": 1.1,
      "voice": "am_michael",
@@ -667,7 +667,7 @@
        "험난한"
       ]
      ],
-     "audio": "audio/2026-11-04-g1-L5.mp3",
+     "audio": null,
      "duration": 126.6,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -776,7 +776,7 @@
        "말을 잃은"
       ]
      ],
-     "audio": "audio/2026-11-04-g2-L1.mp3",
+     "audio": null,
      "duration": 66.9,
      "speed": 0.75,
      "voice": "af_heart",
@@ -900,7 +900,7 @@
        "기록"
       ]
      ],
-     "audio": "audio/2026-11-04-g2-L2.mp3",
+     "audio": null,
      "duration": 82.6,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1054,7 +1054,7 @@
        "관중"
       ]
      ],
-     "audio": "audio/2026-11-04-g2-L3.mp3",
+     "audio": null,
      "duration": 100.2,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1213,7 +1213,7 @@
        "마무리하다"
       ]
      ],
-     "audio": "audio/2026-11-04-g2-L4.mp3",
+     "audio": null,
      "duration": 117.2,
      "speed": 1.1,
      "voice": "am_michael",
@@ -1399,7 +1399,7 @@
        "가뭄, 오랜 무관"
       ]
      ],
-     "audio": "audio/2026-11-04-g2-L5.mp3",
+     "audio": null,
      "duration": 120.4,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -1510,7 +1510,7 @@
        "포기하다"
       ]
      ],
-     "audio": "audio/2026-11-04-k1-L1.mp3",
+     "audio": null,
      "duration": 61.2,
      "speed": 0.75,
      "voice": "af_heart",
@@ -1623,7 +1623,7 @@
        "포기하다"
       ]
      ],
-     "audio": "audio/2026-11-04-k1-L2.mp3",
+     "audio": null,
      "duration": 81.2,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1776,7 +1776,7 @@
        "~에 대한 존중으로"
       ]
      ],
-     "audio": "audio/2026-11-04-k1-L3.mp3",
+     "audio": null,
      "duration": 104.3,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1928,7 +1928,7 @@
        "입장을 발표하다"
       ]
      ],
-     "audio": "audio/2026-11-04-k1-L4.mp3",
+     "audio": null,
      "duration": 117.7,
      "speed": 1.1,
      "voice": "am_michael",
@@ -2106,7 +2106,7 @@
        "내려놓다, 박탈당하다"
       ]
      ],
-     "audio": "audio/2026-11-04-k1-L5.mp3",
+     "audio": null,
      "duration": 122.0,
      "speed": 1.05,
      "voice": "bf_emma",

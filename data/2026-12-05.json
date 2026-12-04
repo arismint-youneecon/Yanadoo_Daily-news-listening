@@ -1,0 +1,1929 @@
+{
+ "date": "2026-12-05",
+ "items": [
+  {
+   "id": "2026-12-05-g1",
+   "section": "g",
+   "levels": {
+    "1": {
+     "headline": "Angry Crowds Close Roads in Beirut",
+     "p": [
+      "Good morning. This is your morning news in English.",
+      "There is trouble in Beirut, the capital of Lebanon.",
+      "Hezbollah is a group with guns. Iran helps it. For four days, its supporters closed big roads in Beirut. Some people fought with soldiers. They threw stones and small bombs. Five soldiers were hurt. The army caught eleven people.",
+      "Why are they angry? In October, officials found a lot of explosives on a road. Explosives are things that blow up. Hezbollah said they were its explosives. This week, the government sent this case to a special court.",
+      "Many countries want Hezbollah to give up its guns. Hezbollah says no. People worry about more fighting.",
+      "Again, Hezbollah supporters closed roads in Beirut for four days. They are angry about a court case.",
+      "Thank you for listening."
+     ],
+     "tr": [
+      "좋은 아침입니다. 영어 아침 뉴스입니다.",
+      "레바논의 수도 베이루트에서 문제가 생겼습니다.",
+      "헤즈볼라는 무기를 가진 단체입니다. 이란이 이 단체를 돕습니다. 나흘 동안 헤즈볼라 지지자들이 베이루트의 큰 도로들을 막았습니다. 일부는 군인들과 싸웠습니다. 그들은 돌과 작은 폭탄을 던졌습니다. 군인 다섯 명이 다쳤습니다. 군은 11명을 붙잡았습니다.",
+      "그들은 왜 화가 났을까요? 10월에 당국이 한 도로에서 많은 폭발물을 찾아냈습니다. 폭발물은 터지는 물건입니다. 헤즈볼라는 그것이 자기들 폭발물이라고 말했습니다. 이번 주, 정부는 이 사건을 특별 법원에 넘겼습니다.",
+      "많은 나라가 헤즈볼라가 무기를 내려놓기를 바랍니다. 헤즈볼라는 거부합니다. 사람들은 싸움이 더 커질까 걱정합니다.",
+      "다시 말씀드리면, 헤즈볼라 지지자들이 나흘 동안 베이루트의 도로를 막았습니다. 그들은 한 재판 사건 때문에 화가 났습니다.",
+      "들어 주셔서 감사합니다."
+     ],
+     "g": {
+      "trouble": "문제, 곤란",
+      "beirut": "베이루트(레바논 수도)",
+      "capital": "수도",
+      "lebanon": "레바논",
+      "hezbollah": "헤즈볼라(레바논 무장 단체)",
+      "group": "단체, 집단",
+      "guns": "총, 무기",
+      "iran": "이란",
+      "helps": "돕다",
+      "supporters": "지지자들",
+      "closed": "막았다, 닫았다",
+      "roads": "도로",
+      "fought": "싸웠다(fight의 과거)",
+      "soldiers": "군인들",
+      "threw": "던졌다(throw의 과거)",
+      "stones": "돌",
+      "bombs": "폭탄",
+      "hurt": "다친",
+      "army": "군대",
+      "caught": "붙잡았다(catch의 과거)",
+      "angry": "화난",
+      "officials": "당국자, 공무원",
+      "found": "찾았다(find의 과거)",
+      "explosives": "폭발물",
+      "blow up": "터지다, 폭발하다",
+      "government": "정부",
+      "sent": "보냈다(send의 과거)",
+      "case": "사건",
+      "special": "특별한",
+      "court": "법원",
+      "countries": "나라들",
+      "give up": "포기하다, 내려놓다",
+      "worry": "걱정하다",
+      "fighting": "싸움, 전투",
+      "again": "다시 말해",
+      "listening": "듣기"
+     },
+     "ph": [
+      "blow up",
+      "give up"
+     ],
+     "kw": [
+      [
+       "supporters",
+       "지지자들"
+      ],
+      [
+       "explosives",
+       "폭발물"
+      ],
+      [
+       "court",
+       "법원"
+      ],
+      [
+       "soldiers",
+       "군인들"
+      ],
+      [
+       "give up",
+       "포기하다"
+      ]
+     ],
+     "audio": "audio/2026-12-05-g1-L1.mp3",
+     "duration": 71.3,
+     "speed": 0.75,
+     "voice": "af_heart",
+     "words": 133
+    },
+    "2": {
+     "headline": "Hezbollah Supporters Block Beirut Roads for Four Days",
+     "p": [
+      "Good morning. This is your morning news in English.",
+      "Why are crowds blocking the streets of Beirut, the capital of Lebanon?",
+      "According to news reports, supporters of Hezbollah closed major roads in Beirut for a fourth day on Friday. Hezbollah is an armed group, and Iran supports it. Some supporters attacked soldiers. The army said they used guns, grenades and stones. Five soldiers were hurt, and the army held eleven people.",
+      "The anger started on Tuesday. The government sent a case about explosives to a special court for crimes against the country. In October, officials seized about 780 kilograms of explosives on a mountain road. Hezbollah's leader said the explosives belonged to the group. He said they were for fighting Israel. Earlier in the week, a soldier died after a car hit him.",
+      "Many countries want Hezbollah to give up its weapons. Israel says its troops will stay in Lebanon until that happens. But Hezbollah refuses.",
+      "This is the first time the government has taken such a step against Hezbollah. Many people worry about more violence.",
+      "To sum up, Hezbollah supporters blocked roads in Beirut for four days. They are angry because the government sent an explosives case to a special court.",
+      "Thank you for listening."
+     ],
+     "tr": [
+      "좋은 아침입니다. 영어 아침 뉴스입니다.",
+      "왜 군중이 레바논의 수도 베이루트의 거리를 막고 있을까요?",
+      "보도에 따르면, 헤즈볼라 지지자들이 금요일까지 나흘째 베이루트의 주요 도로를 막았습니다. 헤즈볼라는 무장 단체이고, 이란이 지원합니다. 일부 지지자들은 군인들을 공격했습니다. 군은 그들이 총과 수류탄, 돌을 썼다고 밝혔습니다. 군인 다섯 명이 다쳤고, 군은 11명을 붙잡아 두었습니다.",
+      "분노는 화요일에 시작됐습니다. 정부가 폭발물 사건을 국가에 대한 범죄를 다루는 특별 법원에 넘겼기 때문입니다. 10월에 당국은 한 산길에서 약 780킬로그램의 폭발물을 압수했습니다. 헤즈볼라 지도자는 그 폭발물이 단체의 것이라고 말했습니다. 이스라엘과 싸우기 위한 것이었다고 했습니다. 이번 주 초에는 군인 한 명이 차에 치여 숨졌습니다.",
+      "많은 나라가 헤즈볼라가 무기를 내려놓기를 바랍니다. 이스라엘은 그렇게 될 때까지 레바논에 군대를 두겠다고 말합니다. 하지만 헤즈볼라는 거부하고 있습니다.",
+      "정부가 헤즈볼라를 상대로 이런 조치를 한 것은 이번이 처음입니다. 많은 사람이 폭력이 더 커질까 걱정합니다.",
+      "정리하면, 헤즈볼라 지지자들이 나흘 동안 베이루트의 도로를 막았습니다. 정부가 폭발물 사건을 특별 법원에 넘겨서 화가 난 것입니다.",
+      "들어 주셔서 감사합니다."
+     ],
+     "g": {
+      "crowds": "군중",
+      "blocking": "막다, 봉쇄하다",
+      "streets": "거리",
+      "beirut": "베이루트(레바논 수도)",
+      "capital": "수도",
+      "lebanon": "레바논",
+      "according to": "~에 따르면",
+      "news reports": "뉴스 보도",
+      "supporters": "지지자들",
+      "hezbollah": "헤즈볼라(레바논 무장 단체)",
+      "major": "주요한",
+      "fourth": "네 번째",
+      "armed": "무장한",
+      "iran": "이란",
+      "attacked": "공격했다",
+      "soldiers": "군인들",
+      "army": "군대",
+      "grenades": "수류탄",
+      "stones": "돌",
+      "hurt": "다친",
+      "held": "붙잡아 두었다(hold의 과거)",
+      "anger": "분노",
+      "government": "정부",
+      "sent": "보냈다(send의 과거)",
+      "case": "사건",
+      "explosives": "폭발물",
+      "court": "법원",
+      "crimes": "범죄",
+      "officials": "당국자",
+      "seized": "압수했다",
+      "kilograms": "킬로그램",
+      "leader": "지도자",
+      "belonged to": "~의 것이었다",
+      "israel": "이스라엘",
+      "died": "죽었다",
+      "give up": "포기하다, 내려놓다",
+      "weapons": "무기",
+      "troops": "군대, 병력",
+      "until": "~할 때까지",
+      "refuses": "거부하다",
+      "taken such a step": "그런 조치를 취했다",
+      "against": "~에 맞서",
+      "violence": "폭력",
+      "to sum up": "정리하면",
+      "blocked": "막았다",
+      "angry": "화난"
+     },
+     "ph": [
+      "according to",
+      "news reports",
+      "belonged to",
+      "give up",
+      "taken such a step",
+      "to sum up"
+     ],
+     "kw": [
+      [
+       "supporters",
+       "지지자들"
+      ],
+      [
+       "armed group",
+       "무장 단체"
+      ],
+      [
+       "explosives",
+       "폭발물"
+      ],
+      [
+       "seized",
+       "압수했다"
+      ],
+      [
+       "weapons",
+       "무기"
+      ],
+      [
+       "violence",
+       "폭력"
+      ]
+     ],
+     "audio": "audio/2026-12-05-g1-L2.mp3",
+     "duration": 97.4,
+     "speed": 0.8,
+     "voice": "af_heart",
+     "words": 206
+    },
+    "3": {
+     "headline": "Hezbollah Supporters Block Beirut Roads Over Court Case",
+     "p": [
+      "Good morning. This is your morning news in English.",
+      "Why are angry crowds blocking the roads of Lebanon's capital? Today we look at a growing fight between the Lebanese government and the armed group Hezbollah.",
+      "According to news reports, supporters of Hezbollah closed major roads in Beirut for a fourth day on Friday. Some of them attacked security forces. Lebanon's army said it detained, or held, eleven people overnight. The army said these people fired guns, threw grenades and stones, and attacked soldiers. Five soldiers were hurt.",
+      "The anger began on Tuesday. The government sent a case about a weapons shipment to the Judicial Council. This is a special court for crimes against the safety of the state, and its decisions cannot be appealed. In October, security forces seized about 780 kilograms of explosives on a mountain road east of Beirut. Hezbollah's leader said the explosives belonged to the group and were meant for use against Israel. Hezbollah called the government's decision an American and Israeli decision.",
+      "Hezbollah is an armed group that gets support from Iran. Its wars with Israel have killed thousands of people in Lebanon. Many countries want Hezbollah to disarm, which means giving up its weapons. Israel says it will not pull its troops out of Lebanon until that happens. But Hezbollah has refused.",
+      "Why does this matter? This is the first time the Lebanese government has taken such a step against Hezbollah. Many people worry that the tension could turn into wider violence in a country that is still recovering from war.",
+      "To sum up, Hezbollah supporters blocked roads in Beirut for four days after the government sent an explosives case to a special court. Five soldiers were hurt, and the country is watching closely.",
+      "Thank you for listening."
+     ],
+     "tr": [
+      "좋은 아침입니다. 영어 아침 뉴스입니다.",
+      "왜 성난 군중이 레바논 수도의 도로를 막고 있을까요? 오늘은 레바논 정부와 무장 단체 헤즈볼라 사이에서 커지고 있는 갈등을 살펴봅니다.",
+      "보도에 따르면, 헤즈볼라 지지자들이 금요일까지 나흘째 베이루트의 주요 도로를 막았습니다. 일부는 보안군을 공격했습니다. 레바논군은 밤사이 11명을 구금, 즉 붙잡아 두었다고 밝혔습니다. 군은 이들이 총을 쏘고 수류탄과 돌을 던지며 군인들을 공격했다고 말했습니다. 군인 다섯 명이 다쳤습니다.",
+      "분노는 화요일에 시작됐습니다. 정부가 무기 운송 사건을 사법위원회에 넘겼습니다. 이곳은 국가 안보를 해치는 범죄를 다루는 특별 법원으로, 판결에 항소할 수 없습니다. 10월에 보안군은 베이루트 동쪽의 한 산길에서 폭발물 약 780킬로그램을 압수했습니다. 헤즈볼라 지도자는 그 폭발물이 단체의 것이며 이스라엘을 상대로 쓰려던 것이라고 말했습니다. 헤즈볼라는 정부의 결정을 미국과 이스라엘의 결정이라고 불렀습니다.",
+      "헤즈볼라는 이란의 지원을 받는 무장 단체입니다. 이스라엘과의 전쟁으로 레바논에서 수천 명이 목숨을 잃었습니다. 많은 나라가 헤즈볼라의 무장 해제, 즉 무기를 내려놓기를 바랍니다. 이스라엘은 그렇게 될 때까지 레바논에서 군대를 빼지 않겠다고 말합니다. 하지만 헤즈볼라는 거부해 왔습니다.",
+      "이것이 왜 중요할까요? 레바논 정부가 헤즈볼라를 상대로 이런 조치를 한 것은 이번이 처음입니다. 많은 사람이 아직 전쟁에서 회복 중인 이 나라에서 긴장이 더 큰 폭력으로 번질까 걱정합니다.",
+      "정리하면, 정부가 폭발물 사건을 특별 법원에 넘긴 뒤 헤즈볼라 지지자들이 나흘 동안 베이루트의 도로를 막았습니다. 군인 다섯 명이 다쳤고, 나라 전체가 상황을 주의 깊게 지켜보고 있습니다.",
+      "들어 주셔서 감사합니다."
+     ],
+     "g": {
+      "crowds": "군중",
+      "blocking": "막다, 봉쇄하다",
+      "lebanon": "레바논",
+      "lebanese": "레바논의",
+      "capital": "수도",
+      "growing": "커지는",
+      "armed group": "무장 단체",
+      "hezbollah": "헤즈볼라(레바논 무장 단체)",
+      "according to": "~에 따르면",
+      "supporters": "지지자들",
+      "beirut": "베이루트",
+      "fourth": "네 번째",
+      "security forces": "보안군",
+      "detained": "구금했다",
+      "overnight": "밤사이에",
+      "grenades": "수류탄",
+      "threw": "던졌다(throw의 과거)",
+      "hurt": "다친",
+      "anger": "분노",
+      "weapons": "무기",
+      "shipment": "운송(품), 화물",
+      "judicial council": "사법위원회",
+      "crimes": "범죄",
+      "safety": "안전",
+      "state": "국가",
+      "appealed": "항소된",
+      "seized": "압수했다",
+      "kilograms": "킬로그램",
+      "explosives": "폭발물",
+      "belonged to": "~의 것이었다",
+      "meant for": "~을 위한",
+      "israel": "이스라엘",
+      "decision": "결정",
+      "iran": "이란",
+      "killed": "죽였다",
+      "thousands of": "수천의",
+      "disarm": "무장 해제하다",
+      "giving up": "포기하는 것, 내려놓는 것",
+      "pull its troops out": "군대를 철수하다",
+      "refused": "거부했다",
+      "taken such a step": "그런 조치를 취했다",
+      "tension": "긴장",
+      "wider": "더 넓은",
+      "violence": "폭력",
+      "recovering": "회복하는",
+      "to sum up": "정리하면",
+      "closely": "주의 깊게"
+     },
+     "ph": [
+      "armed group",
+      "according to",
+      "security forces",
+      "judicial council",
+      "belonged to",
+      "meant for",
+      "thousands of",
+      "giving up",
+      "pull its troops out",
+      "taken such a step",
+      "to sum up"
+     ],
+     "kw": [
+      [
+       "armed group",
+       "무장 단체"
+      ],
+      [
+       "security forces",
+       "보안군"
+      ],
+      [
+       "detain",
+       "구금하다"
+      ],
+      [
+       "shipment",
+       "운송품, 화물"
+      ],
+      [
+       "seize",
+       "압수하다"
+      ],
+      [
+       "explosives",
+       "폭발물"
+      ],
+      [
+       "disarm",
+       "무장 해제하다"
+      ],
+      [
+       "tension",
+       "긴장"
+      ]
+     ],
+     "audio": "audio/2026-12-05-g1-L3.mp3",
+     "duration": 119.6,
+     "speed": 0.9,
+     "voice": "af_heart",
+     "words": 294
+    },
+    "4": {
+     "headline": "Beirut Sees Fourth Day of Hezbollah Road Closures",
+     "p": [
+      "Good morning, and welcome to your morning news in English.",
+      "Lebanon's capital has now seen four straight days of roadblocks and clashes, as tensions between the government and Hezbollah reach a new level.",
+      "According to the Associated Press, supporters of the Iran-backed group closed major roads in Beirut for a fourth consecutive day on Friday and attacked security forces. The Lebanese army said it detained eleven people overnight who had allegedly opened fire and thrown grenades, Molotov cocktails and stones at troops. Five soldiers were wounded.",
+      "The unrest was triggered on Tuesday, when the cabinet referred a case involving a seized weapons shipment to the Judicial Council, a special court that handles crimes against state security and whose rulings cannot be appealed. In October, security forces confiscated roughly 780 kilograms of explosives on a mountain road east of Beirut. Hezbollah leader Naim Qassem has said the explosives belonged to the group and were intended for use against Israel. Hezbollah denounced the referral as an American-Israeli decision. On the first day of protests, a soldier was killed after being struck by a car.",
+      "The confrontation comes as Hezbollah faces mounting pressure to disarm. Its wars with Israel have killed thousands of people in Lebanon and destroyed dozens of villages and towns. Israel has said it will not withdraw its forces from Lebanese territory until the group gives up its weapons, but Hezbollah has repeatedly refused.",
+      "The move is significant because, according to reports, it is the first time Lebanese authorities have taken such a step against Hezbollah, and it could open the way to prosecuting senior members of the group. The justice minister says the government is simply applying the law, while Hezbollah warns that the decision is pushing the country toward an internal crisis.",
+      "To sum up, Hezbollah supporters have blocked Beirut's roads for four days in protest at a government decision to send an explosives case to a top security court, leaving five soldiers wounded and raising fears of wider unrest.",
+      "Thank you for listening."
+     ],
+     "tr": [
+      "좋은 아침입니다. 영어 아침 뉴스에 오신 것을 환영합니다.",
+      "레바논 수도에서 나흘 연속 도로 봉쇄와 충돌이 이어지면서, 정부와 헤즈볼라 사이의 긴장이 새로운 단계에 이르렀습니다.",
+      "AP통신에 따르면, 이란의 지원을 받는 이 단체의 지지자들이 금요일까지 나흘 연속 베이루트의 주요 도로를 막고 보안군을 공격했습니다. 레바논군은 밤사이 군인들을 향해 총을 쏘고 수류탄과 화염병, 돌을 던진 혐의로 11명을 구금했다고 밝혔습니다. 군인 다섯 명이 다쳤습니다.",
+      "이번 소요는 화요일, 내각이 압수된 무기 운송 사건을 사법위원회에 회부하면서 촉발됐습니다. 사법위원회는 국가 안보 범죄를 다루는 특별 법원으로, 판결에 항소할 수 없습니다. 10월에 보안군은 베이루트 동쪽의 한 산길에서 폭발물 약 780킬로그램을 압수했습니다. 헤즈볼라 지도자 나임 카셈은 그 폭발물이 단체의 것이며 이스라엘을 상대로 쓰려던 것이라고 말했습니다. 헤즈볼라는 이번 회부를 '미국과 이스라엘의 결정'이라고 비난했습니다. 시위 첫날에는 군인 한 명이 차에 치여 숨졌습니다.",
+      "이번 대립은 헤즈볼라가 무장 해제 압박을 점점 더 크게 받는 가운데 벌어졌습니다. 이스라엘과의 전쟁으로 레바논에서는 수천 명이 숨지고 수십 개의 마을과 도시가 파괴됐습니다. 이스라엘은 헤즈볼라가 무기를 내려놓을 때까지 레바논 영토에서 병력을 철수하지 않겠다고 밝혔지만, 헤즈볼라는 거듭 거부해 왔습니다.",
+      "보도에 따르면 레바논 당국이 헤즈볼라를 상대로 이런 조치를 한 것은 처음이며, 이는 단체 고위 인사들에 대한 기소로 이어질 수도 있어 의미가 큽니다. 법무장관은 정부가 법을 적용할 뿐이라고 말하지만, 헤즈볼라는 이 결정이 나라를 내부 위기로 몰아가고 있다고 경고합니다.",
+      "정리하면, 정부가 폭발물 사건을 최고 안보 법원에 넘긴 데 항의해 헤즈볼라 지지자들이 나흘 동안 베이루트의 도로를 막았고, 이로 인해 군인 다섯 명이 다치고 더 큰 소요에 대한 우려가 커지고 있습니다.",
+      "들어 주셔서 감사합니다."
+     ],
+     "g": {
+      "straight": "연속된",
+      "roadblocks": "도로 봉쇄",
+      "clashes": "충돌",
+      "tensions": "긴장",
+      "hezbollah": "헤즈볼라(레바논 무장 단체)",
+      "according to": "~에 따르면",
+      "associated press": "AP통신",
+      "iran-backed": "이란이 지원하는",
+      "consecutive": "연속적인",
+      "security forces": "보안군",
+      "detained": "구금했다",
+      "overnight": "밤사이에",
+      "allegedly": "~한 혐의로, 주장에 따르면",
+      "opened fire": "발포했다",
+      "thrown": "던진(throw의 과거분사)",
+      "grenades": "수류탄",
+      "molotov cocktails": "화염병",
+      "troops": "군대, 병력",
+      "wounded": "부상당한",
+      "unrest": "소요, 불안",
+      "triggered": "촉발된",
+      "cabinet": "내각",
+      "referred": "회부했다",
+      "seized": "압수된",
+      "shipment": "운송품, 화물",
+      "judicial council": "사법위원회",
+      "rulings": "판결",
+      "appealed": "항소된",
+      "confiscated": "압수했다",
+      "roughly": "대략",
+      "explosives": "폭발물",
+      "belonged to": "~의 것이었다",
+      "intended for": "~을 위해 의도된",
+      "denounced": "비난했다",
+      "referral": "회부",
+      "struck": "치인(strike의 과거분사)",
+      "confrontation": "대립",
+      "mounting pressure": "커지는 압박",
+      "disarm": "무장 해제하다",
+      "dozens of": "수십 개의",
+      "withdraw": "철수하다",
+      "territory": "영토",
+      "repeatedly": "거듭",
+      "significant": "중요한",
+      "authorities": "당국",
+      "taken such a step": "그런 조치를 취했다",
+      "prosecuting": "기소하는 것",
+      "senior": "고위의",
+      "justice minister": "법무장관",
+      "internal crisis": "내부 위기",
+      "to sum up": "정리하면",
+      "in protest at": "~에 항의하여",
+      "raising fears": "우려를 키우는"
+     },
+     "ph": [
+      "according to",
+      "associated press",
+      "security forces",
+      "opened fire",
+      "molotov cocktails",
+      "judicial council",
+      "belonged to",
+      "intended for",
+      "mounting pressure",
+      "dozens of",
+      "taken such a step",
+      "justice minister",
+      "internal crisis",
+      "to sum up",
+      "in protest at",
+      "raising fears"
+     ],
+     "kw": [
+      [
+       "clashes",
+       "충돌"
+      ],
+      [
+       "consecutive",
+       "연속적인"
+      ],
+      [
+       "unrest",
+       "소요, 불안"
+      ],
+      [
+       "referral",
+       "회부"
+      ],
+      [
+       "confiscate",
+       "압수하다"
+      ],
+      [
+       "mounting pressure",
+       "커지는 압박"
+      ]
+     ],
+     "audio": "audio/2026-12-05-g1-L4.mp3",
+     "duration": 136.8,
+     "speed": 1.1,
+     "voice": "am_michael",
+     "words": 336
+    },
+    "5": {
+     "headline": "Beirut Gripped by Fourth Day of Unrest Over Hezbollah Case",
+     "p": [
+      "Good morning, and welcome to your morning news in English.",
+      "For four days running, the streets of Beirut have been choked with roadblocks and, at times, violence, in what may be the most direct challenge yet between Lebanon's government and Hezbollah.",
+      "According to the Associated Press, supporters of the Iran-backed movement shut down major thoroughfares in the Lebanese capital on Friday for a fourth consecutive day and turned on security forces. The army said it had rounded up eleven people overnight who allegedly opened fire and hurled grenades, Molotov cocktails and stones at troops, leaving five soldiers wounded. Earlier in the week, a soldier was killed after being struck by a car during the protests.",
+      "The flashpoint was a cabinet decision on Tuesday to refer a weapons smuggling case to the Judicial Council, a special tribunal that hears offences against state security and whose verdicts are final. The case centres on roughly 780 kilograms of explosives seized in October on a mountain road east of Beirut. Hezbollah's leader, Naim Qassem, has openly claimed the cargo, saying it was destined for use against Israel. The group branded the referral an American-Israeli decision and warned that it was pushing the country to the brink of an internal explosion. The justice minister, by contrast, described it as a proper application of the law.",
+      "The standoff unfolds against the backdrop of intense international pressure on Hezbollah to disarm. Its conflicts with Israel have claimed thousands of lives in Lebanon and laid waste to dozens of villages and towns. Israel insists it will keep troops on Lebanese soil until the group surrenders its arsenal, a demand Hezbollah has flatly rejected.",
+      "What makes this moment so consequential is that it reportedly marks the first time Lebanese authorities have taken such a step against the group. Because the council's rulings cannot be appealed, the referral could pave the way for prosecuting senior figures, testing whether the state can assert its authority without tipping a fragile country back into turmoil.",
+      "To sum up, Beirut has endured four days of road closures and clashes after the government sent a Hezbollah explosives case to its top security court, a sharp escalation in the struggle over the group's weapons.",
+      "Thank you for listening."
+     ],
+     "tr": [
+      "좋은 아침입니다. 영어 아침 뉴스에 오신 것을 환영합니다.",
+      "나흘째 베이루트 거리가 도로 봉쇄와 때때로 폭력으로 마비되고 있습니다. 레바논 정부와 헤즈볼라 사이에 지금까지 가장 직접적인 충돌일 수 있습니다.",
+      "AP통신에 따르면, 이란의 지원을 받는 이 조직의 지지자들이 금요일까지 나흘 연속 레바논 수도의 주요 간선 도로를 막고 보안군에게 맞섰습니다. 군은 밤사이 군인들에게 총을 쏘고 수류탄과 화염병, 돌을 던진 혐의로 11명을 검거했으며, 군인 다섯 명이 다쳤다고 밝혔습니다. 이번 주 초에는 시위 도중 군인 한 명이 차에 치여 숨졌습니다.",
+      "발단은 화요일 내각이 무기 밀반입 사건을 사법위원회에 회부하기로 한 결정이었습니다. 사법위원회는 국가 안보 범죄를 심리하는 특별 재판소로, 판결이 최종적입니다. 사건의 핵심은 10월에 베이루트 동쪽 산길에서 압수된 약 780킬로그램의 폭발물입니다. 헤즈볼라 지도자 나임 카셈은 이 화물이 자신들의 것이라고 공개적으로 밝히며 이스라엘을 상대로 쓰일 예정이었다고 말했습니다. 헤즈볼라는 이번 회부를 '미국과 이스라엘의 결정'이라고 규정하며, 이 결정이 나라를 내부 폭발 직전까지 몰아가고 있다고 경고했습니다. 반면 법무장관은 이를 법의 정당한 적용이라고 설명했습니다.",
+      "이번 대치는 헤즈볼라에 무장 해제를 요구하는 강한 국제적 압박 속에서 벌어지고 있습니다. 이스라엘과의 분쟁으로 레바논에서는 수천 명이 목숨을 잃었고 수십 개의 마을과 도시가 폐허가 됐습니다. 이스라엘은 헤즈볼라가 무기를 넘길 때까지 레바논 땅에 병력을 유지하겠다고 고집하고 있으며, 헤즈볼라는 이 요구를 단호히 거부해 왔습니다.",
+      "이번 일이 특히 중대한 이유는, 보도에 따르면 레바논 당국이 이 단체를 상대로 이런 조치를 취한 것이 처음이기 때문입니다. 위원회의 판결에는 항소할 수 없어, 이번 회부는 고위 인사 기소의 길을 열 수 있습니다. 국가가 취약한 나라를 다시 혼란에 빠뜨리지 않으면서 권위를 세울 수 있을지 시험대에 오른 셈입니다.",
+      "정리하면, 정부가 헤즈볼라 폭발물 사건을 최고 안보 법원에 넘긴 뒤 베이루트는 나흘간 도로 봉쇄와 충돌을 겪었습니다. 이는 헤즈볼라의 무기를 둘러싼 갈등이 급격히 고조됐음을 보여 줍니다.",
+      "들어 주셔서 감사합니다."
+     ],
+     "g": {
+      "running": "연속으로",
+      "choked": "막힌, 마비된",
+      "roadblocks": "도로 봉쇄",
+      "at times": "때때로",
+      "direct challenge": "직접적인 도전",
+      "hezbollah": "헤즈볼라(레바논 무장 단체)",
+      "associated press": "AP통신",
+      "iran-backed": "이란이 지원하는",
+      "movement": "운동 조직",
+      "shut down": "폐쇄하다",
+      "thoroughfares": "간선 도로",
+      "consecutive": "연속적인",
+      "turned on": "~에게 덤벼들었다",
+      "security forces": "보안군",
+      "rounded up": "검거했다",
+      "allegedly": "~한 혐의로",
+      "opened fire": "발포했다",
+      "hurled": "던졌다",
+      "grenades": "수류탄",
+      "molotov cocktails": "화염병",
+      "struck": "치인(strike의 과거분사)",
+      "flashpoint": "발화점, 발단",
+      "cabinet": "내각",
+      "smuggling": "밀반입",
+      "judicial council": "사법위원회",
+      "tribunal": "재판소",
+      "offences": "범죄(영국식 철자)",
+      "verdicts": "판결",
+      "centres on": "~에 초점을 두다",
+      "seized": "압수된",
+      "claimed": "자기 것이라고 주장했다",
+      "cargo": "화물",
+      "destined for": "~로 예정된",
+      "branded": "규정했다, 낙인찍었다",
+      "referral": "회부",
+      "to the brink of": "~의 직전까지",
+      "by contrast": "반면에",
+      "standoff": "대치",
+      "against the backdrop of": "~을 배경으로",
+      "disarm": "무장 해제하다",
+      "claimed thousands of lives": "수천 명의 목숨을 앗아갔다",
+      "laid waste to": "~을 폐허로 만들었다",
+      "insists": "고집하다",
+      "soil": "땅, 영토",
+      "surrenders": "넘겨주다, 항복하다",
+      "arsenal": "무기고, 보유 무기",
+      "flatly": "단호히",
+      "consequential": "중대한",
+      "reportedly": "보도에 따르면",
+      "pave the way for": "~의 길을 열다",
+      "prosecuting": "기소하는 것",
+      "senior figures": "고위 인사",
+      "assert its authority": "권위를 내세우다",
+      "tipping": "기울게 하는 것",
+      "fragile": "취약한",
+      "turmoil": "혼란",
+      "endured": "견뎠다",
+      "escalation": "고조, 확대",
+      "to sum up": "정리하면"
+     },
+     "ph": [
+      "at times",
+      "direct challenge",
+      "associated press",
+      "shut down",
+      "turned on",
+      "security forces",
+      "rounded up",
+      "opened fire",
+      "molotov cocktails",
+      "judicial council",
+      "centres on",
+      "destined for",
+      "to the brink of",
+      "by contrast",
+      "against the backdrop of",
+      "claimed thousands of lives",
+      "laid waste to",
+      "pave the way for",
+      "senior figures",
+      "assert its authority",
+      "to sum up"
+     ],
+     "kw": [
+      [
+       "flashpoint",
+       "발단"
+      ],
+      [
+       "tribunal",
+       "재판소"
+      ],
+      [
+       "standoff",
+       "대치"
+      ],
+      [
+       "arsenal",
+       "보유 무기"
+      ],
+      [
+       "pave the way for",
+       "~의 길을 열다"
+      ],
+      [
+       "escalation",
+       "고조"
+      ]
+     ],
+     "audio": "audio/2026-12-05-g1-L5.mp3",
+     "duration": 130.3,
+     "speed": 1.05,
+     "voice": "bf_emma",
+     "words": 372
+    }
+   },
+   "icon": "barrier-block",
+   "tag": "주요",
+   "ko": "헤즈볼라 지지자, 베이루트 도로 봉쇄",
+   "url": "https://proof.csmonitor.com/News-Briefs/Hezbollah-supporters-closed-major-Beirut-roads-for-a-fourth-day-and-attacked-security-forces",
+   "source": "CS Monitor (AP)"
+  },
+  {
+   "id": "2026-12-05-g2",
+   "section": "g",
+   "levels": {
+    "1": {
+     "headline": "A Big New Bridge for Animals",
+     "p": [
+      "Good morning. This is your morning news in English.",
+      "Animals in Los Angeles have a new bridge!",
+      "The bridge is very big. It goes over a big road with ten lanes. Animals walk on top. People say it is the biggest animal bridge in the world. It opened on Wednesday.",
+      "The bridge has soil, grass and plants on it. It looks like a small hill. Some coyotes walked on it before it opened!",
+      "Why did they build it? Mountain lions live in the hills near the road. The road was like a wall for them. Now they can go to new places safely.",
+      "Did you know? A mountain lion named P-22 crossed two big roads. He became famous.",
+      "Again, Los Angeles opened a big bridge for animals. Now animals can cross the road safely.",
+      "Thank you for listening."
+     ],
+     "tr": [
+      "좋은 아침입니다. 영어 아침 뉴스입니다.",
+      "로스앤젤레스의 동물들에게 새 다리가 생겼습니다!",
+      "이 다리는 아주 큽니다. 10차로의 큰 도로 위를 지나갑니다. 동물들은 그 위로 걸어갑니다. 사람들은 이것이 세계에서 가장 큰 동물 다리라고 말합니다. 다리는 수요일에 문을 열었습니다.",
+      "다리 위에는 흙과 풀, 식물이 있습니다. 작은 언덕처럼 보입니다. 몇몇 코요테는 문을 열기도 전에 그 위를 걸어갔습니다!",
+      "왜 이 다리를 지었을까요? 퓨마들이 도로 근처 언덕에 삽니다. 도로는 그들에게 벽과 같았습니다. 이제 퓨마들은 새로운 곳으로 안전하게 갈 수 있습니다.",
+      "알고 계셨나요? P-22라는 퓨마는 큰 도로 두 개를 건넜습니다. 그 퓨마는 유명해졌습니다.",
+      "다시 말씀드리면, 로스앤젤레스가 동물을 위한 큰 다리를 열었습니다. 이제 동물들이 도로를 안전하게 건널 수 있습니다.",
+      "들어 주셔서 감사합니다."
+     ],
+     "g": {
+      "animals": "동물들",
+      "los angeles": "로스앤젤레스(미국 도시)",
+      "bridge": "다리",
+      "goes over": "~ 위를 지나가다",
+      "lanes": "차로, 차선",
+      "on top": "위에",
+      "biggest": "가장 큰",
+      "world": "세계",
+      "opened": "열었다, 개통했다",
+      "soil": "흙",
+      "grass": "풀",
+      "plants": "식물",
+      "looks like": "~처럼 보이다",
+      "hill": "언덕",
+      "coyotes": "코요테(늑대 비슷한 동물)",
+      "before": "~ 전에",
+      "build": "짓다",
+      "mountain lions": "퓨마",
+      "near": "~ 가까이",
+      "like a wall": "벽처럼",
+      "safely": "안전하게",
+      "did you know": "알고 계셨나요",
+      "named": "~라는 이름의",
+      "crossed": "건넜다",
+      "became": "~이 되었다(become의 과거)",
+      "famous": "유명한",
+      "again": "다시 말해",
+      "cross": "건너다",
+      "listening": "듣기"
+     },
+     "ph": [
+      "los angeles",
+      "goes over",
+      "on top",
+      "looks like",
+      "mountain lions",
+      "like a wall",
+      "did you know"
+     ],
+     "kw": [
+      [
+       "bridge",
+       "다리"
+      ],
+      [
+       "lanes",
+       "차로"
+      ],
+      [
+       "hill",
+       "언덕"
+      ],
+      [
+       "safely",
+       "안전하게"
+      ],
+      [
+       "cross",
+       "건너다"
+      ]
+     ],
+     "audio": "audio/2026-12-05-g2-L1.mp3",
+     "duration": 67.8,
+     "speed": 0.75,
+     "voice": "af_heart",
+     "words": 138
+    },
+    "2": {
+     "headline": "World's Biggest Animal Bridge Opens in Los Angeles",
+     "p": [
+      "Good morning. This is your morning news in English.",
+      "Can a bridge help mountain lions meet new friends? In Los Angeles, people hope so.",
+      "According to news reports, a new bridge for animals opened near Los Angeles on Wednesday. It is called the Wallis Annenberg Wildlife Crossing. It goes over ten lanes of a busy freeway. A freeway is a big, fast road. People say it is the largest wildlife bridge in the world.",
+      "The top of the bridge is covered with soil and local plants. It looks just like the hills next to it. Some animals were in a hurry. A few coyotes walked across it before the opening day!",
+      "Why is this important? The freeway cut the Santa Monica Mountains off from other wild land. Mountain lions could not leave. Some had babies with close family members, and that is not healthy. Now mountain lions, coyotes, deer and other animals can move safely.",
+      "Did you know? A mountain lion named P-22 once crossed two big Los Angeles freeways. He became famous, and his story helped people give money for the bridge.",
+      "To sum up, the world's biggest animal bridge is now open in Los Angeles. It helps wild animals cross a busy road safely.",
+      "Thank you for listening."
+     ],
+     "tr": [
+      "좋은 아침입니다. 영어 아침 뉴스입니다.",
+      "다리 하나가 퓨마들이 새 친구를 만나도록 도울 수 있을까요? 로스앤젤레스 사람들은 그렇게 바랍니다.",
+      "보도에 따르면, 수요일 로스앤젤레스 근처에 동물을 위한 새 다리가 문을 열었습니다. 이름은 '월리스 애넌버그 야생동물 횡단로'입니다. 이 다리는 붐비는 고속도로의 10개 차로 위를 지나갑니다. 프리웨이는 크고 빠른 도로입니다. 사람들은 이것이 세계에서 가장 큰 야생동물 다리라고 말합니다.",
+      "다리 윗부분은 흙과 그 지역 식물로 덮여 있습니다. 바로 옆 언덕과 똑같아 보입니다. 서두른 동물들도 있었습니다. 코요테 몇 마리는 개통일 전에 다리를 건넜습니다!",
+      "이것이 왜 중요할까요? 고속도로가 샌타모니카산맥을 다른 야생 지역과 끊어 놓았습니다. 퓨마들은 그곳을 떠날 수 없었습니다. 일부는 가까운 가족과 새끼를 낳았고, 이것은 건강에 좋지 않습니다. 이제 퓨마, 코요테, 사슴 등 여러 동물이 안전하게 이동할 수 있습니다.",
+      "알고 계셨나요? P-22라는 퓨마는 로스앤젤레스의 큰 고속도로 두 개를 건넌 적이 있습니다. 그 퓨마는 유명해졌고, 그의 이야기는 사람들이 이 다리를 위해 돈을 내도록 도왔습니다.",
+      "정리하면, 세계에서 가장 큰 동물 다리가 이제 로스앤젤레스에서 열렸습니다. 이 다리는 야생동물이 붐비는 도로를 안전하게 건너도록 돕습니다.",
+      "들어 주셔서 감사합니다."
+     ],
+     "g": {
+      "bridge": "다리",
+      "mountain lions": "퓨마",
+      "los angeles": "로스앤젤레스(미국 도시)",
+      "according to": "~에 따르면",
+      "news reports": "뉴스 보도",
+      "opened": "열었다, 개통했다",
+      "wallis annenberg": "월리스 애넌버그(후원자 이름)",
+      "wildlife": "야생동물",
+      "crossing": "횡단로",
+      "goes over": "~ 위를 지나가다",
+      "lanes": "차로, 차선",
+      "busy": "붐비는",
+      "freeway": "고속도로",
+      "largest": "가장 큰",
+      "covered with": "~으로 덮인",
+      "soil": "흙",
+      "local": "지역의, 그 고장의",
+      "plants": "식물",
+      "looks just like": "~와 똑같아 보이다",
+      "hills": "언덕",
+      "in a hurry": "서두르는",
+      "coyotes": "코요테(늑대 비슷한 동물)",
+      "walked across": "걸어서 건넜다",
+      "opening day": "개통일",
+      "important": "중요한",
+      "cut": "끊었다(cut의 과거)",
+      "santa monica mountains": "샌타모니카산맥",
+      "wild": "야생의",
+      "leave": "떠나다",
+      "close family members": "가까운 가족",
+      "healthy": "건강한",
+      "deer": "사슴",
+      "move": "이동하다",
+      "safely": "안전하게",
+      "did you know": "알고 계셨나요",
+      "named": "~라는 이름의",
+      "once": "한때, 예전에",
+      "crossed": "건넜다",
+      "became": "~이 되었다",
+      "famous": "유명한",
+      "story": "이야기",
+      "to sum up": "정리하면",
+      "cross": "건너다"
+     },
+     "ph": [
+      "mountain lions",
+      "los angeles",
+      "according to",
+      "news reports",
+      "wallis annenberg",
+      "goes over",
+      "covered with",
+      "looks just like",
+      "in a hurry",
+      "walked across",
+      "opening day",
+      "santa monica mountains",
+      "close family members",
+      "did you know",
+      "to sum up"
+     ],
+     "kw": [
+      [
+       "wildlife",
+       "야생동물"
+      ],
+      [
+       "freeway",
+       "고속도로"
+      ],
+      [
+       "covered with",
+       "~으로 덮인"
+      ],
+      [
+       "in a hurry",
+       "서두르는"
+      ],
+      [
+       "healthy",
+       "건강한"
+      ],
+      [
+       "safely",
+       "안전하게"
+      ]
+     ],
+     "audio": "audio/2026-12-05-g2-L2.mp3",
+     "duration": 94.6,
+     "speed": 0.8,
+     "voice": "af_heart",
+     "words": 210
+    },
+    "3": {
+     "headline": "World's Largest Wildlife Bridge Opens Over LA Freeway",
+     "p": [
+      "Good morning. This is your morning news in English.",
+      "How does a mountain lion cross a ten-lane highway safely? In Los Angeles, the answer is now a giant bridge covered in plants.",
+      "According to news reports, the Wallis Annenberg Wildlife Crossing opened on Wednesday near Los Angeles. It is a bridge for animals, not for people or cars. It crosses ten lanes of the 101 Freeway in the city of Agoura Hills. It is being called the largest wildlife crossing in the world.",
+      "From the top, it does not look like a bridge at all. It is covered with soil and native plants, which means plants that grow naturally in the area. So it blends in with the hills around it. And some animals did not wait for the big day. Before the official opening, a few coyotes were already walking across it.",
+      "Why was it built? Busy freeways cut the Santa Monica Mountains off from other wild areas. Mountain lions there became trapped, and some had babies with close relatives. This is called inbreeding, and scientists say it has caused health problems. The new bridge lets mountain lions, deer, coyotes and other animals travel, find new partners and live in a bigger area.",
+      "Did you know? A famous mountain lion named P-22 once crossed two Los Angeles freeways and became a local star. His story helped people raise money for this project. Work on the bridge began on Earth Day in 2022.",
+      "To sum up, the world's largest wildlife bridge is now open over a busy Los Angeles freeway. It gives mountain lions and other animals a safe way to travel.",
+      "Thank you for listening."
+     ],
+     "tr": [
+      "좋은 아침입니다. 영어 아침 뉴스입니다.",
+      "퓨마는 어떻게 10차로 고속도로를 안전하게 건널까요? 로스앤젤레스에서는 이제 그 답이 식물로 덮인 거대한 다리입니다.",
+      "보도에 따르면, '월리스 애넌버그 야생동물 횡단로'가 수요일 로스앤젤레스 근처에서 문을 열었습니다. 사람이나 차가 아니라 동물을 위한 다리입니다. 이 다리는 애거라힐스시에서 101번 고속도로의 10개 차로를 가로지릅니다. 세계에서 가장 큰 야생동물 횡단로로 불리고 있습니다.",
+      "위에서 보면 전혀 다리처럼 보이지 않습니다. 흙과 자생 식물, 즉 그 지역에서 자연스럽게 자라는 식물로 덮여 있습니다. 그래서 주변 언덕과 자연스럽게 어우러집니다. 그리고 큰날을 기다리지 않은 동물들도 있었습니다. 공식 개통 전부터 코요테 몇 마리가 이미 다리를 건너고 있었습니다.",
+      "왜 이 다리를 지었을까요? 붐비는 고속도로들이 샌타모니카산맥을 다른 야생 지역과 끊어 놓았습니다. 그곳의 퓨마들은 갇히게 되었고, 일부는 가까운 친척과 새끼를 낳았습니다. 이것을 근친 교배라고 하며, 과학자들은 이것이 건강 문제를 일으켰다고 말합니다. 새 다리 덕분에 퓨마, 사슴, 코요테 등 여러 동물이 이동하고, 새 짝을 찾고, 더 넓은 지역에서 살 수 있습니다.",
+      "알고 계셨나요? P-22라는 유명한 퓨마는 로스앤젤레스의 고속도로 두 개를 건너 지역의 스타가 되었습니다. 그의 이야기는 사람들이 이 사업을 위해 돈을 모으는 데 도움이 되었습니다. 다리 공사는 2022년 지구의 날에 시작됐습니다.",
+      "정리하면, 세계에서 가장 큰 야생동물 다리가 이제 로스앤젤레스의 붐비는 고속도로 위에 열렸습니다. 이 다리는 퓨마와 다른 동물들에게 안전한 이동 길을 줍니다.",
+      "들어 주셔서 감사합니다."
+     ],
+     "g": {
+      "mountain lion": "퓨마",
+      "ten-lane": "10차로의",
+      "highway": "고속도로",
+      "safely": "안전하게",
+      "giant": "거대한",
+      "covered in": "~으로 덮인",
+      "according to": "~에 따르면",
+      "wallis annenberg": "월리스 애넌버그(후원자 이름)",
+      "wildlife": "야생동물",
+      "crossing": "횡단로",
+      "opened": "개통했다",
+      "lanes": "차로",
+      "freeway": "고속도로",
+      "agoura hills": "애거라힐스(LA 근교 도시)",
+      "largest": "가장 큰",
+      "not look like a bridge at all": "전혀 다리처럼 보이지 않다",
+      "covered with": "~으로 덮인",
+      "soil": "흙",
+      "native plants": "자생 식물",
+      "naturally": "자연적으로",
+      "blends in with": "~와 어우러지다",
+      "official": "공식적인",
+      "coyotes": "코요테(늑대 비슷한 동물)",
+      "already": "이미",
+      "walking across": "걸어서 건너는",
+      "built": "지어진(build의 과거분사)",
+      "cut": "끊었다",
+      "santa monica mountains": "샌타모니카산맥",
+      "wild areas": "야생 지역",
+      "trapped": "갇힌",
+      "close relatives": "가까운 친척",
+      "inbreeding": "근친 교배",
+      "caused": "일으켰다",
+      "health problems": "건강 문제",
+      "deer": "사슴",
+      "partners": "짝, 상대",
+      "did you know": "알고 계셨나요",
+      "famous": "유명한",
+      "named": "~라는 이름의",
+      "local star": "지역 스타",
+      "raise money": "돈을 모으다",
+      "project": "사업, 프로젝트",
+      "earth day": "지구의 날(4월 22일)",
+      "to sum up": "정리하면",
+      "safe way": "안전한 길"
+     },
+     "ph": [
+      "mountain lion",
+      "covered in",
+      "according to",
+      "wallis annenberg",
+      "agoura hills",
+      "not look like a bridge at all",
+      "covered with",
+      "native plants",
+      "blends in with",
+      "walking across",
+      "santa monica mountains",
+      "wild areas",
+      "close relatives",
+      "health problems",
+      "did you know",
+      "local star",
+      "raise money",
+      "earth day",
+      "to sum up",
+      "safe way"
+     ],
+     "kw": [
+      [
+       "wildlife crossing",
+       "야생동물 횡단로"
+      ],
+      [
+       "freeway",
+       "고속도로"
+      ],
+      [
+       "native plants",
+       "자생 식물"
+      ],
+      [
+       "blend in with",
+       "~와 어우러지다"
+      ],
+      [
+       "trapped",
+       "갇힌"
+      ],
+      [
+       "inbreeding",
+       "근친 교배"
+      ],
+      [
+       "raise money",
+       "돈을 모으다"
+      ],
+      [
+       "official opening",
+       "공식 개통"
+      ]
+     ],
+     "audio": "audio/2026-12-05-g2-L3.mp3",
+     "duration": 107.9,
+     "speed": 0.9,
+     "voice": "af_heart",
+     "words": 276
+    },
+    "4": {
+     "headline": "World's Largest Wildlife Crossing Opens Over LA's 101 Freeway",
+     "p": [
+      "Good morning, and welcome to your morning news in English.",
+      "Some of the first visitors to a new Los Angeles landmark arrived on four legs, and they didn't bother waiting for the official opening.",
+      "According to the Associated Press, the Wallis Annenberg Wildlife Crossing opened on Wednesday over the 101 Freeway in Agoura Hills, in the Los Angeles area. Spanning ten lanes of traffic, it is being billed as the largest wildlife crossing in the world. The structure is covered with soil and native vegetation, so from above it blends almost seamlessly into the surrounding hills. According to reports, several coyotes were already crossing it last month, before the ribbon was even cut.",
+      "The project aims to reconnect animals trapped by the region's urban growth with the Santa Monica Mountains and the wilder land beyond. For decades, freeways have isolated the local mountain lion population, and biologists have found signs of inbreeding, including physical abnormalities. The bridge should allow mountain lions, deer, coyotes and other species to roam, find mates and expand their range. The bridge is for animals only, although plans include a public viewing platform.",
+      "Construction began on Earth Day in 2022, and the total cost has been reported at more than ninety million dollars, much of it from private donations. The campaign was famously inspired by P-22, a mountain lion who crossed two major freeways to reach Griffith Park and became a local celebrity. His story helped draw public attention and donations to the project.",
+      "Supporters hope the crossing will become a global model for urban wildlife conservation, showing how busy cities can make room for nature.",
+      "To sum up, the world's largest wildlife crossing is now open over a busy Los Angeles freeway, offering mountain lions and other animals a safer route between isolated habitats.",
+      "Thank you for listening."
+     ],
+     "tr": [
+      "좋은 아침입니다. 영어 아침 뉴스에 오신 것을 환영합니다.",
+      "로스앤젤레스의 새 명소를 처음 찾은 손님 가운데 일부는 네 발로 왔고, 공식 개통을 굳이 기다리지도 않았습니다.",
+      "AP통신에 따르면, '월리스 애넌버그 야생동물 횡단로'가 수요일 로스앤젤레스 지역 애거라힐스의 101번 고속도로 위에 개통했습니다. 10개 차로를 가로지르는 이 구조물은 세계 최대의 야생동물 횡단로로 소개되고 있습니다. 흙과 자생 식물로 덮여 있어 위에서 보면 주변 언덕과 거의 구분되지 않을 만큼 자연스럽게 어우러집니다. 보도에 따르면, 지난달 개통 테이프를 자르기도 전에 코요테 여러 마리가 이미 다리를 건너고 있었습니다.",
+      "이 사업은 지역의 도시 확장으로 갇힌 동물들을 샌타모니카산맥과 그 너머의 더 야생적인 땅과 다시 이어 주는 것을 목표로 합니다. 수십 년 동안 고속도로가 이 지역 퓨마 개체군을 고립시켰고, 생물학자들은 신체 이상을 포함한 근친 교배의 징후를 발견했습니다. 이 다리로 퓨마, 사슴, 코요테 등 여러 종이 돌아다니고, 짝을 찾고, 활동 범위를 넓힐 수 있을 것입니다. 다리는 동물 전용이지만, 사람들을 위한 관람대도 계획돼 있습니다.",
+      "공사는 2022년 지구의 날에 시작됐고, 총비용은 9천만 달러 이상으로 알려졌으며 상당 부분이 개인 기부로 마련됐습니다. 이 모금 운동은 잘 알려졌듯이 P-22에게서 영감을 받았습니다. P-22는 큰 고속도로 두 개를 건너 그리피스 공원에 다다라 지역 유명 인사가 된 퓨마입니다. 그의 이야기는 이 사업에 대중의 관심과 기부를 모으는 데 도움이 되었습니다.",
+      "지지자들은 이 횡단로가 도시 야생동물 보전의 세계적인 모델이 되어, 붐비는 도시도 자연을 위한 자리를 만들 수 있음을 보여 주기를 바랍니다.",
+      "정리하면, 세계 최대의 야생동물 횡단로가 이제 로스앤젤레스의 붐비는 고속도로 위에 열려, 퓨마와 다른 동물들에게 고립된 서식지 사이를 오가는 더 안전한 길을 제공합니다.",
+      "들어 주셔서 감사합니다."
+     ],
+     "g": {
+      "landmark": "명소, 랜드마크",
+      "arrived on four legs": "네 발로 도착했다",
+      "didn't bother": "굳이 ~하지 않았다",
+      "official opening": "공식 개통",
+      "associated press": "AP통신",
+      "wallis annenberg": "월리스 애넌버그(후원자 이름)",
+      "wildlife crossing": "야생동물 횡단로",
+      "agoura hills": "애거라힐스(LA 근교 도시)",
+      "spanning": "가로지르는",
+      "billed as": "~로 소개되는",
+      "structure": "구조물",
+      "native vegetation": "자생 식물",
+      "blends": "어우러지다",
+      "seamlessly": "매끄럽게, 이음새 없이",
+      "surrounding": "주변의",
+      "ribbon was even cut": "개통 테이프를 자르기도 했다",
+      "aims to": "~을 목표로 하다",
+      "reconnect": "다시 연결하다",
+      "trapped": "갇힌",
+      "urban growth": "도시 확장",
+      "santa monica mountains": "샌타모니카산맥",
+      "beyond": "그 너머",
+      "for decades": "수십 년 동안",
+      "isolated": "고립시켰다",
+      "population": "개체군",
+      "biologists": "생물학자",
+      "inbreeding": "근친 교배",
+      "physical abnormalities": "신체 이상",
+      "species": "종(생물 분류)",
+      "viewing platform": "관람대",
+      "although": "~이지만",
+      "roam": "돌아다니다",
+      "mates": "짝",
+      "expand their range": "활동 범위를 넓히다",
+      "construction": "공사",
+      "earth day": "지구의 날",
+      "private donations": "개인 기부",
+      "campaign": "모금 운동, 캠페인",
+      "famously": "잘 알려졌듯이",
+      "inspired by": "~에서 영감을 받은",
+      "griffith park": "그리피스 공원",
+      "celebrity": "유명 인사",
+      "draw public attention": "대중의 관심을 끌다",
+      "global model": "세계적 모델",
+      "conservation": "보전, 보호",
+      "make room for": "~을 위한 자리를 만들다",
+      "to sum up": "정리하면",
+      "route": "경로",
+      "habitats": "서식지"
+     },
+     "ph": [
+      "arrived on four legs",
+      "didn't bother",
+      "official opening",
+      "associated press",
+      "wallis annenberg",
+      "wildlife crossing",
+      "agoura hills",
+      "billed as",
+      "native vegetation",
+      "ribbon was even cut",
+      "aims to",
+      "urban growth",
+      "santa monica mountains",
+      "for decades",
+      "physical abnormalities",
+      "expand their range",
+      "viewing platform",
+      "earth day",
+      "private donations",
+      "inspired by",
+      "griffith park",
+      "draw public attention",
+      "global model",
+      "make room for",
+      "to sum up"
+     ],
+     "kw": [
+      [
+       "landmark",
+       "명소"
+      ],
+      [
+       "billed as",
+       "~로 소개되는"
+      ],
+      [
+       "seamlessly",
+       "매끄럽게"
+      ],
+      [
+       "isolated",
+       "고립된"
+      ],
+      [
+       "roam",
+       "돌아다니다"
+      ],
+      [
+       "conservation",
+       "보전, 보호"
+      ]
+     ],
+     "audio": "audio/2026-12-05-g2-L4.mp3",
+     "duration": 125.9,
+     "speed": 1.1,
+     "voice": "am_michael",
+     "words": 303
+    },
+    "5": {
+     "headline": "LA Unveils the World's Largest Wildlife Crossing",
+     "p": [
+      "Good morning, and welcome to your morning news in English.",
+      "In a city famous for its traffic jams, some of the most eagerly awaited commuters this week had four legs, a bushy tail and no patience whatsoever for ceremonies.",
+      "According to the Associated Press, the Wallis Annenberg Wildlife Crossing officially opened on Wednesday, arching over ten lanes of the 101 Freeway in Agoura Hills, on the edge of Los Angeles. Touted as the largest structure of its kind on the planet, the overpass has been blanketed in soil and native plants, so that it melts into the neighbouring hillsides rather than standing out as a slab of concrete. Remarkably, a handful of coyotes had already been trotting across it last month, well before any ribbon was cut. To recreate the native landscape on top, an Indigenous-led nursery team hand-gathered more than a million hyper-local seeds.",
+      "The rationale is as much about genetics as it is about road safety. For decades, the freeway network has boxed in the mountain lions of the Santa Monica Mountains, leaving them marooned on an island of habitat. Biologists have documented signs of inbreeding, including physical abnormalities, in the isolated population. By stitching the landscape back together, the bridge is meant to let lions, deer, coyotes and smaller creatures disperse, find unrelated mates and replenish the gene pool.",
+      "The project has a celebrity backstory, too. P-22, a mountain lion who improbably crossed two major freeways to settle in Griffith Park, became the unofficial poster cat of the fundraising campaign, and his death in 2022 spurred a wave of public support. Ground was broken on Earth Day that same year, and the price tag has been reported at upwards of ninety million dollars, the bulk of it raised from private donors.",
+      "Conservationists hope the crossing will serve as a blueprint for other sprawling cities grappling with how to share space with wildlife. The span itself is strictly off-limits to people, save for a public viewing platform.",
+      "To sum up, Los Angeles has opened the world's largest wildlife bridge, a lush green corridor over a ten-lane freeway that could help rescue its mountain lions from genetic isolation.",
+      "Thank you for listening."
+     ],
+     "tr": [
+      "좋은 아침입니다. 영어 아침 뉴스에 오신 것을 환영합니다.",
+      "교통 체증으로 유명한 도시에서, 이번 주 가장 손꼽아 기다려진 통행자 중 일부는 네 발과 북슬북슬한 꼬리를 가졌고 기념식 따위를 기다릴 인내심은 전혀 없었습니다.",
+      "AP통신에 따르면, '월리스 애넌버그 야생동물 횡단로'가 수요일 공식 개통했습니다. 로스앤젤레스 외곽 애거라힐스에서 101번 고속도로의 10개 차로 위로 아치를 그리며 지나갑니다. 지구상 같은 종류의 구조물 가운데 가장 크다고 알려진 이 육교는 흙과 자생 식물로 뒤덮여, 콘크리트 덩어리로 눈에 띄기보다 이웃한 언덕 경사면에 녹아듭니다. 놀랍게도 코요테 몇 마리는 개통 테이프를 자르기 한참 전인 지난달부터 이미 다리를 총총 건너다니고 있었습니다. 다리 위에 본래의 자연 경관을 되살리기 위해, 원주민이 이끄는 묘목장 팀이 바로 그 지역의 씨앗을 백만 개 넘게 손으로 모았습니다.",
+      "이 다리를 만든 이유는 도로 안전만큼이나 유전과도 관련이 있습니다. 수십 년 동안 고속도로망이 샌타모니카산맥의 퓨마들을 가두어, 서식지라는 섬에 고립시켰습니다. 생물학자들은 고립된 개체군에서 신체 이상을 포함한 근친 교배의 징후를 기록했습니다. 끊어진 지형을 다시 이어 붙임으로써, 이 다리는 퓨마와 사슴, 코요테, 더 작은 동물들이 흩어져 나가고 혈연이 없는 짝을 찾아 유전자 풀을 다시 채우도록 하려는 것입니다.",
+      "이 사업에는 유명 인사 같은 뒷이야기도 있습니다. 뜻밖에도 큰 고속도로 두 개를 건너 그리피스 공원에 자리 잡은 퓨마 P-22는 모금 운동의 비공식 얼굴이 되었고, 2022년 그의 죽음은 대중의 지지를 크게 불러일으켰습니다. 같은 해 지구의 날에 첫 삽을 떴고, 비용은 9천만 달러를 넘는 것으로 알려졌으며 그 대부분은 개인 기부자에게서 모였습니다.",
+      "자연 보호 활동가들은 이 횡단로가 야생동물과 공간을 어떻게 나눌지 고민하는, 넓게 뻗어 나가는 다른 도시들에게 청사진이 되기를 바랍니다. 다리 자체는 공공 관람대를 빼고는 사람의 출입이 엄격히 금지됩니다.",
+      "정리하면, 로스앤젤레스가 세계 최대의 야생동물 다리를 열었습니다. 10차로 고속도로 위의 무성한 초록 통로로, 이 지역 퓨마들을 유전적 고립에서 구해 낼 수 있을 것입니다.",
+      "들어 주셔서 감사합니다."
+     ],
+     "g": {
+      "traffic jams": "교통 체증",
+      "eagerly awaited": "손꼽아 기다려진",
+      "commuters": "통근자, 통행자",
+      "bushy": "털이 북슬북슬한",
+      "whatsoever": "전혀(부정 강조)",
+      "ceremonies": "기념식",
+      "associated press": "AP통신",
+      "wallis annenberg": "월리스 애넌버그(후원자 이름)",
+      "wildlife crossing": "야생동물 횡단로",
+      "arching over": "~ 위로 아치를 그리며",
+      "agoura hills": "애거라힐스(LA 근교 도시)",
+      "on the edge of": "~의 외곽에",
+      "touted as": "~로 홍보되는",
+      "of its kind": "같은 종류 중에서",
+      "overpass": "육교",
+      "blanketed in": "~으로 뒤덮인",
+      "melts into": "~에 녹아들다",
+      "neighbouring": "이웃한(영국식 철자)",
+      "standing out": "눈에 띄는",
+      "slab": "(두꺼운) 판, 덩어리",
+      "remarkably": "놀랍게도",
+      "a handful of": "소수의",
+      "trotting": "총총걸음으로 가는",
+      "well before": "훨씬 전에",
+      "rationale": "근거, 이유",
+      "genetics": "유전학, 유전",
+      "boxed in": "가두었다",
+      "santa monica mountains": "샌타모니카산맥",
+      "marooned": "고립된",
+      "habitat": "서식지",
+      "documented": "기록했다",
+      "inbreeding": "근친 교배",
+      "physical abnormalities": "신체 이상",
+      "stitching": "꿰매어 잇는 것",
+      "landscape": "지형, 풍경",
+      "disperse": "흩어지다, 분산하다",
+      "unrelated mates": "혈연이 없는 짝",
+      "replenish": "다시 채우다",
+      "gene pool": "유전자 풀",
+      "backstory": "뒷이야기",
+      "improbably": "뜻밖에도",
+      "settle": "자리 잡다",
+      "griffith park": "그리피스 공원",
+      "poster cat": "(캠페인의) 얼굴 고양잇과 동물",
+      "fundraising": "모금",
+      "spurred": "자극했다, 불러일으켰다",
+      "a wave of": "한 차례의 큰 물결",
+      "ground was broken": "착공했다",
+      "earth day": "지구의 날",
+      "price tag": "비용, 가격",
+      "upwards of": "~ 이상",
+      "the bulk of": "~의 대부분",
+      "donors": "기부자",
+      "conservationists": "자연 보호 활동가",
+      "blueprint": "청사진",
+      "sprawling": "넓게 뻗어 나가는",
+      "grappling with": "~와 씨름하는",
+      "lush": "무성한",
+      "recreate": "되살리다, 재현하다",
+      "indigenous-led": "원주민이 이끄는",
+      "nursery": "묘목장",
+      "hand-gathered": "손으로 모은",
+      "hyper-local": "바로 그 지역의",
+      "span": "다리(경간)",
+      "off-limits": "출입 금지의",
+      "save for": "~을 제외하고",
+      "viewing platform": "관람대",
+      "corridor": "통로",
+      "isolation": "고립"
+     },
+     "ph": [
+      "traffic jams",
+      "eagerly awaited",
+      "associated press",
+      "wallis annenberg",
+      "wildlife crossing",
+      "arching over",
+      "agoura hills",
+      "on the edge of",
+      "touted as",
+      "of its kind",
+      "blanketed in",
+      "melts into",
+      "standing out",
+      "a handful of",
+      "well before",
+      "boxed in",
+      "santa monica mountains",
+      "physical abnormalities",
+      "unrelated mates",
+      "gene pool",
+      "griffith park",
+      "poster cat",
+      "a wave of",
+      "save for",
+      "viewing platform",
+      "ground was broken",
+      "earth day",
+      "price tag",
+      "upwards of",
+      "the bulk of",
+      "grappling with"
+     ],
+     "kw": [
+      [
+       "eagerly awaited",
+       "손꼽아 기다려진"
+      ],
+      [
+       "touted as",
+       "~로 홍보되는"
+      ],
+      [
+       "rationale",
+       "근거, 이유"
+      ],
+      [
+       "marooned",
+       "고립된"
+      ],
+      [
+       "replenish",
+       "다시 채우다"
+      ],
+      [
+       "blueprint",
+       "청사진"
+      ]
+     ],
+     "audio": "audio/2026-12-05-g2-L5.mp3",
+     "duration": 127.8,
+     "speed": 1.05,
+     "voice": "bf_emma",
+     "words": 363
+    }
+   },
+   "icon": "paw",
+   "tag": "화제",
+   "ko": "세계 최대 야생동물 다리 LA에 개통",
+   "url": "https://proof.csmonitor.com/News-Briefs/World-s-largest-wildlife-crossing-above-a-LA-freeway-means-animals-can-roam-safely",
+   "source": "CS Monitor (AP)"
+  },
+  {
+   "id": "2026-12-05-k1",
+   "section": "k",
+   "levels": {
+    "1": {
+     "headline": "A New AI App Is Popular in Korea",
+     "p": [
+      "Good morning. This is your morning news in English.",
+      "Do you want an app that does your work for you?",
+      "In Korea, many people use a new AI app. Its name is Pickle. Pickle can do jobs for you. It can visit websites. It can make phone calls. It can help you shop.",
+      "Pickle started in October. Now it has about 700,000 users in Korea. That is a lot!",
+      "But some big companies do not like it. Coupang is a big shopping site. On Friday, it started to stop AI helpers without permission. Coupang says it wants to keep customer information safe. Naver also limits AI phone calls.",
+      "Again, the AI app Pickle is very popular in Korea. But some big companies are stopping it.",
+      "Thank you for listening."
+     ],
+     "tr": [
+      "좋은 아침입니다. 영어 아침 뉴스입니다.",
+      "여러분 대신 일을 해 주는 앱을 원하시나요?",
+      "한국에서 많은 사람이 새로운 AI 앱을 씁니다. 이름은 '피클'입니다. 피클은 여러분 대신 일을 할 수 있습니다. 웹사이트에 들어갈 수 있습니다. 전화를 걸 수 있습니다. 쇼핑을 도와줄 수 있습니다.",
+      "피클은 10월에 시작했습니다. 지금은 한국에 사용자가 약 70만 명 있습니다. 아주 많습니다!",
+      "하지만 일부 큰 회사들은 이 앱을 좋아하지 않습니다. 쿠팡은 큰 쇼핑 사이트입니다. 금요일에 쿠팡은 허락받지 않은 AI 도우미를 막기 시작했습니다. 쿠팡은 고객 정보를 안전하게 지키고 싶다고 말합니다. 네이버도 AI 전화를 제한합니다.",
+      "다시 말씀드리면, AI 앱 피클은 한국에서 아주 인기가 많습니다. 하지만 일부 큰 회사들이 이 앱을 막고 있습니다.",
+      "들어 주셔서 감사합니다."
+     ],
+     "g": {
+      "app": "앱, 애플리케이션",
+      "work": "일",
+      "korea": "한국",
+      "ai": "인공지능",
+      "pickle": "피클(AI 앱 이름)",
+      "jobs": "일, 작업",
+      "visit": "방문하다",
+      "websites": "웹사이트",
+      "make phone calls": "전화를 걸다",
+      "shop": "쇼핑하다",
+      "started": "시작했다",
+      "october": "10월",
+      "users": "사용자",
+      "a lot": "많음",
+      "companies": "회사들",
+      "coupang": "쿠팡",
+      "shopping site": "쇼핑 사이트",
+      "stop": "막다, 멈추게 하다",
+      "helpers": "도우미",
+      "without permission": "허락 없이",
+      "customer": "고객",
+      "information": "정보",
+      "safe": "안전한",
+      "naver": "네이버",
+      "limits": "제한하다",
+      "popular": "인기 있는",
+      "again": "다시 말해",
+      "listening": "듣기",
+      "friday": "금요일",
+      "wants": "원하다",
+      "phone calls": "전화 통화"
+     },
+     "ph": [
+      "make phone calls",
+      "a lot",
+      "shopping site",
+      "without permission",
+      "phone calls"
+     ],
+     "kw": [
+      [
+       "app",
+       "앱"
+      ],
+      [
+       "users",
+       "사용자"
+      ],
+      [
+       "without permission",
+       "허락 없이"
+      ],
+      [
+       "customer information",
+       "고객 정보"
+      ],
+      [
+       "popular",
+       "인기 있는"
+      ]
+     ],
+     "audio": "audio/2026-12-05-k1-L1.mp3",
+     "duration": 65.8,
+     "speed": 0.75,
+     "voice": "af_heart",
+     "words": 129
+    },
+    "2": {
+     "headline": "AI Agent Pickle Grows Fast, but Big Companies Push Back",
+     "p": [
+      "Good morning. This is your morning news in English.",
+      "Can an app call a hotel or fill out forms for you? In Korea, many people say yes.",
+      "According to the Korea Herald, a new AI agent called Pickle is very popular in Korea. An AI agent is a program that does tasks for you. Pickle can log into websites and make phone calls. Its AI voice always says that it is an AI. Pickle started in Korea in October. Its boss says it now has about 700,000 users here.",
+      "People use it for many things. They write blog posts, start businesses and fix hotel problems. But it still makes mistakes, so people need to check its work.",
+      "Some big companies are not happy. On Friday, Coupang started to block AI agents without permission. Coupang says it wants to protect customer information. Naver also limits AI calls to its customer center.",
+      "Why does this matter? Experts say the companies want to keep control of their customers. If AI does the shopping, shopping sites may lose that control.",
+      "To sum up, the AI agent Pickle is growing fast in Korea. But big companies like Coupang and Naver are pushing back.",
+      "Thank you for listening."
+     ],
+     "tr": [
+      "좋은 아침입니다. 영어 아침 뉴스입니다.",
+      "앱이 여러분 대신 호텔에 전화하거나 서류를 작성해 줄 수 있을까요? 한국에서는 많은 사람이 그렇다고 말합니다.",
+      "코리아헤럴드에 따르면, '피클'이라는 새 AI 에이전트가 한국에서 큰 인기를 얻고 있습니다. AI 에이전트는 여러분 대신 일을 해 주는 프로그램입니다. 피클은 웹사이트에 로그인하고 전화를 걸 수 있습니다. 피클의 AI 목소리는 항상 자신이 AI라고 밝힙니다. 피클은 10월에 한국에서 시작했습니다. 대표는 지금 한국 사용자가 약 70만 명이라고 말합니다.",
+      "사람들은 이것을 여러 일에 씁니다. 블로그 글을 쓰고, 사업자 등록을 하고, 호텔 문제를 해결합니다. 하지만 아직 실수를 하기 때문에 사람이 결과를 확인해야 합니다.",
+      "일부 큰 회사들은 반기지 않습니다. 금요일에 쿠팡은 허락받지 않은 AI 에이전트를 막기 시작했습니다. 쿠팡은 고객 정보를 보호하고 싶다고 말합니다. 네이버도 고객센터로 오는 AI 전화를 제한합니다.",
+      "이것이 왜 중요할까요? 전문가들은 회사들이 고객에 대한 주도권을 지키고 싶어 한다고 말합니다. AI가 쇼핑을 대신하면, 쇼핑 사이트는 그 주도권을 잃을 수 있습니다.",
+      "정리하면, AI 에이전트 피클이 한국에서 빠르게 성장하고 있습니다. 하지만 쿠팡과 네이버 같은 큰 회사들은 반발하고 있습니다.",
+      "들어 주셔서 감사합니다."
+     ],
+     "g": {
+      "app": "앱",
+      "fill out": "(서류를) 작성하다",
+      "forms": "서류, 양식",
+      "korea": "한국",
+      "according to": "~에 따르면",
+      "korea herald": "코리아헤럴드(영자 신문)",
+      "ai agent": "AI 에이전트(대신 일하는 AI)",
+      "pickle": "피클(AI 앱 이름)",
+      "popular": "인기 있는",
+      "program": "프로그램",
+      "tasks": "일, 작업",
+      "log into": "~에 로그인하다",
+      "make phone calls": "전화를 걸다",
+      "voice": "목소리",
+      "always": "항상",
+      "boss": "대표, 사장",
+      "users": "사용자",
+      "blog posts": "블로그 글",
+      "start businesses": "사업을 시작하다",
+      "fix": "해결하다, 고치다",
+      "problems": "문제",
+      "mistakes": "실수",
+      "check": "확인하다",
+      "companies": "회사들",
+      "coupang": "쿠팡",
+      "block": "막다",
+      "without permission": "허락 없이",
+      "protect": "보호하다",
+      "customer information": "고객 정보",
+      "naver": "네이버",
+      "limits": "제한하다",
+      "customer center": "고객센터",
+      "matter": "중요하다",
+      "experts": "전문가",
+      "control": "통제, 주도권",
+      "customers": "고객",
+      "shopping sites": "쇼핑 사이트",
+      "lose": "잃다",
+      "to sum up": "정리하면",
+      "growing fast": "빠르게 성장하는",
+      "pushing back": "반발하는"
+     },
+     "ph": [
+      "fill out",
+      "according to",
+      "korea herald",
+      "ai agent",
+      "log into",
+      "make phone calls",
+      "blog posts",
+      "start businesses",
+      "without permission",
+      "customer information",
+      "customer center",
+      "shopping sites",
+      "to sum up",
+      "growing fast",
+      "pushing back"
+     ],
+     "kw": [
+      [
+       "ai agent",
+       "AI 에이전트"
+      ],
+      [
+       "log into",
+       "~에 로그인하다"
+      ],
+      [
+       "without permission",
+       "허락 없이"
+      ],
+      [
+       "protect",
+       "보호하다"
+      ],
+      [
+       "control",
+       "주도권"
+      ],
+      [
+       "push back",
+       "반발하다"
+      ]
+     ],
+     "audio": "audio/2026-12-05-k1-L2.mp3",
+     "duration": 91.1,
+     "speed": 0.8,
+     "voice": "af_heart",
+     "words": 202
+    },
+    "3": {
+     "headline": "AI Agent Pickle Booms in Korea as Platforms Push Back",
+     "p": [
+      "Good morning. This is your morning news in English.",
+      "What if an app could call a hotel, fill out forms and shop for you? In Korea, hundreds of thousands of people are now trying exactly that.",
+      "According to the Korea Herald, an AI agent called Pickle has become very popular in Korea. An AI agent is a program that does tasks for you, not just answers questions. Pickle's chief executive said it has about 700,000 users in Korea since it launched in October. One data company found that its daily users grew almost 39 times in about a month, to around 221,000. On Thursday, it was the top free iPhone app in Korea.",
+      "Pickle is made by a small startup in Silicon Valley with just six people. It uses a web browser on faraway computers to log into websites for users. It can even make phone calls with an AI voice, and the voice always says that it is an AI. Users say they use it to write blog posts, register businesses and solve hotel problems. But it still makes mistakes, so people must check its work.",
+      "Not everyone is happy. On Friday, Coupang, a big online shopping company, began blocking AI agents that do not have its permission. It says it wants to protect customer information. Naver limits AI calls to its customer center.",
+      "Why does this matter? One expert says the real fight is about who controls the customer. Pickle's chief executive said the blocks are partly his company's fault, because shops cannot easily tell a real assistant from a stolen account.",
+      "To sum up, the AI agent Pickle is growing fast in Korea, but big companies like Coupang and Naver are pushing back.",
+      "Thank you for listening."
+     ],
+     "tr": [
+      "좋은 아침입니다. 영어 아침 뉴스입니다.",
+      "앱이 여러분 대신 호텔에 전화하고, 서류를 작성하고, 쇼핑까지 해 준다면 어떨까요? 한국에서는 지금 수십만 명이 바로 그것을 해 보고 있습니다.",
+      "코리아헤럴드에 따르면, '피클'이라는 AI 에이전트가 한국에서 큰 인기를 얻고 있습니다. AI 에이전트란 질문에 답만 하는 것이 아니라 대신 일을 해 주는 프로그램입니다. 피클 대표는 10월 출시 이후 한국 사용자가 약 70만 명이라고 말했습니다. 한 데이터 회사는 하루 사용자가 약 한 달 만에 거의 39배 늘어 약 22만 1천 명이 되었다고 밝혔습니다. 목요일에는 한국 아이폰 무료 앱 1위에 올랐습니다.",
+      "피클은 실리콘밸리의 직원 6명짜리 작은 스타트업이 만들었습니다. 먼 곳의 컴퓨터에서 웹 브라우저를 돌려 사용자 대신 웹사이트에 로그인합니다. AI 목소리로 전화도 걸 수 있는데, 그 목소리는 항상 자신이 AI라고 밝힙니다. 사용자들은 블로그 글을 쓰고, 사업자 등록을 하고, 호텔 문제를 해결하는 데 쓴다고 말합니다. 하지만 아직 실수를 하기 때문에 사람이 결과를 확인해야 합니다.",
+      "모두가 반기는 것은 아닙니다. 금요일에 큰 온라인 쇼핑 회사인 쿠팡은 허락받지 않은 AI 에이전트를 막기 시작했습니다. 쿠팡은 고객 정보를 보호하고 싶다고 말합니다. 네이버는 고객센터로 오는 AI 전화를 제한합니다.",
+      "이것이 왜 중요할까요? 한 전문가는 진짜 싸움은 누가 고객을 쥐느냐에 관한 것이라고 말합니다. 피클 대표는 이런 차단이 일부는 자기 회사 탓이라고 말했습니다. 가게들이 진짜 비서와 도용된 계정을 쉽게 구별할 수 없기 때문입니다.",
+      "정리하면, AI 에이전트 피클이 한국에서 빠르게 성장하고 있지만, 쿠팡과 네이버 같은 큰 회사들은 반발하고 있습니다.",
+      "들어 주셔서 감사합니다."
+     ],
+     "g": {
+      "what if": "~라면 어떨까",
+      "fill out": "(서류를) 작성하다",
+      "forms": "서류, 양식",
+      "hundreds of thousands": "수십만",
+      "exactly": "바로, 정확히",
+      "according to": "~에 따르면",
+      "korea herald": "코리아헤럴드(영자 신문)",
+      "ai agent": "AI 에이전트(대신 일하는 AI)",
+      "pickle": "피클(AI 앱 이름)",
+      "tasks": "일, 작업",
+      "chief executive": "최고경영자, 대표",
+      "users": "사용자",
+      "launched": "출시했다",
+      "daily users": "하루 사용자",
+      "grew": "늘었다(grow의 과거)",
+      "iphone": "아이폰",
+      "startup": "스타트업, 신생 기업",
+      "silicon valley": "실리콘밸리",
+      "web browser": "웹 브라우저",
+      "faraway": "멀리 떨어진",
+      "log into": "~에 로그인하다",
+      "voice": "목소리",
+      "blog posts": "블로그 글",
+      "register businesses": "사업자 등록을 하다",
+      "solve": "해결하다",
+      "mistakes": "실수",
+      "coupang": "쿠팡",
+      "online shopping": "온라인 쇼핑",
+      "blocking": "막는 것",
+      "permission": "허락",
+      "protect": "보호하다",
+      "customer information": "고객 정보",
+      "naver": "네이버",
+      "limits": "제한하다",
+      "customer center": "고객센터",
+      "matter": "중요하다",
+      "expert": "전문가",
+      "controls": "통제하다, 쥐다",
+      "partly": "부분적으로",
+      "fault": "잘못, 탓",
+      "tell a real assistant from a stolen account": "진짜 비서와 도용된 계정을 구별하다",
+      "assistant": "비서, 도우미",
+      "stolen": "도난당한, 도용된",
+      "account": "계정",
+      "to sum up": "정리하면",
+      "growing fast": "빠르게 성장하는",
+      "pushing back": "반발하는"
+     },
+     "ph": [
+      "what if",
+      "fill out",
+      "hundreds of thousands",
+      "according to",
+      "korea herald",
+      "ai agent",
+      "chief executive",
+      "daily users",
+      "silicon valley",
+      "web browser",
+      "log into",
+      "blog posts",
+      "register businesses",
+      "online shopping",
+      "customer information",
+      "customer center",
+      "tell a real assistant from a stolen account",
+      "to sum up",
+      "growing fast",
+      "pushing back"
+     ],
+     "kw": [
+      [
+       "ai agent",
+       "AI 에이전트"
+      ],
+      [
+       "chief executive",
+       "최고경영자"
+      ],
+      [
+       "launch",
+       "출시하다"
+      ],
+      [
+       "startup",
+       "스타트업"
+      ],
+      [
+       "log into",
+       "~에 로그인하다"
+      ],
+      [
+       "permission",
+       "허락"
+      ],
+      [
+       "customer information",
+       "고객 정보"
+      ],
+      [
+       "push back",
+       "반발하다"
+      ]
+     ],
+     "audio": "audio/2026-12-05-k1-L3.mp3",
+     "duration": 115.4,
+     "speed": 0.9,
+     "voice": "af_heart",
+     "words": 290
+    },
+    "4": {
+     "headline": "Korea's AI Agent Boom Meets Platform Resistance",
+     "p": [
+      "Good morning, and welcome to your morning news in English.",
+      "An AI assistant built by a six-person startup has become one of the hottest apps in Korea, and some of the country's biggest platforms are starting to push back.",
+      "According to the Korea Herald, Pickle, an AI agent developed by a small Silicon Valley startup, has attracted about 700,000 users in Korea since its beta launch on October 14, its chief executive, Park Chae-geun, said. Data from Mobile Index showed daily active users rising nearly 39-fold between late October and late November, to about 221,000, and on Thursday the app topped Korea's free iPhone app chart.",
+      "Unlike a chatbot that simply answers questions, Pickle operates a browser on remote cloud servers to log into websites and navigate services on a user's behalf. It can also place phone calls using AI-generated speech, which always identifies itself as an assistant. Reviewers say they have used it to publish blog posts, register businesses and contact government agencies, though some also report glitches that still require human oversight.",
+      "The rapid growth has prompted pushback. From Friday, Coupang began barring unauthorized AI agents from its services, saying the policy clarifies existing rules to protect customer data. Naver restricts AI calls to its customer center, while mobile carriers SK Telecom and KT block agents from account-specific requests.",
+      "At the heart of the conflict, one economist told the paper, is the question of who controls the customer relationship as AI begins to handle product searches and repeat purchases. Park acknowledged that the blocks are partly the company's own fault, since retailers struggle to distinguish authorized assistants from hijacked accounts.",
+      "To sum up, Pickle's explosive growth is testing how far Korea's major platforms are willing to open their doors to AI agents, with Coupang and Naver among those drawing a line.",
+      "Thank you for listening."
+     ],
+     "tr": [
+      "좋은 아침입니다. 영어 아침 뉴스에 오신 것을 환영합니다.",
+      "직원 6명짜리 스타트업이 만든 AI 비서가 한국에서 가장 뜨거운 앱 중 하나가 되었고, 국내 최대 플랫폼 일부가 반발하기 시작했습니다.",
+      "코리아헤럴드에 따르면, 작은 실리콘밸리 스타트업이 개발한 AI 에이전트 '피클'은 10월 14일 베타 출시 이후 한국에서 약 70만 명의 사용자를 모았다고 박채근 대표가 밝혔습니다. 모바일인덱스 자료에 따르면 일간 활성 사용자는 10월 말부터 11월 말 사이 거의 39배 늘어 약 22만 1천 명이 되었고, 목요일에는 한국 아이폰 무료 앱 순위 1위에 올랐습니다.",
+      "질문에 답만 하는 챗봇과 달리, 피클은 원격 클라우드 서버에서 브라우저를 돌려 사용자 대신 웹사이트에 로그인하고 서비스를 이용합니다. AI가 만든 음성으로 전화도 걸 수 있는데, 이 음성은 항상 자신이 비서라고 밝힙니다. 리뷰를 남긴 이용자들은 블로그 글 게시, 사업자 등록, 정부 기관 문의에 썼다고 말하지만, 여전히 사람의 감독이 필요한 오류가 있다는 지적도 있습니다.",
+      "빠른 성장은 반발을 불렀습니다. 쿠팡은 금요일부터 승인받지 않은 AI 에이전트의 서비스 이용을 막기 시작했으며, 이 정책은 고객 정보를 보호하기 위해 기존 규정을 명확히 한 것이라고 밝혔습니다. 네이버는 고객센터로 오는 AI 전화를 제한하고, 이동통신사 SK텔레콤과 KT는 계정 관련 요청을 하는 에이전트를 막고 있습니다.",
+      "한 경제학자는 신문에 이 갈등의 핵심이 AI가 상품 검색과 재구매를 맡게 되면서 고객과의 관계를 누가 쥐느냐의 문제라고 말했습니다. 박 대표는 소매업체들이 승인된 비서와 탈취된 계정을 구별하기 어렵기 때문에, 이런 차단은 일부 회사 자신의 탓이라고 인정했습니다.",
+      "정리하면, 피클의 폭발적인 성장은 한국 주요 플랫폼들이 AI 에이전트에 얼마나 문을 열 것인지를 시험하고 있으며, 쿠팡과 네이버 등은 선을 긋고 있습니다.",
+      "들어 주셔서 감사합니다."
+     ],
+     "g": {
+      "assistant": "비서, 도우미",
+      "six-person": "6명으로 된",
+      "startup": "스타트업",
+      "hottest": "가장 인기 있는",
+      "platforms": "플랫폼(온라인 서비스 기업)",
+      "push back": "반발하다",
+      "according to": "~에 따르면",
+      "korea herald": "코리아헤럴드(영자 신문)",
+      "pickle": "피클(AI 앱 이름)",
+      "ai agent": "AI 에이전트",
+      "developed": "개발된",
+      "silicon valley": "실리콘밸리",
+      "attracted": "끌어모았다",
+      "beta launch": "베타(시험판) 출시",
+      "chief executive": "최고경영자, 대표",
+      "park chae-geun": "박채근(피클 대표)",
+      "mobile index": "모바일인덱스(앱 데이터 회사)",
+      "daily active users": "일간 활성 사용자",
+      "fold": "~배",
+      "topped": "1위에 올랐다",
+      "chart": "순위표",
+      "unlike": "~와 달리",
+      "chatbot": "챗봇",
+      "operates": "운영하다, 돌리다",
+      "remote": "원격의",
+      "cloud servers": "클라우드 서버",
+      "log into": "~에 로그인하다",
+      "navigate": "(사이트를) 이용하다, 탐색하다",
+      "on a user's behalf": "사용자를 대신하여",
+      "place phone calls": "전화를 걸다",
+      "ai-generated speech": "AI가 만든 음성",
+      "identifies itself as": "자신을 ~라고 밝히다",
+      "reviewers": "리뷰 작성자",
+      "register businesses": "사업자 등록을 하다",
+      "government agencies": "정부 기관",
+      "glitches": "오류, 결함",
+      "human oversight": "사람의 감독",
+      "rapid growth": "빠른 성장",
+      "prompted": "불러일으켰다",
+      "pushback": "반발",
+      "coupang": "쿠팡",
+      "barring": "막는",
+      "unauthorized": "승인받지 않은",
+      "clarifies": "명확히 하다",
+      "existing rules": "기존 규정",
+      "customer data": "고객 정보",
+      "naver": "네이버",
+      "restricts": "제한하다",
+      "mobile carriers": "이동통신사",
+      "account-specific requests": "계정 관련 요청",
+      "at the heart of": "~의 핵심에",
+      "economist": "경제학자",
+      "customer relationship": "고객 관계",
+      "repeat purchases": "재구매",
+      "acknowledged": "인정했다",
+      "retailers": "소매업체",
+      "distinguish": "구별하다",
+      "authorized": "승인된",
+      "hijacked": "탈취된",
+      "explosive growth": "폭발적 성장",
+      "willing to": "기꺼이 ~하려는",
+      "drawing a line": "선을 긋는",
+      "to sum up": "정리하면"
+     },
+     "ph": [
+      "push back",
+      "according to",
+      "korea herald",
+      "ai agent",
+      "silicon valley",
+      "beta launch",
+      "chief executive",
+      "park chae-geun",
+      "mobile index",
+      "daily active users",
+      "cloud servers",
+      "log into",
+      "on a user's behalf",
+      "place phone calls",
+      "ai-generated speech",
+      "identifies itself as",
+      "register businesses",
+      "government agencies",
+      "human oversight",
+      "rapid growth",
+      "existing rules",
+      "customer data",
+      "mobile carriers",
+      "account-specific requests",
+      "at the heart of",
+      "customer relationship",
+      "repeat purchases",
+      "explosive growth",
+      "willing to",
+      "drawing a line",
+      "to sum up"
+     ],
+     "kw": [
+      [
+       "on a user's behalf",
+       "사용자를 대신하여"
+      ],
+      [
+       "glitches",
+       "오류"
+      ],
+      [
+       "unauthorized",
+       "승인받지 않은"
+      ],
+      [
+       "pushback",
+       "반발"
+      ],
+      [
+       "distinguish",
+       "구별하다"
+      ],
+      [
+       "draw a line",
+       "선을 긋다"
+      ]
+     ],
+     "audio": "audio/2026-12-05-k1-L4.mp3",
+     "duration": 132.9,
+     "speed": 1.1,
+     "voice": "am_michael",
+     "words": 307
+    },
+    "5": {
+     "headline": "Pickle's Meteoric Rise Sparks Turf War With Korean Platforms",
+     "p": [
+      "Good morning, and welcome to your morning news in English.",
+      "It has no storefront and a staff of just six, and yet an AI assistant called Pickle has suddenly found itself at the centre of a turf war with some of Korea's most powerful tech companies.",
+      "According to the Korea Herald, Pickle, developed by a tiny Silicon Valley startup, has amassed roughly 700,000 users in Korea since its beta debut on October 14, chief executive Park Chae-geun said this week. Figures from the data firm Mobile Index show daily active users surging nearly 39-fold between late October and late November, to around 221,000, and on Thursday the app clinched the top spot on Korea's free iPhone app chart.",
+      "What sets Pickle apart from a conventional chatbot is that it acts rather than merely advises. Running a browser on remote cloud servers, it logs into websites and works its way through online services on the user's behalf, and it can even place phone calls in a synthetic voice that discloses it is an AI. Enthusiastic reviewers describe using it to churn out blog posts, register businesses and untangle problems with overseas hotels, although glitches and so-called hallucinations mean a human still has to keep an eye on its work.",
+      "Not everyone is rolling out the welcome mat. As of Friday, the e-commerce giant Coupang is barring unauthorized AI agents from its services, framing the move as a clarification of existing rules aimed at safeguarding customer data. Naver has curbed AI calls to its customer centre, and the mobile carriers SK Telecom and KT are turning away agents that make account-specific requests.",
+      "Beneath the security concerns lies a battle over who owns the customer relationship once algorithms take over browsing and repeat buying. Tellingly, Park conceded that the backlash is partly of his company's own making, since retailers cannot easily tell a legitimate assistant from a hijacked account.",
+      "To sum up, Pickle's meteoric rise has exposed a fault line in Korea's digital economy, as major platforms move to rein in AI agents that threaten to come between them and their shoppers.",
+      "Thank you for listening."
+     ],
+     "tr": [
+      "좋은 아침입니다. 영어 아침 뉴스에 오신 것을 환영합니다.",
+      "매장도 없고 직원은 고작 6명이지만, '피클'이라는 AI 비서가 갑자기 한국에서 가장 막강한 기술 기업들과의 영역 다툼 한가운데에 서게 되었습니다.",
+      "코리아헤럴드에 따르면, 아주 작은 실리콘밸리 스타트업이 개발한 피클은 10월 14일 베타 출시 이후 한국에서 약 70만 명의 사용자를 모았다고 박채근 대표가 이번 주 밝혔습니다. 데이터 업체 모바일인덱스의 수치를 보면 일간 활성 사용자는 10월 말부터 11월 말 사이 거의 39배 급증해 약 22만 1천 명에 이르렀고, 목요일에는 한국 아이폰 무료 앱 순위 정상을 차지했습니다.",
+      "피클이 기존 챗봇과 다른 점은 조언에 그치지 않고 직접 행동한다는 것입니다. 원격 클라우드 서버에서 브라우저를 돌려 사용자를 대신해 웹사이트에 로그인하고 온라인 서비스를 처리하며, AI라는 사실을 밝히는 합성 음성으로 전화까지 겁니다. 열성적인 리뷰어들은 블로그 글을 척척 써 내고, 사업자 등록을 하고, 해외 호텔 문제를 풀어내는 데 썼다고 말하지만, 오류와 이른바 환각 때문에 여전히 사람이 결과를 지켜봐야 합니다.",
+      "모두가 환영하는 것은 아닙니다. 전자상거래 대기업 쿠팡은 금요일부터 승인받지 않은 AI 에이전트의 서비스 이용을 막고 있으며, 이를 고객 정보 보호를 위한 기존 규정의 명확화라고 설명합니다. 네이버는 고객센터로 오는 AI 전화를 제한했고, 이동통신사 SK텔레콤과 KT는 계정 관련 요청을 하는 에이전트를 돌려보내고 있습니다.",
+      "보안 우려의 이면에는, 알고리즘이 상품 탐색과 재구매를 맡게 될 때 누가 고객 관계를 갖느냐를 둘러싼 싸움이 있습니다. 눈에 띄는 것은 박 대표가 소매업체들이 정당한 비서와 탈취된 계정을 쉽게 구별할 수 없기 때문에 이번 반발이 일부는 회사가 자초한 것이라고 인정했다는 점입니다.",
+      "정리하면, 피클의 급부상은 한국 디지털 경제의 균열을 드러냈습니다. 주요 플랫폼들은 자신과 쇼핑객 사이에 끼어들려는 AI 에이전트를 통제하려 나서고 있습니다.",
+      "들어 주셔서 감사합니다."
+     ],
+     "g": {
+      "storefront": "매장, 상점 정면",
+      "staff": "직원",
+      "and yet": "그런데도",
+      "assistant": "비서, 도우미",
+      "pickle": "피클(AI 앱 이름)",
+      "found itself": "(어느새) ~한 처지가 되었다",
+      "at the centre of": "~의 한가운데에",
+      "turf war": "영역 다툼",
+      "according to": "~에 따르면",
+      "korea herald": "코리아헤럴드(영자 신문)",
+      "tiny": "아주 작은",
+      "silicon valley": "실리콘밸리",
+      "startup": "스타트업",
+      "amassed": "모았다, 축적했다",
+      "beta debut": "베타 출시",
+      "chief executive": "최고경영자, 대표",
+      "park chae-geun": "박채근(피클 대표)",
+      "data firm": "데이터 업체",
+      "mobile index": "모바일인덱스(앱 데이터 회사)",
+      "daily active users": "일간 활성 사용자",
+      "surging": "급증하는",
+      "fold": "~배",
+      "clinched the top spot": "정상을 차지했다",
+      "sets pickle apart from": "피클을 ~와 구별 짓다",
+      "conventional": "기존의, 전통적인",
+      "chatbot": "챗봇",
+      "merely": "단지",
+      "remote": "원격의",
+      "cloud servers": "클라우드 서버",
+      "works its way through": "~을 차례로 처리하다",
+      "on the user's behalf": "사용자를 대신하여",
+      "place phone calls": "전화를 걸다",
+      "synthetic voice": "합성 음성",
+      "discloses": "밝히다, 공개하다",
+      "enthusiastic": "열성적인",
+      "churn out": "척척 만들어 내다",
+      "register businesses": "사업자 등록을 하다",
+      "untangle": "(문제를) 풀다",
+      "overseas": "해외의",
+      "glitches": "오류, 결함",
+      "so-called": "이른바",
+      "hallucinations": "(AI의) 환각, 거짓 답변",
+      "keep an eye on": "~을 지켜보다",
+      "rolling out the welcome mat": "환영하는",
+      "as of": "~부터",
+      "e-commerce giant": "전자상거래 대기업",
+      "coupang": "쿠팡",
+      "barring": "막는",
+      "unauthorized": "승인받지 않은",
+      "framing": "(~로) 규정하는",
+      "clarification": "명확화",
+      "existing rules": "기존 규정",
+      "aimed at": "~을 목표로 한",
+      "safeguarding": "보호하는",
+      "customer data": "고객 정보",
+      "naver": "네이버",
+      "curbed": "억제했다",
+      "customer centre": "고객센터(영국식 철자)",
+      "mobile carriers": "이동통신사",
+      "turning away": "돌려보내는",
+      "account-specific requests": "계정 관련 요청",
+      "beneath": "~의 아래에, 이면에",
+      "security concerns": "보안 우려",
+      "customer relationship": "고객 관계",
+      "algorithms": "알고리즘",
+      "take over": "맡다, 장악하다",
+      "tellingly": "의미심장하게도",
+      "conceded": "인정했다",
+      "backlash": "반발",
+      "of his company's own making": "회사가 자초한",
+      "retailers": "소매업체",
+      "legitimate": "정당한",
+      "hijacked": "탈취된",
+      "to sum up": "정리하면",
+      "meteoric rise": "급부상",
+      "fault line": "균열, 단층선",
+      "digital economy": "디지털 경제",
+      "rein in": "억제하다, 통제하다",
+      "come between": "~ 사이에 끼어들다",
+      "shoppers": "쇼핑객"
+     },
+     "ph": [
+      "and yet",
+      "found itself",
+      "at the centre of",
+      "turf war",
+      "according to",
+      "korea herald",
+      "silicon valley",
+      "beta debut",
+      "chief executive",
+      "park chae-geun",
+      "data firm",
+      "mobile index",
+      "daily active users",
+      "clinched the top spot",
+      "sets pickle apart from",
+      "cloud servers",
+      "works its way through",
+      "on the user's behalf",
+      "place phone calls",
+      "synthetic voice",
+      "churn out",
+      "register businesses",
+      "keep an eye on",
+      "rolling out the welcome mat",
+      "as of",
+      "e-commerce giant",
+      "existing rules",
+      "aimed at",
+      "customer data",
+      "customer centre",
+      "mobile carriers",
+      "turning away",
+      "account-specific requests",
+      "security concerns",
+      "customer relationship",
+      "take over",
+      "of his company's own making",
+      "meteoric rise",
+      "fault line",
+      "digital economy",
+      "rein in",
+      "come between",
+      "to sum up"
+     ],
+     "kw": [
+      [
+       "turf war",
+       "영역 다툼"
+      ],
+      [
+       "amass",
+       "모으다, 축적하다"
+      ],
+      [
+       "roll out the welcome mat",
+       "환영하다"
+      ],
+      [
+       "backlash",
+       "반발"
+      ],
+      [
+       "meteoric rise",
+       "급부상"
+      ],
+      [
+       "rein in",
+       "억제하다"
+      ]
+     ],
+     "audio": "audio/2026-12-05-k1-L5.mp3",
+     "duration": 129.0,
+     "speed": 1.05,
+     "voice": "bf_emma",
+     "words": 353
+    }
+   },
+   "icon": "robot",
+   "ko": "AI 비서 '피클' 열풍, 쿠팡 등 차단",
+   "url": "https://www.koreaherald.com/article/10958329",
+   "source": "Korea Herald"
+  }
+ ],
+ "video": {
+  "id": "XM6bYSDBOJY",
+  "title": "Pirates are Here!",
+  "url": "https://www.youtube.com/watch?v=XM6bYSDBOJY",
+  "channel": "Pororo the Little Penguin",
+  "series": "Season 8 · #3",
+  "length": "12:41"
+ }
+}
