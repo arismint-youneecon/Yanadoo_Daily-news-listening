@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-04T21:12:05Z",
+ "updated": "2026-12-05T21:23:45Z",
  "days": [
+  {
+   "date": "2026-12-06",
+   "items": [
+    {
+     "id": "2026-12-06-g1",
+     "section": "g",
+     "icon": "ballot",
+     "tag": "주요",
+     "ko": "세르비아 前집권당, 대선 보이콧",
+     "h": {
+      "1": "Big Party Will Not Join Serbia's Election",
+      "2": "Former Leader's Party Skips Serbia's Presidential Vote",
+      "3": "Serbia's Former Ruling Party Boycotts Presidential Election",
+      "4": "Vucic's Party to Boycott Serbia's Presidential Vote",
+      "5": "Vucic's Party Sits Out Serbian Presidential Race, Clearing Field for Student List"
+     }
+    },
+    {
+     "id": "2026-12-06-g2",
+     "section": "g",
+     "icon": "swimming",
+     "tag": "화제",
+     "ko": "쇼트코스 수영, 5일간 세계신 27개",
+     "h": {
+      "1": "Swimmers Break 27 World Records",
+      "2": "Swimmer Breaks the Same World Record Twice in One Day",
+      "3": "27 World Records in Five Days at Swimming Worlds",
+      "4": "Records Tumble as Swimming Worlds Reach 27 World Marks",
+      "5": "Record Rush in Beijing: Douglass and Marchand Headline a 27-Record Week"
+     }
+    },
+    {
+     "id": "2026-12-06-k1",
+     "section": "k",
+     "icon": "movie",
+     "tag": null,
+     "ko": "드라마 '백일의 거짓말' 속 실제 역사",
+     "h": {
+      "1": "A Real House From a K-Drama",
+      "2": "Fans Look for the Real History Behind a Hit K-Drama",
+      "3": "The Real History Behind '100 Days of Deception'",
+      "4": "Hit Drama '100 Days of Deception' Sparks Interest in Colonial-Era History",
+      "5": "'100 Days of Deception' Sends Viewers Searching for the Real 1930s Seoul"
+     }
+    }
+   ],
+   "video": {
+    "id": "TowueYvlBs8",
+    "title": "Crong and Doll Kpo"
+   }
+  },
   {
    "date": "2026-12-05",
    "items": [

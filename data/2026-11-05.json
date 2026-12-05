@@ -100,7 +100,7 @@
        "논쟁하다"
       ]
      ],
-     "audio": "audio/2026-11-05-g1-L1.mp3",
+     "audio": null,
      "duration": 62.9,
      "speed": 0.75,
      "voice": "af_heart",
@@ -211,7 +211,7 @@
        "계속되다"
       ]
      ],
-     "audio": "audio/2026-11-05-g1-L2.mp3",
+     "audio": null,
      "duration": 85.0,
      "speed": 0.8,
      "voice": "af_heart",
@@ -343,7 +343,7 @@
        "대응하다"
       ]
      ],
-     "audio": "audio/2026-11-05-g1-L3.mp3",
+     "audio": null,
      "duration": 110.7,
      "speed": 0.9,
      "voice": "af_heart",
@@ -483,7 +483,7 @@
        "예산"
       ]
      ],
-     "audio": "audio/2026-11-05-g1-L4.mp3",
+     "audio": null,
      "duration": 123.4,
      "speed": 1.1,
      "voice": "am_michael",
@@ -638,7 +638,7 @@
        "비용을 부담하다"
       ]
      ],
-     "audio": "audio/2026-11-05-g1-L5.mp3",
+     "audio": null,
      "duration": 125.5,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -743,7 +743,7 @@
        "군사 기지"
       ]
      ],
-     "audio": "audio/2026-11-05-g2-L1.mp3",
+     "audio": null,
      "duration": 66.3,
      "speed": 0.75,
      "voice": "af_heart",
@@ -855,7 +855,7 @@
        "승인하다"
       ]
      ],
-     "audio": "audio/2026-11-05-g2-L2.mp3",
+     "audio": null,
      "duration": 89.8,
      "speed": 0.8,
      "voice": "af_heart",
@@ -993,7 +993,7 @@
        "긴장"
       ]
      ],
-     "audio": "audio/2026-11-05-g2-L3.mp3",
+     "audio": null,
      "duration": 107.2,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1135,7 +1135,7 @@
        "주권"
       ]
      ],
-     "audio": "audio/2026-11-05-g2-L4.mp3",
+     "audio": null,
      "duration": 128.3,
      "speed": 1.1,
      "voice": "am_michael",
@@ -1288,7 +1288,7 @@
        "발효되다"
       ]
      ],
-     "audio": "audio/2026-11-05-g2-L5.mp3",
+     "audio": null,
      "duration": 132.1,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -1397,7 +1397,7 @@
        "더 적은"
       ]
      ],
-     "audio": "audio/2026-11-05-k1-L1.mp3",
+     "audio": null,
      "duration": 61.2,
      "speed": 0.75,
      "voice": "af_heart",
@@ -1514,7 +1514,7 @@
        "연구자"
       ]
      ],
-     "audio": "audio/2026-11-05-k1-L2.mp3",
+     "audio": null,
      "duration": 91.8,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1652,7 +1652,7 @@
        "해외에서 온"
       ]
      ],
-     "audio": "audio/2026-11-05-k1-L3.mp3",
+     "audio": null,
      "duration": 108.5,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1807,7 +1807,7 @@
        "~와 씨름하다"
       ]
      ],
-     "audio": "audio/2026-11-05-k1-L4.mp3",
+     "audio": null,
      "duration": 130.9,
      "speed": 1.1,
      "voice": "am_michael",
@@ -1979,7 +1979,7 @@
        "~을 배경으로"
       ]
      ],
-     "audio": "audio/2026-11-05-k1-L5.mp3",
+     "audio": null,
      "duration": 137.4,
      "speed": 1.05,
      "voice": "bf_emma",
