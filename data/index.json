@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-05T21:23:45Z",
+ "updated": "2026-12-06T21:24:51Z",
  "days": [
+  {
+   "date": "2026-12-07",
+   "items": [
+    {
+     "id": "2026-12-07-g1",
+     "section": "g",
+     "icon": "ballot",
+     "tag": "주요",
+     "ko": "감비아 대통령 3선 성공",
+     "h": {
+      "1": "Gambia's President Wins Again",
+      "2": "Gambia's President Wins a Third Term",
+      "3": "Gambia's President Barrow Wins a Third Term",
+      "4": "Gambia's Barrow Secures Third Term in Peaceful Vote",
+      "5": "Gambia's Barrow Clinches Third Term Amid Term-Limit Controversy"
+     }
+    },
+    {
+     "id": "2026-12-07-g2",
+     "section": "g",
+     "icon": "lock-open",
+     "tag": "화제",
+     "ko": "400년 된 난파선 자물쇠 암호 풀려",
+     "h": {
+      "1": "The Secret Code of an Old Lock",
+      "2": "Scientists Open a 400-Year-Old Lock",
+      "3": "Scientists Crack the Code of a 400-Year-Old Shipwreck Lock",
+      "4": "High-Tech Scan Cracks 400-Year-Old Shipwreck Lock",
+      "5": "Cutting-Edge Imaging Unlocks a 400-Year-Old Shipwreck Padlock"
+     }
+    },
+    {
+     "id": "2026-12-07-k1",
+     "section": "k",
+     "icon": "shield-lock",
+     "tag": null,
+     "ko": "LG엔솔, 사이버공격에 전산 차단",
+     "h": {
+      "1": "Hackers Attack a Big Korean Company",
+      "2": "Cyberattack Makes LG Energy Solution Shut Down Its Computers",
+      "3": "LG Energy Solution Shuts Down IT Systems After Cyberattack",
+      "4": "LG Energy Solution Halts Global IT Systems After Suspected Ransomware Attack",
+      "5": "LG Energy Solution Takes Global Network Offline Amid Suspected Ransomware Attack"
+     }
+    }
+   ],
+   "video": {
+    "id": "EwqbAEu_weM",
+    "title": "Pororo and Friends' Fun Day"
+   }
+  },
   {
    "date": "2026-12-06",
    "items": [
