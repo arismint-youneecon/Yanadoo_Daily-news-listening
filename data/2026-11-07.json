@@ -96,7 +96,7 @@
        "비어 있는"
       ]
      ],
-     "audio": "audio/2026-11-07-g1-L1.mp3",
+     "audio": null,
      "duration": 56.5,
      "speed": 0.75,
      "voice": "af_heart",
@@ -209,7 +209,7 @@
        "창고"
       ]
      ],
-     "audio": "audio/2026-11-07-g1-L2.mp3",
+     "audio": null,
      "duration": 86.6,
      "speed": 0.8,
      "voice": "af_heart",
@@ -353,7 +353,7 @@
        "기부자, 후원국"
       ]
      ],
-     "audio": "audio/2026-11-07-g1-L3.mp3",
+     "audio": null,
      "duration": 126.1,
      "speed": 0.9,
      "voice": "af_heart",
@@ -492,7 +492,7 @@
        "구호품"
       ]
      ],
-     "audio": "audio/2026-11-07-g1-L4.mp3",
+     "audio": null,
      "duration": 134.9,
      "speed": 1.1,
      "voice": "am_michael",
@@ -652,7 +652,7 @@
        "다시 채우다"
       ]
      ],
-     "audio": "audio/2026-11-07-g1-L5.mp3",
+     "audio": null,
      "duration": 134.4,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -765,7 +765,7 @@
        "공항"
       ]
      ],
-     "audio": "audio/2026-11-07-g2-L1.mp3",
+     "audio": null,
      "duration": 66.3,
      "speed": 0.75,
      "voice": "af_heart",
@@ -884,7 +884,7 @@
        "여행객"
       ]
      ],
-     "audio": "audio/2026-11-07-g2-L2.mp3",
+     "audio": null,
      "duration": 85.4,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1032,7 +1032,7 @@
        "겨냥하다"
       ]
      ],
-     "audio": "audio/2026-11-07-g2-L3.mp3",
+     "audio": null,
      "duration": 108.9,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1173,7 +1173,7 @@
        "진짜의"
       ]
      ],
-     "audio": "audio/2026-11-07-g2-L4.mp3",
+     "audio": null,
      "duration": 120.9,
      "speed": 1.1,
      "voice": "am_michael",
@@ -1337,7 +1337,7 @@
        "연쇄적인"
       ]
      ],
-     "audio": "audio/2026-11-07-g2-L5.mp3",
+     "audio": null,
      "duration": 122.3,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -1451,7 +1451,7 @@
        "규칙"
       ]
      ],
-     "audio": "audio/2026-11-07-k1-L1.mp3",
+     "audio": null,
      "duration": 67.2,
      "speed": 0.75,
      "voice": "af_heart",
@@ -1568,7 +1568,7 @@
        "전문가"
       ]
      ],
-     "audio": "audio/2026-11-07-k1-L2.mp3",
+     "audio": null,
      "duration": 84.9,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1714,7 +1714,7 @@
        "분석가"
       ]
      ],
-     "audio": "audio/2026-11-07-k1-L3.mp3",
+     "audio": null,
      "duration": 118.8,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1871,7 +1871,7 @@
        "과장된"
       ]
      ],
-     "audio": "audio/2026-11-07-k1-L4.mp3",
+     "audio": null,
      "duration": 138.6,
      "speed": 1.1,
      "voice": "am_michael",
@@ -2024,7 +2024,7 @@
        "과잉 반응하다"
       ]
      ],
-     "audio": "audio/2026-11-07-k1-L5.mp3",
+     "audio": null,
      "duration": 144.0,
      "speed": 1.05,
      "voice": "bf_emma",

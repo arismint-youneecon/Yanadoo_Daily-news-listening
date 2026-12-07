@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-06T21:24:51Z",
+ "updated": "2026-12-07T21:16:06Z",
  "days": [
+  {
+   "date": "2026-12-08",
+   "items": [
+    {
+     "id": "2026-12-08-g1",
+     "section": "g",
+     "icon": "plane",
+     "tag": "주요",
+     "ko": "하바나 상공에 자유선거 전단",
+     "h": {
+      "1": "Papers Fall From the Sky in Cuba",
+      "2": "Plane Drops Papers Calling for Free Elections in Cuba",
+      "3": "Leaflets Calling for Free Elections Fall Over Havana",
+      "4": "Leaflets Demanding Free Elections Dropped Over Havana",
+      "5": "Havana Leaflet Drop Demanding Free Elections Draws Cuban Fury"
+     }
+    },
+    {
+     "id": "2026-12-08-g2",
+     "section": "g",
+     "icon": "planet",
+     "tag": "화제",
+     "ko": "천왕성·해왕성은 쌍둥이 아니다?",
+     "h": {
+      "1": "Two Blue Planets Are Not Twins",
+      "2": "Uranus and Neptune May Not Be Twins After All",
+      "3": "Uranus and Neptune: Look-Alikes With Different Pasts",
+      "4": "Study Suggests Uranus and Neptune Formed in Different Places",
+      "5": "Uranus and Neptune: Cosmic Look-Alikes, Not Twins"
+     }
+    },
+    {
+     "id": "2026-12-08-k1",
+     "section": "k",
+     "icon": "building-castle",
+     "tag": null,
+     "ko": "이 대통령, 청와대 관저 입주",
+     "h": {
+      "1": "The President Moves Back Into the Blue House",
+      "2": "President Lee Moves Into the Blue House",
+      "3": "President Lee Moves Into the Blue House Residence",
+      "4": "President Lee Moves Into Cheong Wa Dae Residence, Completing Return",
+      "5": "Lee Takes Up Residence at Cheong Wa Dae, Closing the Yongsan Chapter"
+     }
+    }
+   ],
+   "video": {
+    "id": "VJUugJv3lCE",
+    "title": "Music Box Chaos"
+   }
+  },
   {
    "date": "2026-12-07",
    "items": [
