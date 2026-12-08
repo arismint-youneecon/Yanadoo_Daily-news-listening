@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-07T21:16:06Z",
+ "updated": "2026-12-08T21:18:29Z",
  "days": [
+  {
+   "date": "2026-12-09",
+   "items": [
+    {
+     "id": "2026-12-09-g1",
+     "section": "g",
+     "icon": "device-mobile-off",
+     "tag": "주요",
+     "ko": "영국, 16세 미만 SNS 금지 추진",
+     "h": {
+      "1": "Britain Plans to Stop Kids Under 16 from Using Social Media",
+      "2": "Britain to Ban Social Media for Children Under 16",
+      "3": "Britain Plans Social Media Ban for Under-16s Starting in May",
+      "4": "UK to Bar Under-16s from Social Media Accounts from May",
+      "5": "Britain Moves to Bar Under-16s from Social Media, Raising Enforcement Doubts"
+     }
+    },
+    {
+     "id": "2026-12-09-g2",
+     "section": "g",
+     "icon": "vinyl",
+     "tag": "화제",
+     "ko": "'다크 사이드 오브 더 문' 차트 1,000주",
+     "h": {
+      "1": "A 1973 Album Is on the Chart for 1,000 Weeks",
+      "2": "Pink Floyd Album Reaches 1,000 Weeks on the Chart",
+      "3": "The Dark Side of the Moon Becomes First Album to Reach 1,000 Weeks on Billboard 200",
+      "4": "Pink Floyd's Dark Side of the Moon Logs 1,000 Weeks on Billboard 200",
+      "5": "Dark Side of the Moon Becomes First Album to Notch 1,000 Weeks on Billboard 200"
+     }
+    },
+    {
+     "id": "2026-12-09-k1",
+     "section": "k",
+     "icon": "microphone-2",
+     "tag": null,
+     "ko": "BTS, 방콕서 동남아 투어 시작",
+     "h": {
+      "1": "BTS Sings in Bangkok, and Lisa Comes to Watch",
+      "2": "BTS Starts Southeast Asian Tour in Bangkok",
+      "3": "BTS Opens Southeast Asian Tour with Three Sold-Out Shows in Bangkok",
+      "4": "BTS Kicks Off Southeast Asian Tour in Bangkok as Blackpink's Lisa Cheers",
+      "5": "BTS Opens Southeast Asian Leg in Bangkok, with a Cameo from Blackpink's Lisa"
+     }
+    }
+   ],
+   "video": {
+    "id": "4iGWHnQv5K8",
+    "title": "The Shark and the Smartphone"
+   }
+  },
   {
    "date": "2026-12-08",
    "items": [

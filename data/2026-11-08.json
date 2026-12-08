@@ -102,7 +102,7 @@
        "싸움, 전투"
       ]
      ],
-     "audio": "audio/2026-11-08-g1-L1.mp3",
+     "audio": null,
      "duration": 64.1,
      "speed": 0.75,
      "voice": "af_heart",
@@ -222,7 +222,7 @@
        "고통받다"
       ]
      ],
-     "audio": "audio/2026-11-08-g1-L2.mp3",
+     "audio": null,
      "duration": 96.5,
      "speed": 0.8,
      "voice": "af_heart",
@@ -359,7 +359,7 @@
        "무너지다"
       ]
      ],
-     "audio": "audio/2026-11-08-g1-L3.mp3",
+     "audio": null,
      "duration": 117.0,
      "speed": 0.9,
      "voice": "af_heart",
@@ -503,7 +503,7 @@
        "붕괴"
       ]
      ],
-     "audio": "audio/2026-11-08-g1-L4.mp3",
+     "audio": null,
      "duration": 126.0,
      "speed": 1.1,
      "voice": "am_michael",
@@ -675,7 +675,7 @@
        "분명히 보여 주다"
       ]
      ],
-     "audio": "audio/2026-11-08-g1-L5.mp3",
+     "audio": null,
      "duration": 129.6,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -789,7 +789,7 @@
        "선수 생활, 경력"
       ]
      ],
-     "audio": "audio/2026-11-08-g2-L1.mp3",
+     "audio": null,
      "duration": 63.0,
      "speed": 0.75,
      "voice": "af_heart",
@@ -909,7 +909,7 @@
        "역대, 지금까지 중"
       ]
      ],
-     "audio": "audio/2026-11-08-g2-L2.mp3",
+     "audio": null,
      "duration": 95.8,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1057,7 +1057,7 @@
        "한 시대의 끝"
       ]
      ],
-     "audio": "audio/2026-11-08-g2-L3.mp3",
+     "audio": null,
      "duration": 117.1,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1203,7 +1203,7 @@
        "이정표"
       ]
      ],
-     "audio": "audio/2026-11-08-g2-L4.mp3",
+     "audio": null,
      "duration": 127.5,
      "speed": 1.1,
      "voice": "am_michael",
@@ -1378,7 +1378,7 @@
        "~을 맹렬히 좇는"
       ]
      ],
-     "audio": "audio/2026-11-08-g2-L5.mp3",
+     "audio": null,
      "duration": 129.7,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -1491,7 +1491,7 @@
        "경찰"
       ]
      ],
-     "audio": "audio/2026-11-08-k1-L1.mp3",
+     "audio": null,
      "duration": 57.6,
      "speed": 0.75,
      "voice": "af_heart",
@@ -1613,7 +1613,7 @@
        "무사히"
       ]
      ],
-     "audio": "audio/2026-11-08-k1-L2.mp3",
+     "audio": null,
      "duration": 90.1,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1768,7 +1768,7 @@
        "응원, 지지"
       ]
      ],
-     "audio": "audio/2026-11-08-k1-L3.mp3",
+     "audio": null,
      "duration": 116.5,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1922,7 +1922,7 @@
        "해발"
       ]
      ],
-     "audio": "audio/2026-11-08-k1-L4.mp3",
+     "audio": null,
      "duration": 129.9,
      "speed": 1.1,
      "voice": "am_michael",
@@ -2098,7 +2098,7 @@
        "높은 곳에 자리한"
       ]
      ],
-     "audio": "audio/2026-11-08-k1-L5.mp3",
+     "audio": null,
      "duration": 126.9,
      "speed": 1.05,
      "voice": "bf_emma",
