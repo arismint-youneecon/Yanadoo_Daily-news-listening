@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-08T21:18:29Z",
+ "updated": "2026-12-09T21:16:57Z",
  "days": [
+  {
+   "date": "2026-12-10",
+   "items": [
+    {
+     "id": "2026-12-10-g1",
+     "section": "g",
+     "icon": "flag",
+     "tag": "주요",
+     "ko": "시리아, 아사드 몰락 2주년",
+     "h": {
+      "1": "Syria Remembers a Big Change",
+      "2": "Syrians Celebrate Two Years After Assad",
+      "3": "Syria Marks Two Years Since Assad's Fall",
+      "4": "Syrians Mark Second Anniversary of Assad's Ouster",
+      "5": "Two Years On, Syria Celebrates Assad's Fall Amid Economic Gloom"
+     }
+    },
+    {
+     "id": "2026-12-10-g2",
+     "section": "g",
+     "icon": "heart",
+     "tag": "화제",
+     "ko": "스톤헨지, 내년부터 결혼식장으로",
+     "h": {
+      "1": "You Can Get Married at Stonehenge",
+      "2": "Stonehenge Will Host Weddings in 2027",
+      "3": "Couples Can Marry at Stonehenge Starting in 2027",
+      "4": "Stonehenge to Open for Weddings in 2027",
+      "5": "Stonehenge Opens Its Ancient Stones to Weddings"
+     }
+    },
+    {
+     "id": "2026-12-10-k1",
+     "section": "k",
+     "icon": "gavel",
+     "tag": null,
+     "ko": "형사처벌 연령 14세→13세 추진",
+     "h": {
+      "1": "Korea Wants to Change an Age Rule",
+      "2": "Korea Plans to Lower the Age for Crimes to 13",
+      "3": "Korea Moves to Lower Criminal Age From 14 to 13",
+      "4": "Government Seeks to Lower Age of Criminal Responsibility to 13",
+      "5": "Seoul Moves to Lower Age of Criminal Responsibility for First Time Since 1953"
+     }
+    }
+   ],
+   "video": {
+    "id": "5pVYekvbRDs",
+    "title": "Dance Kingdom Adventure"
+   }
+  },
   {
    "date": "2026-12-09",
    "items": [

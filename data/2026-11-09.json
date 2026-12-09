@@ -91,7 +91,7 @@
        "극단적인"
       ]
      ],
-     "audio": "audio/2026-11-09-g1-L1.mp3",
+     "audio": null,
      "duration": 67.8,
      "speed": 0.75,
      "voice": "af_heart",
@@ -198,7 +198,7 @@
        "드문"
       ]
      ],
-     "audio": "audio/2026-11-09-g1-L2.mp3",
+     "audio": null,
      "duration": 90.4,
      "speed": 0.8,
      "voice": "af_heart",
@@ -329,7 +329,7 @@
        "수사"
       ]
      ],
-     "audio": "audio/2026-11-09-g1-L3.mp3",
+     "audio": null,
      "duration": 116.3,
      "speed": 0.9,
      "voice": "af_heart",
@@ -468,7 +468,7 @@
        "동기"
       ]
      ],
-     "audio": "audio/2026-11-09-g1-L4.mp3",
+     "audio": null,
      "duration": 127.4,
      "speed": 1.1,
      "voice": "am_michael",
@@ -610,7 +610,7 @@
        "(사실을) 맞춰 보다"
       ]
      ],
-     "audio": "audio/2026-11-09-g1-L5.mp3",
+     "audio": null,
      "duration": 126.1,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -714,7 +714,7 @@
        "금이 가다"
       ]
      ],
-     "audio": "audio/2026-11-09-g2-L1.mp3",
+     "audio": null,
      "duration": 63.3,
      "speed": 0.75,
      "voice": "af_heart",
@@ -820,7 +820,7 @@
        "대신에"
       ]
      ],
-     "audio": "audio/2026-11-09-g2-L2.mp3",
+     "audio": null,
      "duration": 95.5,
      "speed": 0.8,
      "voice": "af_heart",
@@ -946,7 +946,7 @@
        "~에 걸다"
       ]
      ],
-     "audio": "audio/2026-11-09-g2-L3.mp3",
+     "audio": null,
      "duration": 106.8,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1088,7 +1088,7 @@
        "단계적으로 없애다"
       ]
      ],
-     "audio": "audio/2026-11-09-g2-L4.mp3",
+     "audio": null,
      "duration": 134.5,
      "speed": 1.1,
      "voice": "am_michael",
@@ -1253,7 +1253,7 @@
        "위험 부담이 큰"
       ]
      ],
-     "audio": "audio/2026-11-09-g2-L5.mp3",
+     "audio": null,
      "duration": 139.9,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -1356,7 +1356,7 @@
        "조심하다"
       ]
      ],
-     "audio": "audio/2026-11-09-k1-L1.mp3",
+     "audio": null,
      "duration": 58.1,
      "speed": 0.75,
      "voice": "af_heart",
@@ -1464,7 +1464,7 @@
        "~의 나머지"
       ]
      ],
-     "audio": "audio/2026-11-09-k1-L2.mp3",
+     "audio": null,
      "duration": 84.8,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1588,7 +1588,7 @@
        "엘니뇨"
       ]
      ],
-     "audio": "audio/2026-11-09-k1-L3.mp3",
+     "audio": null,
      "duration": 95.4,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1728,7 +1728,7 @@
        "~ 안팎을 맴돌다"
       ]
      ],
-     "audio": "audio/2026-11-09-k1-L4.mp3",
+     "audio": null,
      "duration": 121.2,
      "speed": 1.1,
      "voice": "am_michael",
@@ -1886,7 +1886,7 @@
        "조심해서 다니다"
       ]
      ],
-     "audio": "audio/2026-11-09-k1-L5.mp3",
+     "audio": null,
      "duration": 127.6,
      "speed": 1.05,
      "voice": "bf_emma",
