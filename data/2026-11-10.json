@@ -92,7 +92,7 @@
        "유권자"
       ]
      ],
-     "audio": "audio/2026-11-10-g1-L1.mp3",
+     "audio": null,
      "duration": 69.0,
      "speed": 0.75,
      "voice": "af_heart",
@@ -206,7 +206,7 @@
        "영향력"
       ]
      ],
-     "audio": "audio/2026-11-10-g1-L2.mp3",
+     "audio": null,
      "duration": 90.6,
      "speed": 0.8,
      "voice": "af_heart",
@@ -344,7 +344,7 @@
        "여당"
       ]
      ],
-     "audio": "audio/2026-11-10-g1-L3.mp3",
+     "audio": null,
      "duration": 108.4,
      "speed": 0.9,
      "voice": "af_heart",
@@ -490,7 +490,7 @@
        "간섭"
       ]
      ],
-     "audio": "audio/2026-11-10-g1-L4.mp3",
+     "audio": null,
      "duration": 131.1,
      "speed": 1.1,
      "voice": "am_michael",
@@ -656,7 +656,7 @@
        "선행 지표"
       ]
      ],
-     "audio": "audio/2026-11-10-g1-L5.mp3",
+     "audio": null,
      "duration": 131.9,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -771,7 +771,7 @@
        "분화하다"
       ]
      ],
-     "audio": "audio/2026-11-10-g2-L1.mp3",
+     "audio": null,
      "duration": 69.0,
      "speed": 0.75,
      "voice": "af_heart",
@@ -888,7 +888,7 @@
        "증거"
       ]
      ],
-     "audio": "audio/2026-11-10-g2-L2.mp3",
+     "audio": null,
      "duration": 86.9,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1025,7 +1025,7 @@
        "학술지"
       ]
      ],
-     "audio": "audio/2026-11-10-g2-L3.mp3",
+     "audio": null,
      "duration": 105.9,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1176,7 +1176,7 @@
        "화산 활동이 있는"
       ]
      ],
-     "audio": "audio/2026-11-10-g2-L4.mp3",
+     "audio": null,
      "duration": 123.9,
      "speed": 1.1,
      "voice": "am_michael",
@@ -1346,7 +1346,7 @@
        "최고의 업적"
       ]
      ],
-     "audio": "audio/2026-11-10-g2-L5.mp3",
+     "audio": null,
      "duration": 126.9,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -1448,7 +1448,7 @@
        "전문가"
       ]
      ],
-     "audio": "audio/2026-11-10-k1-L1.mp3",
+     "audio": null,
      "duration": 65.6,
      "speed": 0.75,
      "voice": "af_heart",
@@ -1572,7 +1572,7 @@
        "~에 달려 있다"
       ]
      ],
-     "audio": "audio/2026-11-10-k1-L2.mp3",
+     "audio": null,
      "duration": 96.0,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1727,7 +1727,7 @@
        "외교"
       ]
      ],
-     "audio": "audio/2026-11-10-k1-L3.mp3",
+     "audio": null,
      "duration": 112.4,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1888,7 +1888,7 @@
        "전시작전통제권"
       ]
      ],
-     "audio": "audio/2026-11-10-k1-L4.mp3",
+     "audio": null,
      "duration": 127.5,
      "speed": 1.1,
      "voice": "am_michael",
@@ -2064,7 +2064,7 @@
        "불확실한 상태로"
       ]
      ],
-     "audio": "audio/2026-11-10-k1-L5.mp3",
+     "audio": null,
      "duration": 143.9,
      "speed": 1.05,
      "voice": "bf_emma",

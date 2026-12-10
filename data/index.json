@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-09T21:16:57Z",
+ "updated": "2026-12-10T21:16:31Z",
  "days": [
+  {
+   "date": "2026-12-11",
+   "items": [
+    {
+     "id": "2026-12-11-g1",
+     "section": "g",
+     "icon": "rocket",
+     "tag": "주요",
+     "ko": "테슬라·스페이스X 합병 무산",
+     "h": {
+      "1": "Tesla and SpaceX Will Not Join Together",
+      "2": "Tesla Stops Its Plan to Join With SpaceX",
+      "3": "Tesla and SpaceX Call Off Their Merger",
+      "4": "Tesla Abandons Planned Merger With SpaceX",
+      "5": "Musk's Tesla-SpaceX Megamerger Collapses Over Valuation"
+     }
+    },
+    {
+     "id": "2026-12-11-g2",
+     "section": "g",
+     "icon": "bone",
+     "tag": "화제",
+     "ko": "260만 년 전 코끼리 해체 흔적",
+     "h": {
+      "1": "Early Humans Cut Meat From a Giant Elephant",
+      "2": "Oldest Sign of People Cutting Up an Elephant Found",
+      "3": "Scientists Find the Oldest Known Elephant Butchery Site",
+      "4": "Ethiopian Site Reveals Oldest Known Elephant Butchery",
+      "5": "Ancient Hominins Carved Up a Colossal Elephant 2.6 Million Years Ago"
+     }
+    },
+    {
+     "id": "2026-12-11-k1",
+     "section": "k",
+     "icon": "gavel",
+     "tag": null,
+     "ko": "대법원장 첫 탄핵소추 가결",
+     "h": {
+      "1": "Lawmakers Vote to Impeach the Top Judge",
+      "2": "Korea's Top Judge Impeached for the First Time",
+      "3": "National Assembly Impeaches Chief Justice for the First Time",
+      "4": "Assembly Votes to Impeach Chief Justice Jo Hee-de",
+      "5": "Chief Justice Jo Becomes First Head of Korea's Judiciary to Be Impeached"
+     }
+    }
+   ],
+   "video": {
+    "id": "4FKtwQJH3r0",
+    "title": "Crong the Kind Kid"
+   }
+  },
   {
    "date": "2026-12-10",
    "items": [
