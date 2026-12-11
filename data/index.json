@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-10T21:16:31Z",
+ "updated": "2026-12-11T21:16:11Z",
  "days": [
+  {
+   "date": "2026-12-12",
+   "items": [
+    {
+     "id": "2026-12-12-g1",
+     "section": "g",
+     "icon": "building-community",
+     "tag": "주요",
+     "ko": "이스라엘 새 총리 아이젠코트 취임",
+     "h": {
+      "1": "Israel Has a New Leader",
+      "2": "Israel Chooses a New Prime Minister",
+      "3": "Gadi Eisenkot Becomes Israel's New Prime Minister",
+      "4": "Eisenkot Sworn In as Israeli Prime Minister, Ending the Netanyahu Era",
+      "5": "Eisenkot Takes Power in Israel as Netanyahu's Long Tenure Ends"
+     }
+    },
+    {
+     "id": "2026-12-12-g2",
+     "section": "g",
+     "icon": "planet",
+     "tag": "화제",
+     "ko": "사라진 행성의 비밀",
+     "h": {
+      "1": "A Planet Seems to Disappear",
+      "2": "Scientists Watch a Giant Planet Vanish From View",
+      "3": "Astronomers Solve the Mystery of a Disappearing Planet",
+      "4": "Giant Exoplanet's Vanishing Act Explained by Hidden Neighbor",
+      "5": "Now You See It, Now You Don't: Hidden World Explains a Vanishing Planet"
+     }
+    },
+    {
+     "id": "2026-12-12-k1",
+     "section": "k",
+     "icon": "anchor",
+     "tag": null,
+     "ko": "삼성 회장 장남, UAE 파병 자원",
+     "h": {
+      "1": "Samsung Leader's Son Will Serve in the UAE",
+      "2": "Samsung Chairman's Son Volunteers to Serve in the UAE",
+      "3": "Samsung Heir Volunteers for Navy Mission in the UAE",
+      "4": "Samsung Chairman's Son Volunteers for Deployment to the UAE",
+      "5": "Samsung Heir Who Renounced US Citizenship Volunteers for UAE Deployment"
+     }
+    }
+   ],
+   "video": {
+    "id": "fFs1-XvZD4Q",
+    "title": "Adventures in the Enchanted Sea"
+   }
+  },
   {
    "date": "2026-12-11",
    "items": [

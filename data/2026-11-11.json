@@ -93,7 +93,7 @@
        "합의하다"
       ]
      ],
-     "audio": "audio/2026-11-11-g1-L1.mp3",
+     "audio": null,
      "duration": 70.1,
      "speed": 0.75,
      "voice": "af_heart",
@@ -200,7 +200,7 @@
        "의견이 다르다"
       ]
      ],
-     "audio": "audio/2026-11-11-g1-L2.mp3",
+     "audio": null,
      "duration": 95.0,
      "speed": 0.8,
      "voice": "af_heart",
@@ -332,7 +332,7 @@
        "침공"
       ]
      ],
-     "audio": "audio/2026-11-11-g1-L3.mp3",
+     "audio": null,
      "duration": 117.3,
      "speed": 0.9,
      "voice": "af_heart",
@@ -460,7 +460,7 @@
        "돌파구"
       ]
      ],
-     "audio": "audio/2026-11-11-g1-L4.mp3",
+     "audio": null,
      "duration": 127.5,
      "speed": 1.1,
      "voice": "am_michael",
@@ -605,7 +605,7 @@
        "걸림돌"
       ]
      ],
-     "audio": "audio/2026-11-11-g1-L5.mp3",
+     "audio": null,
      "duration": 137.1,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -709,7 +709,7 @@
        "기계"
       ]
      ],
-     "audio": "audio/2026-11-11-g2-L1.mp3",
+     "audio": null,
      "duration": 70.6,
      "speed": 0.75,
      "voice": "af_heart",
@@ -820,7 +820,7 @@
        "발견"
       ]
      ],
-     "audio": "audio/2026-11-11-g2-L2.mp3",
+     "audio": null,
      "duration": 99.0,
      "speed": 0.8,
      "voice": "af_heart",
@@ -956,7 +956,7 @@
        "확정된 발견"
       ]
      ],
-     "audio": "audio/2026-11-11-g2-L3.mp3",
+     "audio": null,
      "duration": 120.7,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1090,7 +1090,7 @@
        "좁히다"
       ]
      ],
-     "audio": "audio/2026-11-11-g2-L4.mp3",
+     "audio": null,
      "duration": 131.1,
      "speed": 1.1,
      "voice": "am_michael",
@@ -1242,7 +1242,7 @@
        "자리를 지키다"
       ]
      ],
-     "audio": "audio/2026-11-11-g2-L5.mp3",
+     "audio": null,
      "duration": 142.3,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -1347,7 +1347,7 @@
        "규칙"
       ]
      ],
-     "audio": "audio/2026-11-11-k1-L1.mp3",
+     "audio": null,
      "duration": 65.8,
      "speed": 0.75,
      "voice": "af_heart",
@@ -1458,7 +1458,7 @@
        "배송, 출하"
       ]
      ],
-     "audio": "audio/2026-11-11-k1-L2.mp3",
+     "audio": null,
      "duration": 89.4,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1584,7 +1584,7 @@
        "출하"
       ]
      ],
-     "audio": "audio/2026-11-11-k1-L3.mp3",
+     "audio": null,
      "duration": 120.5,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1723,7 +1723,7 @@
        "~에 대비하는"
       ]
      ],
-     "audio": "audio/2026-11-11-k1-L4.mp3",
+     "audio": null,
      "duration": 140.0,
      "speed": 1.1,
      "voice": "am_michael",
@@ -1881,7 +1881,7 @@
        "여파"
       ]
      ],
-     "audio": "audio/2026-11-11-k1-L5.mp3",
+     "audio": null,
      "duration": 136.3,
      "speed": 1.05,
      "voice": "bf_emma",
