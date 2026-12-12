@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-11T21:16:11Z",
+ "updated": "2026-12-12T21:17:25Z",
  "days": [
+  {
+   "date": "2026-12-13",
+   "items": [
+    {
+     "id": "2026-12-13-g1",
+     "section": "g",
+     "icon": "world",
+     "tag": "주요",
+     "ko": "인도·캐나다, 무역협정 눈앞",
+     "h": {
+      "1": "India and Canada Want to Be Friends Again",
+      "2": "India and Canada Work to Fix Their Relationship",
+      "3": "India and Canada Move Closer to a Trade Deal",
+      "4": "India and Canada Close In on Free Trade Deal After Diplomatic Rift",
+      "5": "Modi and Carney Poised to Seal Trade Pact as Rift Thaws"
+     }
+    },
+    {
+     "id": "2026-12-13-g2",
+     "section": "g",
+     "icon": "feather",
+     "tag": "화제",
+     "ko": "보스턴 교외 올빼미 습격 미스터리",
+     "h": {
+      "1": "An Owl Surprises People in an American Town",
+      "2": "Owl Attacks Continue in a Town Near Boston",
+      "3": "Owl Attacks Keep Going After the Main Suspect Dies",
+      "4": "Owl Attacks Continue in Boston Suburb After Suspect Bird Dies",
+      "5": "Brookline's Owl Whodunit Deepens as Attacks Persist"
+     }
+    },
+    {
+     "id": "2026-12-13-k1",
+     "section": "k",
+     "icon": "map-pin",
+     "tag": null,
+     "ko": "한국에서 화장실 찾는 법",
+     "h": {
+      "1": "How to Find a Restroom in Korea",
+      "2": "A Simple Guide to Finding Restrooms in Korea",
+      "3": "How to Find a Restroom in Korea When You Need One",
+      "4": "Korea Has 60,000 Public Restrooms. Here's How to Find One",
+      "5": "Plentiful but Elusive: Navigating Korea's Public Restrooms"
+     }
+    }
+   ],
+   "video": {
+    "id": "QiJX6on-b40",
+    "title": "A Monster in the Dream"
+   }
+  },
   {
    "date": "2026-12-12",
    "items": [
