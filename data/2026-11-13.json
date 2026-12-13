@@ -97,7 +97,7 @@
        "땅"
       ]
      ],
-     "audio": "audio/2026-11-13-g1-L1.mp3",
+     "audio": null,
      "duration": 59.5,
      "speed": 0.75,
      "voice": "af_heart",
@@ -207,7 +207,7 @@
        "외교관"
       ]
      ],
-     "audio": "audio/2026-11-13-g1-L2.mp3",
+     "audio": null,
      "duration": 82.5,
      "speed": 0.8,
      "voice": "af_heart",
@@ -337,7 +337,7 @@
        "평화 협정"
       ]
      ],
-     "audio": "audio/2026-11-13-g1-L3.mp3",
+     "audio": null,
      "duration": 115.3,
      "speed": 0.9,
      "voice": "af_heart",
@@ -481,7 +481,7 @@
        "이루기 어려운"
       ]
      ],
-     "audio": "audio/2026-11-13-g1-L4.mp3",
+     "audio": null,
      "duration": 122.8,
      "speed": 1.1,
      "voice": "am_michael",
@@ -649,7 +649,7 @@
        "손에 잡히지 않는"
       ]
      ],
-     "audio": "audio/2026-11-13-g1-L5.mp3",
+     "audio": null,
      "duration": 125.6,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -752,7 +752,7 @@
        "암초"
       ]
      ],
-     "audio": "audio/2026-11-13-g2-L1.mp3",
+     "audio": null,
      "duration": 58.1,
      "speed": 0.75,
      "voice": "af_heart",
@@ -864,7 +864,7 @@
        "잠수하는 사람들"
       ]
      ],
-     "audio": "audio/2026-11-13-g2-L2.mp3",
+     "audio": null,
      "duration": 90.5,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1002,7 +1002,7 @@
        "기록을 깬"
       ]
      ],
-     "audio": "audio/2026-11-13-g2-L3.mp3",
+     "audio": null,
      "duration": 112.0,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1151,7 +1151,7 @@
        "낚시꾼"
       ]
      ],
-     "audio": "audio/2026-11-13-g2-L4.mp3",
+     "audio": null,
      "duration": 122.7,
      "speed": 1.1,
      "voice": "am_michael",
@@ -1322,7 +1322,7 @@
        "안식처"
       ]
      ],
-     "audio": "audio/2026-11-13-g2-L5.mp3",
+     "audio": null,
      "duration": 130.3,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -1425,7 +1425,7 @@
        "막힌"
       ]
      ],
-     "audio": "audio/2026-11-13-k1-L1.mp3",
+     "audio": null,
      "duration": 62.2,
      "speed": 0.75,
      "voice": "af_heart",
@@ -1537,7 +1537,7 @@
        "재외동포"
       ]
      ],
-     "audio": "audio/2026-11-13-k1-L2.mp3",
+     "audio": null,
      "duration": 93.6,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1670,7 +1670,7 @@
        "출입국"
       ]
      ],
-     "audio": "audio/2026-11-13-k1-L3.mp3",
+     "audio": null,
      "duration": 117.3,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1818,7 +1818,7 @@
        "미묘한 경계"
       ]
      ],
-     "audio": "audio/2026-11-13-k1-L4.mp3",
+     "audio": null,
      "duration": 133.7,
      "speed": 1.1,
      "voice": "am_michael",
@@ -1982,7 +1982,7 @@
        "전면 개편"
       ]
      ],
-     "audio": "audio/2026-11-13-k1-L5.mp3",
+     "audio": null,
      "duration": 137.6,
      "speed": 1.05,
      "voice": "bf_emma",

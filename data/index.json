@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-12T21:17:25Z",
+ "updated": "2026-12-13T21:26:59Z",
  "days": [
+  {
+   "date": "2026-12-14",
+   "items": [
+    {
+     "id": "2026-12-14-g1",
+     "section": "g",
+     "icon": "world",
+     "tag": "주요",
+     "ko": "트럼프, 마이애미서 G20 정상회의 주최",
+     "h": {
+      "1": "World Leaders Meet in Miami",
+      "2": "G20 Leaders Gather at a Golf Resort in Miami",
+      "3": "G20 Summit Opens at a Golf Resort in Miami",
+      "4": "G20 Summit Opens in Miami as Trump Prepares to Host Xi",
+      "5": "Trade and Energy Loom Large as G20 Convenes at Trump's Miami Resort"
+     }
+    },
+    {
+     "id": "2026-12-14-g2",
+     "section": "g",
+     "icon": "meteor",
+     "tag": "화제",
+     "ko": "올해 최고의 유성우, 쌍둥이자리 유성우",
+     "h": {
+      "1": "A Big Night for Shooting Stars",
+      "2": "The Year's Best Meteor Shower Lights Up the Sky",
+      "3": "The Geminids, the Year's Best Meteor Shower, Peak Overnight",
+      "4": "Geminid Meteor Shower Peaks, With More Chances to Watch This Week",
+      "5": "Geminids Dazzle Skywatchers as the Year's Most Prolific Meteor Shower Peaks"
+     }
+    },
+    {
+     "id": "2026-12-14-k1",
+     "section": "k",
+     "icon": "golf",
+     "tag": null,
+     "ko": "한국 골프장, 왜 안 팔리나",
+     "h": {
+      "1": "Golf Courses Are Hard to Sell",
+      "2": "Why Golf Courses Are Hard to Sell in Korea",
+      "3": "Korean Golf Courses Are Getting Harder to Sell",
+      "4": "Korea's Golf Course Market Cools as Deals Stall",
+      "5": "Korea's Golf Course Market Hits the Rough as Sellers and Buyers Dig In"
+     }
+    }
+   ],
+   "video": {
+    "id": "GyzN7SVcKBM",
+    "title": "Pororo the Best Chef"
+   }
+  },
   {
    "date": "2026-12-13",
    "items": [
