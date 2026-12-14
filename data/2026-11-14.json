@@ -91,7 +91,7 @@
        "고치다"
       ]
      ],
-     "audio": "audio/2026-11-14-g1-L1.mp3",
+     "audio": null,
      "duration": 67.9,
      "speed": 0.75,
      "voice": "af_heart",
@@ -202,7 +202,7 @@
        "진전을 이루다"
       ]
      ],
-     "audio": "audio/2026-11-14-g1-L2.mp3",
+     "audio": null,
      "duration": 99.5,
      "speed": 0.8,
      "voice": "af_heart",
@@ -346,7 +346,7 @@
        "진전을 이루다"
       ]
      ],
-     "audio": "audio/2026-11-14-g1-L3.mp3",
+     "audio": null,
      "duration": 119.5,
      "speed": 0.9,
      "voice": "af_heart",
@@ -502,7 +502,7 @@
        "A를 멈추게 하다"
       ]
      ],
-     "audio": "audio/2026-11-14-g1-L4.mp3",
+     "audio": null,
      "duration": 136.6,
      "speed": 1.1,
      "voice": "am_michael",
@@ -662,7 +662,7 @@
        "단일 장애 지점"
       ]
      ],
-     "audio": "audio/2026-11-14-g1-L5.mp3",
+     "audio": null,
      "duration": 138.9,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -770,7 +770,7 @@
        "해고하다"
       ]
      ],
-     "audio": "audio/2026-11-14-g2-L1.mp3",
+     "audio": null,
      "duration": 68.4,
      "speed": 0.75,
      "voice": "af_heart",
@@ -880,7 +880,7 @@
        "최악의 출발"
       ]
      ],
-     "audio": "audio/2026-11-14-g2-L2.mp3",
+     "audio": null,
      "duration": 93.6,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1017,7 +1017,7 @@
        "최악의 출발"
       ]
      ],
-     "audio": "audio/2026-11-14-g2-L3.mp3",
+     "audio": null,
      "duration": 109.0,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1149,7 +1149,7 @@
        "되살리다"
       ]
      ],
-     "audio": "audio/2026-11-14-g2-L4.mp3",
+     "audio": null,
      "duration": 128.5,
      "speed": 1.1,
      "voice": "am_michael",
@@ -1301,7 +1301,7 @@
        "허덕이다, 부진하다"
       ]
      ],
-     "audio": "audio/2026-11-14-g2-L5.mp3",
+     "audio": null,
      "duration": 128.3,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -1402,7 +1402,7 @@
        "처음"
       ]
      ],
-     "audio": "audio/2026-11-14-k1-L1.mp3",
+     "audio": null,
      "duration": 62.7,
      "speed": 0.75,
      "voice": "af_heart",
@@ -1510,7 +1510,7 @@
        "홍보대사"
       ]
      ],
-     "audio": "audio/2026-11-14-k1-L2.mp3",
+     "audio": null,
      "duration": 89.7,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1644,7 +1644,7 @@
        "권하다, 격려하다"
       ]
      ],
-     "audio": "audio/2026-11-14-k1-L3.mp3",
+     "audio": null,
      "duration": 117.7,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1780,7 +1780,7 @@
        "강력히 권하다"
       ]
      ],
-     "audio": "audio/2026-11-14-k1-L4.mp3",
+     "audio": null,
      "duration": 121.7,
      "speed": 1.1,
      "voice": "am_michael",
@@ -1941,7 +1941,7 @@
        "확정 짓다"
       ]
      ],
-     "audio": "audio/2026-11-14-k1-L5.mp3",
+     "audio": null,
      "duration": 123.9,
      "speed": 1.05,
      "voice": "bf_emma",

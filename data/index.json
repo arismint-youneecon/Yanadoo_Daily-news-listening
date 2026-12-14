@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-13T21:26:59Z",
+ "updated": "2026-12-14T21:25:13Z",
  "days": [
+  {
+   "date": "2026-12-15",
+   "items": [
+    {
+     "id": "2026-12-15-g1",
+     "section": "g",
+     "icon": "flame",
+     "tag": "주요",
+     "ko": "세르비아 폭약 공장 대폭발",
+     "h": {
+      "1": "Big Blast at a Factory in Serbia",
+      "2": "Explosions at Serbian Factory Kill at Least 14",
+      "3": "Deadly Blasts at Serbian Explosives Factory Injure Over 1,700",
+      "4": "Serbia Tightens Security After Deadly Explosives Plant Blasts",
+      "5": "Serbia on Alert as Explosives Plant Disaster Leaves 14 Dead"
+     }
+    },
+    {
+     "id": "2026-12-15-g2",
+     "section": "g",
+     "icon": "bone",
+     "tag": "화제",
+     "ko": "쥐라기 바다 파충류의 토사물 화석",
+     "h": {
+      "1": "Scientists Find Very Old Vomit",
+      "2": "Old Stone Vomit Shows What Sea Reptiles Ate",
+      "3": "Fossil Vomit Reveals the Diet of Ancient Sea Reptiles",
+      "4": "Fossilized Vomit Sheds Light on Jurassic Plesiosaurs",
+      "5": "Jurassic Fossil Vomit Offers Rare Glimpse of Plesiosaur Habits"
+     }
+    },
+    {
+     "id": "2026-12-15-k1",
+     "section": "k",
+     "icon": "flag",
+     "tag": null,
+     "ko": "북한, 개방 없는 경제 성장 고민",
+     "h": {
+      "1": "North Korea Wants Trade, Not New Ideas",
+      "2": "North Korea Wants Trade but Fears Outside Ideas",
+      "3": "North Korea Seeks Trade but Fears Outside Ideas",
+      "4": "North Korea's Dilemma: Open Trade, Closed Minds",
+      "5": "Open for Trade, Closed to Ideas: North Korea's Balancing Act"
+     }
+    }
+   ],
+   "video": {
+    "id": "vrrQfZ98Wf4",
+    "title": "The Secret Toys"
+   }
+  },
   {
    "date": "2026-12-14",
    "items": [
