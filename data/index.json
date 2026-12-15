@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-14T21:25:13Z",
+ "updated": "2026-12-15T21:26:16Z",
  "days": [
+  {
+   "date": "2026-12-16",
+   "items": [
+    {
+     "id": "2026-12-16-g1",
+     "section": "g",
+     "icon": "plug-connected-x",
+     "tag": "주요",
+     "ko": "영국, 러시아를 에너지 해킹 배후로 지목",
+     "h": {
+      "1": "Britain Says Russia Attacked Its Energy Computers",
+      "2": "Britain Blames Russia for Cyberattack on Energy Sector",
+      "3": "Britain Says Russia Was Behind a June Cyberattack on Its Energy Sector",
+      "4": "UK Accuses Russia of First Known State Cyberattack on Its Energy Sector",
+      "5": "London Pins June Energy Cyberattack on Russian Intelligence, Imposes Sanctions"
+     }
+    },
+    {
+     "id": "2026-12-16-g2",
+     "section": "g",
+     "icon": "paw",
+     "tag": "화제",
+     "ko": "88년 만의 미국 새 포유류, 뒤쥐",
+     "h": {
+      "1": "Scientists Find a Tiny New Animal in America",
+      "2": "A Tiny New Shrew Is Found in Colorado",
+      "3": "Scientists Name the First New U.S. Land Mammal in 88 Years",
+      "4": "Colorado Shrew Becomes First New U.S. Land Mammal Since 1938",
+      "5": "A Penny-Weight Shrew Ends an 88-Year Wait for a New American Land Mammal"
+     }
+    },
+    {
+     "id": "2026-12-16-k1",
+     "section": "k",
+     "icon": "movie",
+     "tag": null,
+     "ko": "인기 드라마 속 진짜 역사 이야기",
+     "h": {
+      "1": "Real History in a Korean Drama",
+      "2": "Fans Look for Real History Behind a Korean Drama",
+      "3": "The Real History Behind '100 Days of Deception'",
+      "4": "Spy Drama '100 Days of Deception' Sends Viewers Back to Real History",
+      "5": "Behind the Fiction: '100 Days of Deception' Revives Interest in Colonial-Era Korea"
+     }
+    }
+   ],
+   "video": {
+    "id": "rQW2tKfd6Xk",
+    "title": "Underwater Excitement"
+   }
+  },
   {
    "date": "2026-12-15",
    "items": [

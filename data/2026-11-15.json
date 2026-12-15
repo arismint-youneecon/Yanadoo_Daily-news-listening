@@ -96,7 +96,7 @@
        "위험한"
       ]
      ],
-     "audio": "audio/2026-11-15-g1-L1.mp3",
+     "audio": null,
      "duration": 66.5,
      "speed": 0.75,
      "voice": "af_heart",
@@ -210,7 +210,7 @@
        "강력한"
       ]
      ],
-     "audio": "audio/2026-11-15-g1-L2.mp3",
+     "audio": null,
      "duration": 90.7,
      "speed": 0.8,
      "voice": "af_heart",
@@ -345,7 +345,7 @@
        "주최자"
       ]
      ],
-     "audio": "audio/2026-11-15-g1-L3.mp3",
+     "audio": null,
      "duration": 111.1,
      "speed": 0.9,
      "voice": "af_heart",
@@ -485,7 +485,7 @@
        "핵심 의제가 되다"
       ]
      ],
-     "audio": "audio/2026-11-15-g1-L4.mp3",
+     "audio": null,
      "duration": 124.3,
      "speed": 1.1,
      "voice": "am_michael",
@@ -639,7 +639,7 @@
        "위상을 높이다"
       ]
      ],
-     "audio": "audio/2026-11-15-g1-L5.mp3",
+     "audio": null,
      "duration": 126.1,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -752,7 +752,7 @@
        "쓸모 있는"
       ]
      ],
-     "audio": "audio/2026-11-15-g2-L1.mp3",
+     "audio": null,
      "duration": 60.7,
      "speed": 0.75,
      "voice": "af_heart",
@@ -874,7 +874,7 @@
        "제품"
       ]
      ],
-     "audio": "audio/2026-11-15-g2-L2.mp3",
+     "audio": null,
      "duration": 85.1,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1014,7 +1014,7 @@
        "자원"
       ]
      ],
-     "audio": "audio/2026-11-15-g2-L3.mp3",
+     "audio": null,
      "duration": 105.9,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1158,7 +1158,7 @@
        "규모를 키우다"
       ]
      ],
-     "audio": "audio/2026-11-15-g2-L4.mp3",
+     "audio": null,
      "duration": 128.7,
      "speed": 1.1,
      "voice": "am_michael",
@@ -1325,7 +1325,7 @@
        "원료"
       ]
      ],
-     "audio": "audio/2026-11-15-g2-L5.mp3",
+     "audio": null,
      "duration": 135.4,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -1435,7 +1435,7 @@
        "따뜻한 옷"
       ]
      ],
-     "audio": "audio/2026-11-15-k1-L1.mp3",
+     "audio": null,
      "duration": 59.6,
      "speed": 0.75,
      "voice": "af_heart",
@@ -1553,7 +1553,7 @@
        "따뜻하게 입다"
       ]
      ],
-     "audio": "audio/2026-11-15-k1-L2.mp3",
+     "audio": null,
      "duration": 88.8,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1689,7 +1689,7 @@
        "따뜻하게 입다"
       ]
      ],
-     "audio": "audio/2026-11-15-k1-L3.mp3",
+     "audio": null,
      "duration": 113.1,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1827,7 +1827,7 @@
        "옷을 껴입다"
       ]
      ],
-     "audio": "audio/2026-11-15-k1-L4.mp3",
+     "audio": null,
      "duration": 121.9,
      "speed": 1.1,
      "voice": "am_michael",
@@ -1994,7 +1994,7 @@
        "따뜻하게 껴입다"
       ]
      ],
-     "audio": "audio/2026-11-15-k1-L5.mp3",
+     "audio": null,
      "duration": 121.1,
      "speed": 1.05,
      "voice": "bf_emma",
