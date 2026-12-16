@@ -91,7 +91,7 @@
        "평화 협정"
       ]
      ],
-     "audio": "audio/2026-11-16-g1-L1.mp3",
+     "audio": null,
      "duration": 66.8,
      "speed": 0.75,
      "voice": "af_heart",
@@ -198,7 +198,7 @@
        "목표물"
       ]
      ],
-     "audio": "audio/2026-11-16-g1-L2.mp3",
+     "audio": null,
      "duration": 90.1,
      "speed": 0.8,
      "voice": "af_heart",
@@ -333,7 +333,7 @@
        "분쟁"
       ]
      ],
-     "audio": "audio/2026-11-16-g1-L3.mp3",
+     "audio": null,
      "duration": 114.5,
      "speed": 0.9,
      "voice": "af_heart",
@@ -475,7 +475,7 @@
        "소강상태"
       ]
      ],
-     "audio": "audio/2026-11-16-g1-L4.mp3",
+     "audio": null,
      "duration": 131.1,
      "speed": 1.1,
      "voice": "am_michael",
@@ -622,7 +622,7 @@
        "위태로운"
       ]
      ],
-     "audio": "audio/2026-11-16-g1-L5.mp3",
+     "audio": null,
      "duration": 134.9,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -733,7 +733,7 @@
        "처음"
       ]
      ],
-     "audio": "audio/2026-11-16-g2-L1.mp3",
+     "audio": null,
      "duration": 64.1,
      "speed": 0.75,
      "voice": "af_heart",
@@ -860,7 +860,7 @@
        "우주여행"
       ]
      ],
-     "audio": "audio/2026-11-16-g2-L2.mp3",
+     "audio": null,
      "duration": 89.0,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1009,7 +1009,7 @@
        "재사용 가능한"
       ]
      ],
-     "audio": "audio/2026-11-16-g2-L3.mp3",
+     "audio": null,
      "duration": 113.4,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1148,7 +1148,7 @@
        "이정표"
       ]
      ],
-     "audio": "audio/2026-11-16-g2-L4.mp3",
+     "audio": null,
      "duration": 121.4,
      "speed": 1.1,
      "voice": "am_michael",
@@ -1315,7 +1315,7 @@
        "획기적인"
       ]
      ],
-     "audio": "audio/2026-11-16-g2-L5.mp3",
+     "audio": null,
      "duration": 124.7,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -1429,7 +1429,7 @@
        "걱정하다"
       ]
      ],
-     "audio": "audio/2026-11-16-k1-L1.mp3",
+     "audio": null,
      "duration": 63.6,
      "speed": 0.75,
      "voice": "af_heart",
@@ -1544,7 +1544,7 @@
        "입학시험"
       ]
      ],
-     "audio": "audio/2026-11-16-k1-L2.mp3",
+     "audio": null,
      "duration": 91.8,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1686,7 +1686,7 @@
        "공정한"
       ]
      ],
-     "audio": "audio/2026-11-16-k1-L3.mp3",
+     "audio": null,
      "duration": 113.1,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1830,7 +1830,7 @@
        "전국적으로"
       ]
      ],
-     "audio": "audio/2026-11-16-k1-L4.mp3",
+     "audio": null,
      "duration": 126.4,
      "speed": 1.1,
      "voice": "am_michael",
@@ -1999,7 +1999,7 @@
        "제도를 악용하다"
       ]
      ],
-     "audio": "audio/2026-11-16-k1-L5.mp3",
+     "audio": null,
      "duration": 125.5,
      "speed": 1.05,
      "voice": "bf_emma",

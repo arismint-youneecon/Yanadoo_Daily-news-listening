@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-15T21:26:16Z",
+ "updated": "2026-12-16T21:20:20Z",
  "days": [
+  {
+   "date": "2026-12-17",
+   "items": [
+    {
+     "id": "2026-12-17-g1",
+     "section": "g",
+     "icon": "arrows-exchange",
+     "tag": "주요",
+     "ko": "러·우, 포로 2천 명 교환",
+     "h": {
+      "1": "Russia and Ukraine Trade Prisoners",
+      "2": "Russia and Ukraine Swap Two Thousand Prisoners",
+      "3": "Russia and Ukraine Carry Out a Large Prisoner Swap",
+      "4": "Russia and Ukraine Exchange 2,000 Prisoners Under U.S. Watch",
+      "5": "Record Prisoner Exchange Raises Hopes, but the Fighting Grinds On"
+     }
+    },
+    {
+     "id": "2026-12-17-g2",
+     "section": "g",
+     "icon": "paw",
+     "tag": "화제",
+     "ko": "벌거숭이두더지쥐, 피부로 호흡",
+     "h": {
+      "1": "A Small Animal Breathes Through Its Skin",
+      "2": "Naked Mole-Rats Can Breathe Through Their Skin",
+      "3": "Scientists Find Naked Mole-Rats Breathe Through Their Skin",
+      "4": "Study Finds Naked Mole-Rats Can Breathe Through Their Skin",
+      "5": "Naked Mole-Rats Add Skin Breathing to Their List of Oddities"
+     }
+    },
+    {
+     "id": "2026-12-17-k1",
+     "section": "k",
+     "icon": "school",
+     "tag": null,
+     "ko": "YBM 학원, 오전 초등반 중단",
+     "h": {
+      "1": "An English Program Stops Its Morning Classes",
+      "2": "YBM Program Ends Morning Classes for Children",
+      "3": "YBM's KISA to End Morning Classes Amid School Crackdown",
+      "4": "Unlicensed School Crackdown Leads YBM's KISA to Drop Morning Program",
+      "5": "YBM-Run KISA Scraps Morning Classes as Regulators Close In on De Facto Schools"
+     }
+    }
+   ],
+   "video": {
+    "id": "QwPZhCMnHUk",
+    "title": "Genius Musician Harry"
+   }
+  },
   {
    "date": "2026-12-16",
    "items": [
