@@ -96,7 +96,7 @@
        "드론"
       ]
      ],
-     "audio": "audio/2026-11-17-g1-L1.mp3",
+     "audio": null,
      "duration": 69.7,
      "speed": 0.75,
      "voice": "af_heart",
@@ -214,7 +214,7 @@
        "무장 드론"
       ]
      ],
-     "audio": "audio/2026-11-17-g1-L2.mp3",
+     "audio": null,
      "duration": 89.3,
      "speed": 0.8,
      "voice": "af_heart",
@@ -347,7 +347,7 @@
        "시민 단체"
       ]
      ],
-     "audio": "audio/2026-11-17-g1-L3.mp3",
+     "audio": null,
      "duration": 121.1,
      "speed": 0.9,
      "voice": "af_heart",
@@ -491,7 +491,7 @@
        "군사 강국"
       ]
      ],
-     "audio": "audio/2026-11-17-g1-L4.mp3",
+     "audio": null,
      "duration": 142.4,
      "speed": 1.1,
      "voice": "am_michael",
@@ -648,7 +648,7 @@
        "미적거리다"
       ]
      ],
-     "audio": "audio/2026-11-17-g1-L5.mp3",
+     "audio": null,
      "duration": 139.0,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -760,7 +760,7 @@
        "나오다, 발표되다"
       ]
      ],
-     "audio": "audio/2026-11-17-g2-L1.mp3",
+     "audio": null,
      "duration": 66.2,
      "speed": 0.75,
      "voice": "af_heart",
@@ -875,7 +875,7 @@
        "제목"
       ]
      ],
-     "audio": "audio/2026-11-17-g2-L2.mp3",
+     "audio": null,
      "duration": 88.2,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1018,7 +1018,7 @@
        "논쟁"
       ]
      ],
-     "audio": "audio/2026-11-17-g2-L3.mp3",
+     "audio": null,
      "duration": 116.4,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1164,7 +1164,7 @@
        "이끌다"
       ]
      ],
-     "audio": "audio/2026-11-17-g2-L4.mp3",
+     "audio": null,
      "duration": 126.3,
      "speed": 1.1,
      "voice": "am_michael",
@@ -1330,7 +1330,7 @@
        "수익성 높은"
       ]
      ],
-     "audio": "audio/2026-11-17-g2-L5.mp3",
+     "audio": null,
      "duration": 130.9,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -1432,7 +1432,7 @@
        "회사"
       ]
      ],
-     "audio": "audio/2026-11-17-k1-L1.mp3",
+     "audio": null,
      "duration": 64.1,
      "speed": 0.75,
      "voice": "af_heart",
@@ -1556,7 +1556,7 @@
        "비싼"
       ]
      ],
-     "audio": "audio/2026-11-17-k1-L2.mp3",
+     "audio": null,
      "duration": 99.7,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1698,7 +1698,7 @@
        "기존의"
       ]
      ],
-     "audio": "audio/2026-11-17-k1-L3.mp3",
+     "audio": null,
      "duration": 116.1,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1834,7 +1834,7 @@
        "공급"
       ]
      ],
-     "audio": "audio/2026-11-17-k1-L4.mp3",
+     "audio": null,
      "duration": 134.2,
      "speed": 1.1,
      "voice": "am_michael",
@@ -2007,7 +2007,7 @@
        "자금력이 풍부한"
       ]
      ],
-     "audio": "audio/2026-11-17-k1-L5.mp3",
+     "audio": null,
      "duration": 140.8,
      "speed": 1.05,
      "voice": "bf_emma",

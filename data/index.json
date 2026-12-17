@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-16T21:20:20Z",
+ "updated": "2026-12-17T21:23:36Z",
  "days": [
+  {
+   "date": "2026-12-18",
+   "items": [
+    {
+     "id": "2026-12-18-g1",
+     "section": "g",
+     "icon": "building-bank",
+     "tag": "주요",
+     "ko": "영국, 상원 폐지·선출직 상원 추진",
+     "h": {
+      "1": "Britain wants to change its old upper house",
+      "2": "British leader plans an elected Senate",
+      "3": "UK prime minister plans to replace the House of Lords",
+      "4": "Burnham unveils plan to replace House of Lords with elected Senate",
+      "5": "Burnham moves to abolish the Lords in sweeping constitutional overhaul"
+     }
+    },
+    {
+     "id": "2026-12-18-g2",
+     "section": "g",
+     "icon": "music",
+     "tag": "화제",
+     "ko": "독일 성탄 시장, 캐럴 대신 AI 음악",
+     "h": {
+      "1": "A Christmas market plays AI music",
+      "2": "German Christmas market swaps carols for AI songs",
+      "3": "German Christmas market plays AI-made carols to save on fees",
+      "4": "AI carols at German Christmas market spark debate",
+      "5": "Silent nights for musicians as German market turns to AI carols"
+     }
+    },
+    {
+     "id": "2026-12-18-k1",
+     "section": "k",
+     "icon": "school",
+     "tag": null,
+     "ko": "외국인 유학생, 등록금 인상 항의",
+     "h": {
+      "1": "Foreign students say their school fees are too high",
+      "2": "Foreign students protest fast-rising tuition in Korea",
+      "3": "Foreign students in Korea protest steep tuition increases",
+      "4": "International students rally against steep tuition hikes",
+      "5": "'Not ATMs': foreign students take on Korea's tuition double standard"
+     }
+    }
+   ],
+   "video": {
+    "id": "DePbf0udp6s",
+    "title": "Thank You, Poby"
+   }
+  },
   {
    "date": "2026-12-17",
    "items": [
