@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-17T21:23:36Z",
+ "updated": "2026-12-18T21:28:37Z",
  "days": [
+  {
+   "date": "2026-12-19",
+   "items": [
+    {
+     "id": "2026-12-19-g1",
+     "section": "g",
+     "icon": "scale",
+     "tag": "주요",
+     "ko": "마두로, 미 법정서 면책 특권 주장",
+     "h": {
+      "1": "Maduro Asks Court to Stop His Trial",
+      "2": "Maduro Says He Has Immunity From Trial",
+      "3": "Maduro Asks U.S. Judge to Dismiss Case, Citing Immunity",
+      "4": "Maduro Seeks Dismissal of U.S. Charges on Immunity Grounds",
+      "5": "Ousted Maduro Presses Head-of-State Immunity Claim in U.S. Court"
+     }
+    },
+    {
+     "id": "2026-12-19-g2",
+     "section": "g",
+     "icon": "telescope",
+     "tag": "화제",
+     "ko": "역대 가장 순수한 은하 발견",
+     "h": {
+      "1": "Scientists Find a Tiny, Clean Galaxy",
+      "2": "A Lucky Find: The Cleanest Galaxy Ever Seen",
+      "3": "Astronomers Find the Cleanest Galaxy Ever Seen",
+      "4": "Astronomers Stumble Upon Most Pristine Galaxy Ever Observed",
+      "5": "Serendipitous Find Reveals the Most Pristine Galaxy on Record"
+     }
+    },
+    {
+     "id": "2026-12-19-k1",
+     "section": "k",
+     "icon": "heart-handshake",
+     "tag": null,
+     "ko": "미혼남녀가 꼽은 이상적 배우자",
+     "h": {
+      "1": "Korea's Perfect Husband and Wife",
+      "2": "What Korean Singles Want in a Partner",
+      "3": "Survey Shows Korean Singles' Ideal Partner",
+      "4": "Survey Paints Picture of Korea's Ideal Spouse",
+      "5": "Korea's Ideal Spouse: Big Numbers, but Personality Wins"
+     }
+    }
+   ],
+   "video": {
+    "id": "p--cUJQYYQc",
+    "title": "Lost on a Mysterious Island"
+   }
+  },
   {
    "date": "2026-12-18",
    "items": [

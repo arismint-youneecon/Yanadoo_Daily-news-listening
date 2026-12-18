@@ -97,7 +97,7 @@
        "바닷길"
       ]
      ],
-     "audio": "audio/2026-11-18-g1-L1.mp3",
+     "audio": null,
      "duration": 60.7,
      "speed": 0.75,
      "voice": "af_heart",
@@ -215,7 +215,7 @@
        "교체하다"
       ]
      ],
-     "audio": "audio/2026-11-18-g1-L2.mp3",
+     "audio": null,
      "duration": 94.1,
      "speed": 0.8,
      "voice": "af_heart",
@@ -371,7 +371,7 @@
        "세력을 넓히다"
       ]
      ],
-     "audio": "audio/2026-11-18-g1-L3.mp3",
+     "audio": null,
      "duration": 110.6,
      "speed": 0.9,
      "voice": "af_heart",
@@ -535,7 +535,7 @@
        "~을 압박해 오다"
       ]
      ],
-     "audio": "audio/2026-11-18-g1-L4.mp3",
+     "audio": null,
      "duration": 127.4,
      "speed": 1.1,
      "voice": "am_michael",
@@ -713,7 +713,7 @@
        "~에 그림자를 드리우다"
       ]
      ],
-     "audio": "audio/2026-11-18-g1-L5.mp3",
+     "audio": null,
      "duration": 133.9,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -819,7 +819,7 @@
        "금속"
       ]
      ],
-     "audio": "audio/2026-11-18-g2-L1.mp3",
+     "audio": null,
      "duration": 69.5,
      "speed": 0.75,
      "voice": "af_heart",
@@ -936,7 +936,7 @@
        "위험에 처한"
       ]
      ],
-     "audio": "audio/2026-11-18-g2-L2.mp3",
+     "audio": null,
      "duration": 96.1,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1079,7 +1079,7 @@
        "채굴하다"
       ]
      ],
-     "audio": "audio/2026-11-18-g2-L3.mp3",
+     "audio": null,
      "duration": 111.5,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1226,7 +1226,7 @@
        "생물 다양성"
       ]
      ],
-     "audio": "audio/2026-11-18-g2-L4.mp3",
+     "audio": null,
      "duration": 133.2,
      "speed": 1.1,
      "voice": "am_michael",
@@ -1400,7 +1400,7 @@
        "수수한, 눈에 띄지 않는"
       ]
      ],
-     "audio": "audio/2026-11-18-g2-L5.mp3",
+     "audio": null,
      "duration": 134.8,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -1507,7 +1507,7 @@
        "비싼"
       ]
      ],
-     "audio": "audio/2026-11-18-k1-L1.mp3",
+     "audio": null,
      "duration": 60.8,
      "speed": 0.75,
      "voice": "af_heart",
@@ -1636,7 +1636,7 @@
        "알려진 바로는"
       ]
      ],
-     "audio": "audio/2026-11-18-k1-L2.mp3",
+     "audio": null,
      "duration": 90.8,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1791,7 +1791,7 @@
        "낯선"
       ]
      ],
-     "audio": "audio/2026-11-18-k1-L3.mp3",
+     "audio": null,
      "duration": 111.3,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1954,7 +1954,7 @@
        "판세를 바꾸다"
       ]
      ],
-     "audio": "audio/2026-11-18-k1-L4.mp3",
+     "audio": null,
      "duration": 123.5,
      "speed": 1.1,
      "voice": "am_michael",
@@ -2125,7 +2125,7 @@
        "~와 맞물려"
       ]
      ],
-     "audio": "audio/2026-11-18-k1-L5.mp3",
+     "audio": null,
      "duration": 129.6,
      "speed": 1.05,
      "voice": "bf_emma",
