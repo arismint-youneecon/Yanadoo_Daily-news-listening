@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-18T21:28:37Z",
+ "updated": "2026-12-19T21:27:51Z",
  "days": [
+  {
+   "date": "2026-12-20",
+   "items": [
+    {
+     "id": "2026-12-20-g1",
+     "section": "g",
+     "icon": "lock-open",
+     "tag": "주요",
+     "ko": "쿠바, 수감자 709명 성탄 사면",
+     "h": {
+      "1": "Cuba Lets 709 Prisoners Go Home",
+      "2": "Cuba Frees 709 Prisoners Before Christmas",
+      "3": "Cuba Pardons 709 Prisoners Ahead of Christmas",
+      "4": "Cuba Announces Christmas Pardons for 709 Prisoners",
+      "5": "Cuba Grants Christmas Clemency to 709 Inmates Amid Mounting Pressure"
+     }
+    },
+    {
+     "id": "2026-12-20-g2",
+     "section": "g",
+     "icon": "planet",
+     "tag": "화제",
+     "ko": "물곰, 화성서 천 년 버틸까",
+     "h": {
+      "1": "Tiny Water Bears Could Live on Mars",
+      "2": "Water Bears Could Survive on Mars, Study Says",
+      "3": "Tiny Tardigrades Could Survive on Mars for Centuries",
+      "4": "Dormant Tardigrades Could Endure Mars for Over a Millennium",
+      "5": "Water Bears Could Weather Martian Conditions for a Millennium, Study Finds"
+     }
+    },
+    {
+     "id": "2026-12-20-k1",
+     "section": "k",
+     "icon": "shield",
+     "tag": null,
+     "ko": "트럼프, 무역적자와 주한미군 연계",
+     "h": {
+      "1": "Trump Links Troops in Korea to Trade",
+      "2": "Trump Ties US Troops in Korea to Trade Gap",
+      "3": "Trump Says US Troops in Korea Depend on Trade",
+      "4": "Trump Ties Future of US Forces in Korea to Trade Deficit",
+      "5": "Trump Puts US Troop Presence in Korea on the Bargaining Table"
+     }
+    }
+   ],
+   "video": {
+    "id": "7ic9BEjHBfk",
+    "title": "I lost my Bracelet"
+   }
+  },
   {
    "date": "2026-12-19",
    "items": [
