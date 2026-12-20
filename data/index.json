@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-19T21:27:51Z",
+ "updated": "2026-12-20T21:23:43Z",
  "days": [
+  {
+   "date": "2026-12-21",
+   "items": [
+    {
+     "id": "2026-12-21-g1",
+     "section": "g",
+     "icon": "pick",
+     "tag": "주요",
+     "ko": "칠레 대형 구리 광산 10일 중단",
+     "h": {
+      "1": "Chile Stops a Big Copper Mine",
+      "2": "Chile Shuts a Copper Mine for Ten Days",
+      "3": "Chile Orders a Major Copper Mine to Stop for Ten Days",
+      "4": "Chile Halts Anglo American's Los Bronces Copper Mine After Spills",
+      "5": "Chile Suspends Los Bronces Copper Mine as Santiago Water Fears Mount"
+     }
+    },
+    {
+     "id": "2026-12-21-g2",
+     "section": "g",
+     "icon": "plant-2",
+     "tag": "화제",
+     "ko": "로마인이 먹어 없앤 신비의 식물",
+     "h": {
+      "1": "The Plant the Romans Loved Too Much",
+      "2": "Did the Romans Eat a Plant Until It Was Gone?",
+      "3": "The Ancient Spice That May Have Been Loved to Extinction",
+      "4": "Silphium: The Roman Spice That May Have Been Loved to Extinction",
+      "5": "Loved to Death? The Enduring Riddle of Rome's Vanished Silphium"
+     }
+    },
+    {
+     "id": "2026-12-21-k1",
+     "section": "k",
+     "icon": "book",
+     "tag": null,
+     "ko": "이민진 작가 한류 발언 논란",
+     "h": {
+      "1": "A Famous Writer's Words Upset Some Koreans",
+      "2": "Writer Min Jin Lee's Comments on Hallyu Cause Debate",
+      "3": "Min Jin Lee's Remarks on Hallyu Spark Debate in Korea",
+      "4": "Novelist Min Jin Lee Faces Backlash in Korea Over Hallyu Remarks",
+      "5": "Min Jin Lee's Take on Hallyu's Origins Sparks Backlash at Home"
+     }
+    }
+   ],
+   "video": {
+    "id": "4buz3SiTjuo",
+    "title": "The Superhero's Promise"
+   }
+  },
   {
    "date": "2026-12-20",
    "items": [
