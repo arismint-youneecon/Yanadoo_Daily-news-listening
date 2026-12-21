@@ -101,7 +101,7 @@
        "안테나"
       ]
      ],
-     "audio": "audio/2026-11-21-g1-L1.mp3",
+     "audio": null,
      "duration": 66.3,
      "speed": 0.75,
      "voice": "af_heart",
@@ -217,7 +217,7 @@
        "관계"
       ]
      ],
-     "audio": "audio/2026-11-21-g1-L2.mp3",
+     "audio": null,
      "duration": 98.7,
      "speed": 0.8,
      "voice": "af_heart",
@@ -360,7 +360,7 @@
        "살상 무기"
       ]
      ],
-     "audio": "audio/2026-11-21-g1-L3.mp3",
+     "audio": null,
      "duration": 118.0,
      "speed": 0.9,
      "voice": "af_heart",
@@ -509,7 +509,7 @@
        "규칙에 기반한"
       ]
      ],
-     "audio": "audio/2026-11-21-g1-L4.mp3",
+     "audio": null,
      "duration": 131.8,
      "speed": 1.1,
      "voice": "am_michael",
@@ -673,7 +673,7 @@
        "두고 봐야 한다"
       ]
      ],
-     "audio": "audio/2026-11-21-g1-L5.mp3",
+     "audio": null,
      "duration": 136.9,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -786,7 +786,7 @@
        "멀리"
       ]
      ],
-     "audio": "audio/2026-11-21-g2-L1.mp3",
+     "audio": null,
      "duration": 67.1,
      "speed": 0.75,
      "voice": "af_heart",
@@ -910,7 +910,7 @@
        "전력을 아끼다"
       ]
      ],
-     "audio": "audio/2026-11-21-g2-L2.mp3",
+     "audio": null,
      "duration": 95.2,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1054,7 +1054,7 @@
        "장비, 기기"
       ]
      ],
-     "audio": "audio/2026-11-21-g2-L3.mp3",
+     "audio": null,
      "duration": 109.8,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1199,7 +1199,7 @@
        "이를 기념하여"
       ]
      ],
-     "audio": "audio/2026-11-21-g2-L4.mp3",
+     "audio": null,
      "duration": 122.8,
      "speed": 1.1,
      "voice": "am_michael",
@@ -1372,7 +1372,7 @@
        "우연히 발견하다"
       ]
      ],
-     "audio": "audio/2026-11-21-g2-L5.mp3",
+     "audio": null,
      "duration": 122.7,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -1485,7 +1485,7 @@
        "주거"
       ]
      ],
-     "audio": "audio/2026-11-21-k1-L1.mp3",
+     "audio": null,
      "duration": 71.7,
      "speed": 0.75,
      "voice": "af_heart",
@@ -1604,7 +1604,7 @@
        "부당한 대우"
       ]
      ],
-     "audio": "audio/2026-11-21-k1-L2.mp3",
+     "audio": null,
      "duration": 100.3,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1746,7 +1746,7 @@
        "차별"
       ]
      ],
-     "audio": "audio/2026-11-21-k1-L3.mp3",
+     "audio": null,
      "duration": 124.8,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1897,7 +1897,7 @@
        "자격"
       ]
      ],
-     "audio": "audio/2026-11-21-k1-L4.mp3",
+     "audio": null,
      "duration": 134.0,
      "speed": 1.1,
      "voice": "am_michael",
@@ -2074,7 +2074,7 @@
        "논란이 많은"
       ]
      ],
-     "audio": "audio/2026-11-21-k1-L5.mp3",
+     "audio": null,
      "duration": 139.2,
      "speed": 1.05,
      "voice": "bf_emma",

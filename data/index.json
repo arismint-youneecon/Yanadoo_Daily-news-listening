@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-20T21:23:43Z",
+ "updated": "2026-12-21T21:22:29Z",
  "days": [
+  {
+   "date": "2026-12-22",
+   "items": [
+    {
+     "id": "2026-12-22-g1",
+     "section": "g",
+     "icon": "ship",
+     "tag": "주요",
+     "ko": "루마니아, 선박 드론 공격에 러시아 지목",
+     "h": {
+      "1": "Drones hit three ships near Romania",
+      "2": "Romania says Russian drones hit three ships",
+      "3": "Romania Blames Russia for Drone Attacks on Three Ships",
+      "4": "Romania Accuses Russia of Drone Strikes on Ships in Its Waters",
+      "5": "Romania Points the Finger at Moscow After Drones Strike Ships in Black Sea"
+     }
+    },
+    {
+     "id": "2026-12-22-g2",
+     "section": "g",
+     "icon": "pyramid",
+     "tag": "화제",
+     "ko": "람세스 2세 아들 관련 무덤 발견",
+     "h": {
+      "1": "A prince's burial place found in Egypt",
+      "2": "Egypt finds a burial shaft linked to a famous prince",
+      "3": "Burial Shaft Linked to Son of Ramses II Found in Egypt",
+      "4": "Egypt Unveils Burial Shaft Tied to Son of Ramses II at Saqqara",
+      "5": "Saqqara Shaft Sheds New Light on Ramses II's Scholarly Son"
+     }
+    },
+    {
+     "id": "2026-12-22-k1",
+     "section": "k",
+     "icon": "writing",
+     "tag": null,
+     "ko": "대학가에 다시 붙은 손글씨 대자보",
+     "h": {
+      "1": "Students write big posters by hand",
+      "2": "Korean students protest with handwritten posters",
+      "3": "Korean Students Protest With Handwritten Posters",
+      "4": "Handwritten Posters Make a Comeback on Korean Campuses",
+      "5": "Ink and Paper: Korean Students Revive a Protest Tradition"
+     }
+    }
+   ],
+   "video": {
+    "id": "kREfigMrcAc",
+    "title": "TongTong's Magic Wand"
+   }
+  },
   {
    "date": "2026-12-21",
    "items": [
