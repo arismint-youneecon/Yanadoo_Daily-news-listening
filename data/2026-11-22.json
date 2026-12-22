@@ -93,7 +93,7 @@
        "~에 속하다"
       ]
      ],
-     "audio": "audio/2026-11-22-g1-L1.mp3",
+     "audio": null,
      "duration": 69.4,
      "speed": 0.75,
      "voice": "af_heart",
@@ -203,7 +203,7 @@
        "승인했다"
       ]
      ],
-     "audio": "audio/2026-11-22-g1-L2.mp3",
+     "audio": null,
      "duration": 94.4,
      "speed": 0.8,
      "voice": "af_heart",
@@ -336,7 +336,7 @@
        "접근"
       ]
      ],
-     "audio": "audio/2026-11-22-g1-L3.mp3",
+     "audio": null,
      "duration": 115.4,
      "speed": 0.9,
      "voice": "af_heart",
@@ -465,7 +465,7 @@
        "비공개로"
       ]
      ],
-     "audio": "audio/2026-11-22-g1-L4.mp3",
+     "audio": null,
      "duration": 134.7,
      "speed": 1.1,
      "voice": "am_michael",
@@ -602,7 +602,7 @@
        "균열"
       ]
      ],
-     "audio": "audio/2026-11-22-g1-L5.mp3",
+     "audio": null,
      "duration": 140.3,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -712,7 +712,7 @@
        "접착제"
       ]
      ],
-     "audio": "audio/2026-11-22-g2-L1.mp3",
+     "audio": null,
      "duration": 65.1,
      "speed": 0.75,
      "voice": "af_heart",
@@ -831,7 +831,7 @@
        "약한 중력"
       ]
      ],
-     "audio": "audio/2026-11-22-g2-L2.mp3",
+     "audio": null,
      "duration": 84.1,
      "speed": 0.8,
      "voice": "af_heart",
@@ -974,7 +974,7 @@
        "진공"
       ]
      ],
-     "audio": "audio/2026-11-22-g2-L3.mp3",
+     "audio": null,
      "duration": 111.5,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1117,7 +1117,7 @@
        "내구성"
       ]
      ],
-     "audio": "audio/2026-11-22-g2-L4.mp3",
+     "audio": null,
      "duration": 125.0,
      "speed": 1.1,
      "voice": "am_michael",
@@ -1278,7 +1278,7 @@
        "~까지는 하지 않았다"
       ]
      ],
-     "audio": "audio/2026-11-22-g2-L5.mp3",
+     "audio": null,
      "duration": 132.8,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -1385,7 +1385,7 @@
        "자유롭게"
       ]
      ],
-     "audio": "audio/2026-11-22-k1-L1.mp3",
+     "audio": null,
      "duration": 63.2,
      "speed": 0.75,
      "voice": "af_heart",
@@ -1500,7 +1500,7 @@
        "지방자치단체"
       ]
      ],
-     "audio": "audio/2026-11-22-k1-L2.mp3",
+     "audio": null,
      "duration": 88.6,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1639,7 +1639,7 @@
        "위반"
       ]
      ],
-     "audio": "audio/2026-11-22-k1-L3.mp3",
+     "audio": null,
      "duration": 112.0,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1786,7 +1786,7 @@
        "협의하다"
       ]
      ],
-     "audio": "audio/2026-11-22-k1-L4.mp3",
+     "audio": null,
      "duration": 124.6,
      "speed": 1.1,
      "voice": "am_michael",
@@ -1956,7 +1956,7 @@
        "최종 결정권을 갖다"
       ]
      ],
-     "audio": "audio/2026-11-22-k1-L5.mp3",
+     "audio": null,
      "duration": 132.1,
      "speed": 1.05,
      "voice": "bf_emma",

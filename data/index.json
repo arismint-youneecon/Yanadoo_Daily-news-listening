@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-21T21:22:29Z",
+ "updated": "2026-12-22T21:49:21Z",
  "days": [
+  {
+   "date": "2026-12-23",
+   "items": [
+    {
+     "id": "2026-12-23-g1",
+     "section": "g",
+     "icon": "scale",
+     "tag": "주요",
+     "ko": "세르비아 전 총리 부패 혐의 체포",
+     "h": {
+      "1": "Former Leader of Serbia Is Arrested",
+      "2": "Serbia's Former Prime Minister Is Arrested",
+      "3": "Serbia Arrests Former Prime Minister in Corruption Case",
+      "4": "Serbian Police Arrest Former Prime Minister Vucevic on Corruption Suspicions",
+      "5": "Ex-Premier Vucevic Detained as Serbia's Anti-Corruption Drive Widens"
+     }
+    },
+    {
+     "id": "2026-12-23-g2",
+     "section": "g",
+     "icon": "bone",
+     "tag": "화제",
+     "ko": "초대형 트리케라톱스 '윌러드' 연구",
+     "h": {
+      "1": "Scientists Study a Very Big Triceratops",
+      "2": "A Giant Triceratops Named Willard",
+      "3": "Scientists Describe One of the Largest Triceratops Ever Found",
+      "4": "Study Describes Willard, One of the Largest Triceratops Ever Documented",
+      "5": "Giant Triceratops 'Willard' May Have Been Too Formidable for T. rex"
+     }
+    },
+    {
+     "id": "2026-12-23-k1",
+     "section": "k",
+     "icon": "ship",
+     "tag": null,
+     "ko": "캐나다 구축함 사업에 HD현대 참여",
+     "h": {
+      "1": "A Korean Company Will Help Canada Build Ships",
+      "2": "HD Hyundai to Help Canada Build New Warships",
+      "3": "Canada Brings HD Hyundai Into Its Destroyer Project",
+      "4": "Canada Enlists HD Hyundai to Speed Up River-Class Destroyer Program",
+      "5": "HD Hyundai Drafted Into Canada's River-Class Destroyer Program"
+     }
+    }
+   ],
+   "video": {
+    "id": "EH7MLEYQk9A",
+    "title": "Eddy's Amazing Invention"
+   }
+  },
   {
    "date": "2026-12-22",
    "items": [
