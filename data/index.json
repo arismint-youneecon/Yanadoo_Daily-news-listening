@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-22T21:49:21Z",
+ "updated": "2026-12-23T21:36:21Z",
  "days": [
+  {
+   "date": "2026-12-24",
+   "items": [
+    {
+     "id": "2026-12-24-g1",
+     "section": "g",
+     "icon": "drone",
+     "tag": "주요",
+     "ko": "성탄 휴전 직전 러시아 대규모 공습",
+     "h": {
+      "1": "Big Attack on Ukraine Before Christmas",
+      "2": "Russia Attacks Ukraine Hours Before a Christmas Ceasefire",
+      "3": "Russia Hits Ukraine Hard Just Before Christmas Ceasefire",
+      "4": "Russian Barrage Kills at Least 19 in Ukraine Ahead of Holiday Truce",
+      "5": "Deadly Russian Onslaught Overshadows Ukraine's Christmas Truce"
+     }
+    },
+    {
+     "id": "2026-12-24-g2",
+     "section": "g",
+     "icon": "rocket",
+     "tag": "화제",
+     "ko": "스페이스X, 로켓 두 부분 모두 잡아내",
+     "h": {
+      "1": "A Tower Catches a Giant Rocket, Twice",
+      "2": "SpaceX Catches Both Parts of Its Giant Rocket",
+      "3": "SpaceX Makes History With Its First Double Catch",
+      "4": "SpaceX Recovers Both Stages of Starship in a First Double Catch",
+      "5": "SpaceX Pulls Off an Unprecedented Double Catch of Starship"
+     }
+    },
+    {
+     "id": "2026-12-24-k1",
+     "section": "k",
+     "icon": "pizza",
+     "tag": null,
+     "ko": "피자스쿨에 빠진 영국 밴드의 착각",
+     "h": {
+      "1": "A British Band Loves a Korean Pizza",
+      "2": "British Band Emails the Wrong Pizza School for a Year",
+      "3": "A British Band's Pizza Mix-Up Turns Into a Christmas Miracle",
+      "4": "British Rock Band's Year-Long Pizza Mix-Up Ends With a Seoul Invitation",
+      "5": "A Year of Misdirected Emails Leads a British Band to a Korean Pizza Invitation"
+     }
+    }
+   ],
+   "video": {
+    "id": "arh3IhhJS7o",
+    "title": "Crong's Sled"
+   }
+  },
   {
    "date": "2026-12-23",
    "items": [

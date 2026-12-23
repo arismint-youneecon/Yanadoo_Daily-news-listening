@@ -91,7 +91,7 @@
        "지구, 행성"
       ]
      ],
-     "audio": "audio/2026-11-23-g1-L1.mp3",
+     "audio": null,
      "duration": 63.8,
      "speed": 0.75,
      "voice": "af_heart",
@@ -206,7 +206,7 @@
        "열리다"
       ]
      ],
-     "audio": "audio/2026-11-23-g1-L2.mp3",
+     "audio": null,
      "duration": 98.3,
      "speed": 0.8,
      "voice": "af_heart",
@@ -348,7 +348,7 @@
        "실망한"
       ]
      ],
-     "audio": "audio/2026-11-23-g1-L3.mp3",
+     "audio": null,
      "duration": 113.8,
      "speed": 0.9,
      "voice": "af_heart",
@@ -499,7 +499,7 @@
        "정당화하다"
       ]
      ],
-     "audio": "audio/2026-11-23-g1-L4.mp3",
+     "audio": null,
      "duration": 127.0,
      "speed": 1.1,
      "voice": "am_michael",
@@ -672,7 +672,7 @@
        "억제하다"
       ]
      ],
-     "audio": "audio/2026-11-23-g1-L5.mp3",
+     "audio": null,
      "duration": 134.1,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -778,7 +778,7 @@
        "거의"
       ]
      ],
-     "audio": "audio/2026-11-23-g2-L1.mp3",
+     "audio": null,
      "duration": 66.4,
      "speed": 0.75,
      "voice": "af_heart",
@@ -893,7 +893,7 @@
        "일반 대중"
       ]
      ],
-     "audio": "audio/2026-11-23-g2-L2.mp3",
+     "audio": null,
      "duration": 91.9,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1029,7 +1029,7 @@
        "파내다"
       ]
      ],
-     "audio": "audio/2026-11-23-g2-L3.mp3",
+     "audio": null,
      "duration": 115.7,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1176,7 +1176,7 @@
        "고대"
       ]
      ],
-     "audio": "audio/2026-11-23-g2-L4.mp3",
+     "audio": null,
      "duration": 130.4,
      "speed": 1.1,
      "voice": "am_michael",
@@ -1338,7 +1338,7 @@
        "엿보기"
       ]
      ],
-     "audio": "audio/2026-11-23-g2-L5.mp3",
+     "audio": null,
      "duration": 127.6,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -1449,7 +1449,7 @@
        "올랐다"
       ]
      ],
-     "audio": "audio/2026-11-23-k1-L1.mp3",
+     "audio": null,
      "duration": 68.3,
      "speed": 0.75,
      "voice": "af_heart",
@@ -1574,7 +1574,7 @@
        "연속으로"
       ]
      ],
-     "audio": "audio/2026-11-23-k1-L2.mp3",
+     "audio": null,
      "duration": 94.4,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1726,7 +1726,7 @@
        "호황"
       ]
      ],
-     "audio": "audio/2026-11-23-k1-L3.mp3",
+     "audio": null,
      "duration": 120.0,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1886,7 +1886,7 @@
        "~와 씨름하다"
       ]
      ],
-     "audio": "audio/2026-11-23-k1-L4.mp3",
+     "audio": null,
      "duration": 124.1,
      "speed": 1.1,
      "voice": "am_michael",
@@ -2053,7 +2053,7 @@
        "금고, 재원"
       ]
      ],
-     "audio": "audio/2026-11-23-k1-L5.mp3",
+     "audio": null,
      "duration": 127.7,
      "speed": 1.05,
      "voice": "bf_emma",
