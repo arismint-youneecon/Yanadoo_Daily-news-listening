@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-23T21:36:21Z",
+ "updated": "2026-12-24T21:20:38Z",
  "days": [
+  {
+   "date": "2026-12-25",
+   "items": [
+    {
+     "id": "2026-12-25-g1",
+     "section": "g",
+     "icon": "messages",
+     "tag": "주요",
+     "ko": "트럼프 \"이란 공격 당장 계획 없어\"",
+     "h": {
+      "1": "Trump Meets Israel's New Leader",
+      "2": "Trump: No Plan to Attack Iran Right Now",
+      "3": "Trump and Israel's New Leader Hold First Talks",
+      "4": "Trump Says No Immediate Plan for Iran Strikes After Eisenkot Talks",
+      "5": "Trump Signals Restraint on Iran in First Talks With Eisenkot"
+     }
+    },
+    {
+     "id": "2026-12-25-g2",
+     "section": "g",
+     "icon": "puzzle",
+     "tag": "화제",
+     "ko": "어려운 문제를 고른 개코원숭이",
+     "h": {
+      "1": "Some Baboons Like Hard Games",
+      "2": "Some Baboons Choose Harder Games",
+      "3": "Two Baboons Prefer Hard Puzzles Over Easy Food",
+      "4": "Study Finds Some Baboons Choose Challenge Over Easy Rewards",
+      "5": "Curious Primates: Two Baboons Pass Up Easy Rewards for Tougher Puzzles"
+     }
+    },
+    {
+     "id": "2026-12-25-k1",
+     "section": "k",
+     "icon": "school",
+     "tag": null,
+     "ko": "탄핵 철회 요구 대학생 집회",
+     "h": {
+      "1": "Students March in Seoul",
+      "2": "Thousands of Students March Against Impeachment",
+      "3": "Students Rally Against the Chief Justice's Impeachment",
+      "4": "Students Rally Near Parliament, Urging Lawmakers to Drop Chief Justice Impeachment",
+      "5": "Campus Revolt: Students Converge on Parliament Over Chief Justice Impeachment"
+     }
+    }
+   ],
+   "video": {
+    "id": "mrHK1VQqZR8",
+    "title": "Loopy, Are You Okay?"
+   }
+  },
   {
    "date": "2026-12-24",
    "items": [

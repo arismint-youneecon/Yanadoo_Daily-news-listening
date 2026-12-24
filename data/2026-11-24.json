@@ -99,7 +99,7 @@
        "투표하다"
       ]
      ],
-     "audio": "audio/2026-11-24-g1-L1.mp3",
+     "audio": null,
      "duration": 66.9,
      "speed": 0.75,
      "voice": "af_heart",
@@ -215,7 +215,7 @@
        "투자자"
       ]
      ],
-     "audio": "audio/2026-11-24-g1-L2.mp3",
+     "audio": null,
      "duration": 95.9,
      "speed": 0.8,
      "voice": "af_heart",
@@ -359,7 +359,7 @@
        "주주"
       ]
      ],
-     "audio": "audio/2026-11-24-g1-L3.mp3",
+     "audio": null,
      "duration": 123.6,
      "speed": 0.9,
      "voice": "af_heart",
@@ -497,7 +497,7 @@
        "~에 파급되다"
       ]
      ],
-     "audio": "audio/2026-11-24-g1-L4.mp3",
+     "audio": null,
      "duration": 126.4,
      "speed": 1.1,
      "voice": "am_michael",
@@ -663,7 +663,7 @@
        "파장을 일으키다"
       ]
      ],
-     "audio": "audio/2026-11-24-g1-L5.mp3",
+     "audio": null,
      "duration": 128.2,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -772,7 +772,7 @@
        "팬"
       ]
      ],
-     "audio": "audio/2026-11-24-g2-L1.mp3",
+     "audio": null,
      "duration": 65.3,
      "speed": 0.75,
      "voice": "af_heart",
@@ -886,7 +886,7 @@
        "함께 하다"
       ]
      ],
-     "audio": "audio/2026-11-24-g2-L2.mp3",
+     "audio": null,
      "duration": 90.6,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1026,7 +1026,7 @@
        "수도"
       ]
      ],
-     "audio": "audio/2026-11-24-g2-L3.mp3",
+     "audio": null,
      "duration": 117.2,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1176,7 +1176,7 @@
        "(대회의) 회"
       ]
      ],
-     "audio": "audio/2026-11-24-g2-L4.mp3",
+     "audio": null,
      "duration": 126.6,
      "speed": 1.1,
      "voice": "am_michael",
@@ -1352,7 +1352,7 @@
        "첫 번째의"
       ]
      ],
-     "audio": "audio/2026-11-24-g2-L5.mp3",
+     "audio": null,
      "duration": 137.3,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -1461,7 +1461,7 @@
        "혼란스러운"
       ]
      ],
-     "audio": "audio/2026-11-24-k1-L1.mp3",
+     "audio": null,
      "duration": 65.1,
      "speed": 0.75,
      "voice": "af_heart",
@@ -1582,7 +1582,7 @@
        "처벌"
       ]
      ],
-     "audio": "audio/2026-11-24-k1-L2.mp3",
+     "audio": null,
      "duration": 86.8,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1722,7 +1722,7 @@
        "공정성"
       ]
      ],
-     "audio": "audio/2026-11-24-k1-L3.mp3",
+     "audio": null,
      "duration": 119.9,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1873,7 +1873,7 @@
        "중대한"
       ]
      ],
-     "audio": "audio/2026-11-24-k1-L4.mp3",
+     "audio": null,
      "duration": 124.9,
      "speed": 1.1,
      "voice": "am_michael",
@@ -2041,7 +2041,7 @@
        "서툰, 망친"
       ]
      ],
-     "audio": "audio/2026-11-24-k1-L5.mp3",
+     "audio": null,
      "duration": 133.9,
      "speed": 1.05,
      "voice": "bf_emma",
