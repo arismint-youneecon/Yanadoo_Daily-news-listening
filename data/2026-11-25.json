@@ -91,7 +91,7 @@
        "먼"
       ]
      ],
-     "audio": "audio/2026-11-25-g1-L1.mp3",
+     "audio": null,
      "duration": 60.4,
      "speed": 0.75,
      "voice": "af_heart",
@@ -202,7 +202,7 @@
        "번지다"
       ]
      ],
-     "audio": "audio/2026-11-25-g1-L2.mp3",
+     "audio": null,
      "duration": 87.7,
      "speed": 0.8,
      "voice": "af_heart",
@@ -333,7 +333,7 @@
        "전선"
       ]
      ],
-     "audio": "audio/2026-11-25-g1-L3.mp3",
+     "audio": null,
      "duration": 104.2,
      "speed": 0.9,
      "voice": "af_heart",
@@ -470,7 +470,7 @@
        "무인의"
       ]
      ],
-     "audio": "audio/2026-11-25-g1-L4.mp3",
+     "audio": null,
      "duration": 126.1,
      "speed": 1.1,
      "voice": "am_michael",
@@ -638,7 +638,7 @@
        "두고 볼 일이다"
       ]
      ],
-     "audio": "audio/2026-11-25-g1-L5.mp3",
+     "audio": null,
      "duration": 128.3,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -738,7 +738,7 @@
        "기록"
       ]
      ],
-     "audio": "audio/2026-11-25-g2-L1.mp3",
+     "audio": null,
      "duration": 58.7,
      "speed": 0.75,
      "voice": "af_heart",
@@ -842,7 +842,7 @@
        "기록을 깨다"
       ]
      ],
-     "audio": "audio/2026-11-25-g2-L2.mp3",
+     "audio": null,
      "duration": 87.1,
      "speed": 0.8,
      "voice": "af_heart",
@@ -973,7 +973,7 @@
        "기록을 세우다"
       ]
      ],
-     "audio": "audio/2026-11-25-g2-L3.mp3",
+     "audio": null,
      "duration": 110.0,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1108,7 +1108,7 @@
        "엿보기"
       ]
      ],
-     "audio": "audio/2026-11-25-g2-L4.mp3",
+     "audio": null,
      "duration": 120.9,
      "speed": 1.1,
      "voice": "am_michael",
@@ -1260,7 +1260,7 @@
        "지속력"
       ]
      ],
-     "audio": "audio/2026-11-25-g2-L5.mp3",
+     "audio": null,
      "duration": 128.4,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -1362,7 +1362,7 @@
        "고르다"
       ]
      ],
-     "audio": "audio/2026-11-25-k1-L1.mp3",
+     "audio": null,
      "duration": 55.1,
      "speed": 0.75,
      "voice": "af_heart",
@@ -1476,7 +1476,7 @@
        "청문회"
       ]
      ],
-     "audio": "audio/2026-11-25-k1-L2.mp3",
+     "audio": null,
      "duration": 83.4,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1625,7 +1625,7 @@
        "국회"
       ]
      ],
-     "audio": "audio/2026-11-25-k1-L3.mp3",
+     "audio": null,
      "duration": 112.7,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1785,7 +1785,7 @@
        "이정표"
       ]
      ],
-     "audio": "audio/2026-11-25-k1-L4.mp3",
+     "audio": null,
      "duration": 130.6,
      "speed": 1.1,
      "voice": "am_michael",
@@ -1964,7 +1964,7 @@
        "채비를 갖춘"
       ]
      ],
-     "audio": "audio/2026-11-25-k1-L5.mp3",
+     "audio": null,
      "duration": 129.1,
      "speed": 1.05,
      "voice": "bf_emma",

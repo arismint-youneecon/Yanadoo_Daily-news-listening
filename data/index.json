@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-24T21:20:38Z",
+ "updated": "2026-12-25T21:25:15Z",
  "days": [
+  {
+   "date": "2026-12-26",
+   "items": [
+    {
+     "id": "2026-12-26-g1",
+     "section": "g",
+     "icon": "cpu",
+     "tag": "주요",
+     "ko": "중국, 미국 AI 칩 규제에 반발",
+     "h": {
+      "1": "China Is Unhappy About a New Chip Plan",
+      "2": "China Warns It May Answer a New US Chip Bill",
+      "3": "China Warns of Countermeasures Over New US Chip Bill",
+      "4": "Beijing Threatens Countermeasures as Congress Tightens Chip Export Rules",
+      "5": "China Vows Countermeasures as Congress Clears Sweeping Chip Export Bill"
+     }
+    },
+    {
+     "id": "2026-12-26-g2",
+     "section": "g",
+     "icon": "music",
+     "tag": "화제",
+     "ko": "'라스트 크리스마스' 세 번째 1위",
+     "h": {
+      "1": "An Old Christmas Song Wins Again",
+      "2": "\"Last Christmas\" Is Christmas Number One for a Third Time",
+      "3": "\"Last Christmas\" Sets a Record With a Third Christmas Number One",
+      "4": "Wham!'s \"Last Christmas\" Claims a Record Third UK Christmas Number One",
+      "5": "\"Last Christmas\" Makes Chart History With an Unprecedented Third Festive Crown"
+     }
+    },
+    {
+     "id": "2026-12-26-k1",
+     "section": "k",
+     "icon": "home",
+     "tag": null,
+     "ko": "은퇴 후 공유숙박 하는 시니어 증가",
+     "h": {
+      "1": "More Older Koreans Share Their Homes With Travelers",
+      "2": "Home-Sharing Becomes a Retirement Job for Older Koreans",
+      "3": "Home-Sharing Becomes a New Retirement Plan in Korea",
+      "4": "Older Koreans Turn to Home-Sharing for Retirement Income",
+      "5": "Silver Hosts: Home-Sharing Emerges as Korea's New Retirement Plan"
+     }
+    }
+   ],
+   "video": {
+    "id": "B5pK9TU0BW4",
+    "title": "I'll Take Care of You"
+   }
+  },
   {
    "date": "2026-12-25",
    "items": [
