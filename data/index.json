@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-31T21:24:08Z",
+ "updated": "2027-01-01T21:23:40Z",
  "days": [
+  {
+   "date": "2027-01-02",
+   "items": [
+    {
+     "id": "2027-01-02-g1",
+     "section": "g",
+     "icon": "shield-lock",
+     "tag": "주요",
+     "ko": "구글 제미나이 AI 코드 도난",
+     "h": {
+      "1": "Hacker Takes Google AI Code",
+      "2": "Hacker Steals Code From Google AI Models",
+      "3": "Google Says Hacker Stole Code From Two Gemini 4 Models",
+      "4": "Google Confirms Christmas Theft of Gemini 4 Model Code",
+      "5": "Google Breach Exposes Code Behind Flagship Gemini 4 Models"
+     }
+    },
+    {
+     "id": "2027-01-02-g2",
+     "section": "g",
+     "icon": "confetti",
+     "tag": "화제",
+     "ko": "세계 곳곳의 2027년 새해맞이",
+     "h": {
+      "1": "The World Says Hello to 2027",
+      "2": "Fireworks and Old Customs Welcome 2027",
+      "3": "World Welcomes 2027 With Fireworks, Bells and Flowers",
+      "4": "From Sydney to Times Square, the World Rings In 2027",
+      "5": "A Planet Pulls Out All the Stops to Greet 2027"
+     }
+    },
+    {
+     "id": "2027-01-02-k1",
+     "section": "k",
+     "icon": "sparkles",
+     "tag": null,
+     "ko": "2027년 '붉은 양의 해' 뜻",
+     "h": {
+      "1": "2027 Is the Year of the Red Sheep",
+      "2": "Welcome to the Year of the Red Sheep",
+      "3": "2027 Is the Year of the Red Sheep. Here Is What It Means",
+      "4": "Korea Welcomes the Once-in-Sixty-Years Year of the Red Sheep",
+      "5": "Once in Sixty Years: Korea Ushers In the Year of the Red Sheep"
+     }
+    }
+   ],
+   "video": {
+    "id": "7uXLxPr0miY",
+    "title": "I’m Super Crong"
+   }
+  },
   {
    "date": "2027-01-01",
    "items": [

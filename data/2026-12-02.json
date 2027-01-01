@@ -89,7 +89,7 @@
        "싼"
       ]
      ],
-     "audio": "audio/2026-12-02-g1-L1.mp3",
+     "audio": null,
      "duration": 69.4,
      "speed": 0.75,
      "voice": "af_heart",
@@ -203,7 +203,7 @@
        "산업"
       ]
      ],
-     "audio": "audio/2026-12-02-g1-L2.mp3",
+     "audio": null,
      "duration": 93.0,
      "speed": 0.8,
      "voice": "af_heart",
@@ -335,7 +335,7 @@
        "일자리를 잃다"
       ]
      ],
-     "audio": "audio/2026-12-02-g1-L3.mp3",
+     "audio": null,
      "duration": 119.8,
      "speed": 0.9,
      "voice": "af_heart",
@@ -473,7 +473,7 @@
        "경쟁력 있는"
       ]
      ],
-     "audio": "audio/2026-12-02-g1-L4.mp3",
+     "audio": null,
      "duration": 134.1,
      "speed": 1.1,
      "voice": "am_michael",
@@ -623,7 +623,7 @@
        "기둥"
       ]
      ],
-     "audio": "audio/2026-12-02-g1-L5.mp3",
+     "audio": null,
      "duration": 139.8,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -729,7 +729,7 @@
        "시간이 지나며"
       ]
      ],
-     "audio": "audio/2026-12-02-g2-L1.mp3",
+     "audio": null,
      "duration": 61.7,
      "speed": 0.75,
      "voice": "af_heart",
@@ -842,7 +842,7 @@
        "완충재"
       ]
      ],
-     "audio": "audio/2026-12-02-g2-L2.mp3",
+     "audio": null,
      "duration": 84.9,
      "speed": 0.8,
      "voice": "af_heart",
@@ -981,7 +981,7 @@
        "벗어나다"
       ]
      ],
-     "audio": "audio/2026-12-02-g2-L3.mp3",
+     "audio": null,
      "duration": 116.0,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1119,7 +1119,7 @@
        "조상"
       ]
      ],
-     "audio": "audio/2026-12-02-g2-L4.mp3",
+     "audio": null,
      "duration": 131.3,
      "speed": 1.1,
      "voice": "am_michael",
@@ -1268,7 +1268,7 @@
        "결코 ~이 아닌"
       ]
      ],
-     "audio": "audio/2026-12-02-g2-L5.mp3",
+     "audio": null,
      "duration": 134.6,
      "speed": 1.05,
      "voice": "bf_emma",
@@ -1370,7 +1370,7 @@
        "장난"
       ]
      ],
-     "audio": "audio/2026-12-02-k1-L1.mp3",
+     "audio": null,
      "duration": 58.6,
      "speed": 0.75,
      "voice": "af_heart",
@@ -1478,7 +1478,7 @@
        "크게 퍼졌다"
       ]
      ],
-     "audio": "audio/2026-12-02-k1-L2.mp3",
+     "audio": null,
      "duration": 87.4,
      "speed": 0.8,
      "voice": "af_heart",
@@ -1606,7 +1606,7 @@
        "크게 퍼졌다"
       ]
      ],
-     "audio": "audio/2026-12-02-k1-L3.mp3",
+     "audio": null,
      "duration": 97.2,
      "speed": 0.9,
      "voice": "af_heart",
@@ -1752,7 +1752,7 @@
        "크게 퍼졌다"
       ]
      ],
-     "audio": "audio/2026-12-02-k1-L4.mp3",
+     "audio": null,
      "duration": 120.7,
      "speed": 1.1,
      "voice": "am_michael",
@@ -1910,7 +1910,7 @@
        "이유, 근거"
       ]
      ],
-     "audio": "audio/2026-12-02-k1-L5.mp3",
+     "audio": null,
      "duration": 127.1,
      "speed": 1.05,
      "voice": "bf_emma",
